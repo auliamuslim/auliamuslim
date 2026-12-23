@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="634" viewBox="0 0 860 634" role="img" aria-label="Career timeline">
 <title>Career timeline</title>
-<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#e6edf3}.m{fill:#9198a1}.n{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}@keyframes up{from{transform:scaleY(0)}to{transform:scaleY(1)}}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes fade{from{opacity:0}to{opacity:1}}.col{transform-box:fill-box;transform-origin:bottom;animation:up .9s ease-out both}.bar{transform-box:fill-box;transform-origin:left;animation:grow .9s ease-out both}.fd{animation:fade 1s ease-out both}@keyframes pulse{0%{r:5;opacity:.9}100%{r:12;opacity:0}}.pulse{animation:pulse 1.6s ease-out infinite}@media (prefers-reduced-motion:reduce){.pulse{animation:none}}@media (prefers-reduced-motion:reduce){.col,.bar,.fd{animation:none}}</style>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#e6edf3}.m{fill:#9198a1}.n{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}</style>
 <rect x="0.5" y="0.5" width="859" height="633" rx="12" fill="#0d1117" stroke="#3d444d"/>
 <text x="28" y="40" font-size="17" font-weight="700">Career timeline — 15+ years</text>
 <text x="28" y="62" font-size="12.5" class="m">11 roles across engineering, product and operations · 3 degrees · overlapping bars are parallel roles</text>
@@ -27,15 +27,15 @@
 <text x="735.1" y="92" font-size="10.5" class="m n" text-anchor="middle">2024</text>
 <line x1="794.4" x2="794.4" y1="100" y2="618" stroke="#21262d"/>
 <text x="794.4" y="92" font-size="10.5" class="m n" text-anchor="middle">2026</text>
-<line x1="819.3" x2="819.3" y1="100" y2="618" stroke="#F2545B" stroke-opacity=".5"/>
+<line x1="823.4" x2="823.4" y1="100" y2="618" stroke="#F2545B" stroke-opacity=".5"/>
 <text x="28" y="125" font-size="12.5" font-weight="700">Full Stack &amp; AI Engineer</text>
 <text x="28" y="140" font-size="10.5" class="m">KOMINA · remote · Apr 2026 – now</text>
-<rect class="bar" style="animation-delay:0.00s" x="801.8" y="121" width="17.5" height="12" rx="6" fill="#F2545B"/>
-<circle cx="819.3" cy="127" r="5" fill="#F2545B" stroke="#0d1117" stroke-width="2"/><circle class="pulse" cx="819.3" cy="127" r="5" fill="none" stroke="#F2545B" stroke-width="2"/>
+<rect class="bar" style="animation-delay:0.00s" x="801.8" y="121" width="21.6" height="12" rx="6" fill="#F2545B"/>
+<circle cx="823.4" cy="127" r="5" fill="#F2545B" stroke="#0d1117" stroke-width="2"/><circle class="pulse" cx="823.4" cy="127" r="5" fill="none" stroke="#F2545B" stroke-width="2"/>
 <text x="28" y="159" font-size="12.5" font-weight="700">Chief Technology Officer &amp; R&amp;D Lead</text>
 <text x="28" y="174" font-size="10.5" class="m">PT Newtype Tekno Pioneer · Nov 2012 – now</text>
-<rect class="bar" style="animation-delay:0.06s" x="404.0" y="155" width="415.3" height="12" rx="6" fill="#F2545B"/>
-<circle cx="819.3" cy="161" r="5" fill="#F2545B" stroke="#0d1117" stroke-width="2"/><circle class="pulse" cx="819.3" cy="161" r="5" fill="none" stroke="#F2545B" stroke-width="2"/>
+<rect class="bar" style="animation-delay:0.06s" x="404.0" y="155" width="419.4" height="12" rx="6" fill="#F2545B"/>
+<circle cx="823.4" cy="161" r="5" fill="#F2545B" stroke="#0d1117" stroke-width="2"/><circle class="pulse" cx="823.4" cy="161" r="5" fill="none" stroke="#F2545B" stroke-width="2"/>
 <text x="28" y="193" font-size="12.5" font-weight="700">Full Stack Developer &amp; SEO Engineer</text>
 <text x="28" y="208" font-size="10.5" class="m">Peter &amp; Co · freelance · Jun 2021 – Oct 2026</text>
 <rect class="bar" style="animation-delay:0.12s" x="658.5" y="189" width="158.1" height="12" rx="6" fill="#F2545B"/>

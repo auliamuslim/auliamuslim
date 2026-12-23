@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="552" viewBox="0 0 430 552" role="img" aria-label="Impact highlights">
+<title>Impact highlights</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#e6edf3}.m{fill:#9198a1}.n{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}</style>
+<rect x="0.5" y="0.5" width="429" height="551" rx="12" fill="#0d1117" stroke="#3d444d"/>
+<text x="20" y="36" font-size="19" font-weight="700">Impact highlights</text>
+<text x="20" y="60" font-size="13.5" class="m">Measured from the repositories</text>
+<rect x="20.0" y="80.0" width="189.0" height="104" rx="12" fill="#151b23" stroke="#3d444d"/>
+<text x="34.0" y="118" font-size="27" font-weight="700">233</text>
+<text x="34.0" y="140" font-size="14" font-weight="700">workflow nodes</text>
+<text x="34.0" y="158" font-size="12.5" class="m">in one AI automation hub</text>
+<rect x="221.0" y="80.0" width="189.0" height="104" rx="12" fill="#151b23" stroke="#3d444d"/>
+<text x="235.0" y="118" font-size="27" font-weight="700">81</text>
+<text x="235.0" y="140" font-size="14" font-weight="700">gov API endpoints</text>
+<text x="235.0" y="158" font-size="12.5" class="m">wired into a state-lab ERP</text>
+<rect x="20.0" y="196.0" width="189.0" height="104" rx="12" fill="#151b23" stroke="#3d444d"/>
+<text x="34.0" y="234" font-size="27" font-weight="700">6</text>
+<text x="34.0" y="256" font-size="14" font-weight="700">campus systems</text>
+<text x="34.0" y="274" font-size="12.5" class="m">linked by OAuth2 &amp; one DB</text>
+<text x="34.0" y="289" font-size="12.5" class="m">cluster</text>
+<rect x="221.0" y="196.0" width="189.0" height="104" rx="12" fill="#151b23" stroke="#3d444d"/>
+<text x="235.0" y="234" font-size="27" font-weight="700">10k+</text>
+<text x="235.0" y="256" font-size="14" font-weight="700">automated checks</text>
+<text x="235.0" y="274" font-size="12.5" class="m">tests across the portfolio</text>
+<rect x="20.0" y="312.0" width="189.0" height="104" rx="12" fill="#151b23" stroke="#3d444d"/>
+<text x="34.0" y="350" font-size="27" font-weight="700">70+</text>
+<text x="34.0" y="372" font-size="14" font-weight="700">third-party APIs</text>
+<text x="34.0" y="390" font-size="12.5" class="m">payments, gov, AI,</text>
+<text x="34.0" y="405" font-size="12.5" class="m">messaging</text>
+<rect x="221.0" y="312.0" width="189.0" height="104" rx="12" fill="#151b23" stroke="#3d444d"/>
+<text x="235.0" y="350" font-size="27" font-weight="700">15+</text>
+<text x="235.0" y="372" font-size="14" font-weight="700">AI-powered products</text>
+<text x="235.0" y="390" font-size="12.5" class="m">RAG, agents, LLM reports,</text>
+<text x="235.0" y="405" font-size="12.5" class="m">ML</text>
+<rect x="20.0" y="428.0" width="189.0" height="104" rx="12" fill="#151b23" stroke="#3d444d"/>
+<text x="34.0" y="466" font-size="27" font-weight="700">279</text>
+<text x="34.0" y="488" font-size="14" font-weight="700">Juno 3D releases</text>
+<text x="34.0" y="506" font-size="12.5" class="m">since August 2026</text>
+<rect x="221.0" y="428.0" width="189.0" height="104" rx="12" fill="#151b23" stroke="#3d444d"/>
+<text x="235.0" y="466" font-size="27" font-weight="700">1,000+</text>
+<text x="235.0" y="488" font-size="14" font-weight="700">CVs screened</text>
+<text x="235.0" y="506" font-size="12.5" class="m">with an AI recruitment</text>
+<text x="235.0" y="521" font-size="12.5" class="m">pipeline</text></svg>

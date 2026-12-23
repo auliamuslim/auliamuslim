@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="528" viewBox="0 0 430 528" role="img" aria-label="Projects by domain">
+<title>Projects by domain</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#e6edf3}.m{fill:#9198a1}.n{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}</style>
+<rect x="0.5" y="0.5" width="429" height="527" rx="12" fill="#0d1117" stroke="#3d444d"/>
+<text x="20" y="36" font-size="19" font-weight="700">Projects by domain</text>
+<text x="20" y="60" font-size="13.5" class="m">Commits per domain, 108 project repositories</text>
+<text x="20" y="94" font-size="14" font-weight="600">AI, ML &amp; Automation</text>
+<text x="410" y="94" font-size="14" font-weight="700" text-anchor="end">5,042</text>
+<rect x="20" y="102" width="390" height="8" rx="4" fill="#2a1215"/>
+<path class="bar" d="M20.0 102.0H406.0A4.0 4.0 0 0 1 410.0 106.0V106.0A4.0 4.0 0 0 1 406.0 110.0H20.0Z" fill="#F2545B"/>
+<text x="20" y="138" font-size="14" font-weight="600">Government, ERP &amp; Enterprise Ops</text>
+<text x="410" y="138" font-size="14" font-weight="700" text-anchor="end">3,275</text>
+<rect x="20" y="146" width="390" height="8" rx="4" fill="#2a1215"/>
+<path class="bar" d="M20.0 146.0H269.3A4.0 4.0 0 0 1 273.3 150.0V150.0A4.0 4.0 0 0 1 269.3 154.0H20.0Z" fill="#F2545B"/>
+<text x="20" y="182" font-size="14" font-weight="600">Industry Platforms &amp; SaaS</text>
+<text x="410" y="182" font-size="14" font-weight="700" text-anchor="end">2,348</text>
+<rect x="20" y="190" width="390" height="8" rx="4" fill="#2a1215"/>
+<path class="bar" d="M20.0 190.0H197.6A4.0 4.0 0 0 1 201.6 194.0V194.0A4.0 4.0 0 0 1 197.6 198.0H20.0Z" fill="#F2545B"/>
+<text x="20" y="226" font-size="14" font-weight="600">Logistics &amp; Shipping</text>
+<text x="410" y="226" font-size="14" font-weight="700" text-anchor="end">1,423</text>
+<rect x="20" y="234" width="390" height="8" rx="4" fill="#2a1215"/>
+<path class="bar" d="M20.0 234.0H126.1A4.0 4.0 0 0 1 130.1 238.0V238.0A4.0 4.0 0 0 1 126.1 242.0H20.0Z" fill="#F2545B"/>
+<text x="20" y="270" font-size="14" font-weight="600">E-Commerce &amp; WooCommerce</text>
+<text x="410" y="270" font-size="14" font-weight="700" text-anchor="end">1,211</text>
+<rect x="20" y="278" width="390" height="8" rx="4" fill="#2a1215"/>
+<path class="bar" d="M20.0 278.0H109.7A4.0 4.0 0 0 1 113.7 282.0V282.0A4.0 4.0 0 0 1 109.7 286.0H20.0Z" fill="#F2545B"/>
+<text x="20" y="314" font-size="14" font-weight="600">Talent Assessment &amp; Recruitment</text>
+<text x="410" y="314" font-size="14" font-weight="700" text-anchor="end">1,071</text>
+<rect x="20" y="322" width="390" height="8" rx="4" fill="#2a1215"/>
+<path class="bar" d="M20.0 322.0H98.8A4.0 4.0 0 0 1 102.8 326.0V326.0A4.0 4.0 0 0 1 98.8 330.0H20.0Z" fill="#F2545B"/>
+<text x="20" y="358" font-size="14" font-weight="600">Higher-Education &amp; EdTech</text>
+<text x="410" y="358" font-size="14" font-weight="700" text-anchor="end">1,002</text>
+<rect x="20" y="366" width="390" height="8" rx="4" fill="#2a1215"/>
+<path class="bar" d="M20.0 366.0H93.5A4.0 4.0 0 0 1 97.5 370.0V370.0A4.0 4.0 0 0 1 93.5 374.0H20.0Z" fill="#F2545B"/>
+<text x="20" y="402" font-size="14" font-weight="600">Membership, Events &amp; Email</text>
+<text x="410" y="402" font-size="14" font-weight="700" text-anchor="end">489</text>
+<rect x="20" y="410" width="390" height="8" rx="4" fill="#2a1215"/>
+<path class="bar" d="M20.0 410.0H53.8A4.0 4.0 0 0 1 57.8 414.0V414.0A4.0 4.0 0 0 1 53.8 418.0H20.0Z" fill="#F2545B"/>
+<text x="20" y="446" font-size="14" font-weight="600">Payments, Accounting &amp; POS</text>
+<text x="410" y="446" font-size="14" font-weight="700" text-anchor="end">376</text>
+<rect x="20" y="454" width="390" height="8" rx="4" fill="#2a1215"/>
+<path class="bar" d="M20.0 454.0H45.1A4.0 4.0 0 0 1 49.1 458.0V458.0A4.0 4.0 0 0 1 45.1 462.0H20.0Z" fill="#F2545B"/>
+<text x="20" y="490" font-size="14" font-weight="600">Corporate Web, CMS &amp; WordPress Tool…</text>
+<text x="410" y="490" font-size="14" font-weight="700" text-anchor="end">194</text>
+<rect x="20" y="498" width="390" height="8" rx="4" fill="#2a1215"/>
+<path class="bar" d="M20.0 498.0H31.0A4.0 4.0 0 0 1 35.0 502.0V502.0A4.0 4.0 0 0 1 31.0 506.0H20.0Z" fill="#F2545B"/></svg>

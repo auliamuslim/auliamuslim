@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="558" viewBox="0 0 430 558" role="img" aria-label="The journey">
+<title>The journey</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#e6edf3}.m{fill:#9198a1}.n{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}</style>
+<rect x="0.5" y="0.5" width="429" height="557" rx="12" fill="#0d1117" stroke="#3d444d"/>
+<text x="20" y="36" font-size="19" font-weight="700">The journey: 15+ years</text>
+<text x="20" y="60" font-size="13.5" class="m">From an informatics diploma to AI-native engineering</text>
+<line x1="28" x2="28" y1="90" y2="480" stroke="#3d444d" stroke-width="2"/>
+<circle cx="28" cy="90" r="8" fill="#0d1117" stroke="#F2545B" stroke-width="2"/>
+<circle cx="28" cy="90" r="3.5" fill="#F2545B"/>
+<text x="50" y="95" font-size="15.5" font-weight="700">2010 · Informatics</text>
+<text x="50" y="116" font-size="13.5" class="m">Diploma in informatics management at Telkom</text>
+<text x="50" y="134" font-size="13.5" class="m">University; first web builds.</text>
+<circle cx="28" cy="168" r="8" fill="#0d1117" stroke="#F2545B" stroke-width="2"/>
+<circle cx="28" cy="168" r="3.5" fill="#F2545B"/>
+<text x="50" y="173" font-size="15.5" font-weight="700">2012 · Newtype</text>
+<text x="50" y="194" font-size="13.5" class="m">CTO &amp; R&amp;D lead for government, campus and</text>
+<text x="50" y="212" font-size="13.5" class="m">private clients.</text>
+<circle cx="28" cy="246" r="8" fill="#0d1117" stroke="#F2545B" stroke-width="2"/>
+<circle cx="28" cy="246" r="3.5" fill="#F2545B"/>
+<text x="50" y="251" font-size="15.5" font-weight="700">2015 · ITB &amp; SE Asia</text>
+<text x="50" y="272" font-size="13.5" class="m">M.T. in digital media &amp; game at ITB; e-learning</text>
+<text x="50" y="290" font-size="13.5" class="m">across Southeast Asia.</text>
+<circle cx="28" cy="324" r="8" fill="#0d1117" stroke="#F2545B" stroke-width="2"/>
+<circle cx="28" cy="324" r="3.5" fill="#F2545B"/>
+<text x="50" y="329" font-size="15.5" font-weight="700">2019 · Product &amp; ops</text>
+<text x="50" y="350" font-size="13.5" class="m">COO and product owner of an HR and e-learning</text>
+<text x="50" y="368" font-size="13.5" class="m">SaaS for four years.</text>
+<circle cx="28" cy="402" r="8" fill="#0d1117" stroke="#F2545B" stroke-width="2"/>
+<circle cx="28" cy="402" r="3.5" fill="#F2545B"/>
+<text x="50" y="407" font-size="15.5" font-weight="700">2021 · Growth engineering</text>
+<text x="50" y="428" font-size="13.5" class="m">Full stack plus SEO, GEO &amp; AEO for 20+ accounts</text>
+<text x="50" y="446" font-size="13.5" class="m">in three countries.</text>
+<circle cx="28" cy="480" r="8" fill="#0d1117" stroke="#9B7BF0" stroke-width="2"/>
+<circle cx="28" cy="480" r="3.5" fill="#9B7BF0"/>
+<text x="50" y="485" font-size="15.5" font-weight="700">2026 · AI-native</text>
+<text x="50" y="506" font-size="13.5" class="m">Claude Code as daily pair · talking avatars, 3D</text>
+<text x="50" y="524" font-size="13.5" class="m">GIS and agents at scale.</text></svg>

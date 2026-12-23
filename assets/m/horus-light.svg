@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="442" viewBox="0 0 430 442" role="img" aria-label="HORUS architecture">
+<title>HORUS architecture</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#1f2328}.m{fill:#59636e}.n{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}</style>
+<rect x="0.5" y="0.5" width="429" height="441" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="20" y="36" font-size="19" font-weight="700">HORUS: how it fits together</text>
+<text x="20" y="60" font-size="13.5" class="m">Architecture sketch. The live system sits behind an</text>
+<text x="20" y="78" font-size="13.5" class="m">admin login.</text>
+<rect x="20.0" y="98.0" width="390.0" height="70" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="20" y="114" width="4" height="38" rx="2" fill="#59636e"/>
+<text x="38" y="127" font-size="15.5" font-weight="700">1 · Browser</text>
+<text x="38" y="149" font-size="13" class="m">An analyst opens the war room inside the hub</text>
+<path d="M209.0 172h12l-6 8z" fill="#59636e"/>
+<rect x="20.0" y="184.0" width="390.0" height="70" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="20" y="200" width="4" height="38" rx="2" fill="#E11D2E"/>
+<text x="38" y="213" font-size="15.5" font-weight="700">2 · Hub gateway</text>
+<text x="38" y="235" font-size="13" class="m">Login and role check, allow-listed API routes only</text>
+<path d="M209.0 258h12l-6 8z" fill="#59636e"/>
+<rect x="20.0" y="270.0" width="390.0" height="70" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="20" y="286" width="4" height="38" rx="2" fill="#E11D2E"/>
+<text x="38" y="299" font-size="15.5" font-weight="700">3 · HORUS app</text>
+<text x="38" y="321" font-size="13" class="m">3D globe on open-source OSIRIS (MIT), white-labelled</text>
+<path d="M209.0 344h12l-6 8z" fill="#59636e"/>
+<rect x="20.0" y="356.0" width="390.0" height="70" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+<rect x="20" y="372" width="4" height="38" rx="2" fill="#7C3AED"/>
+<text x="38" y="385" font-size="15.5" font-weight="700">4 · AI forecasts</text>
+<text x="38" y="407" font-size="13" class="m">Every run archived, repaired and comparable</text></svg>

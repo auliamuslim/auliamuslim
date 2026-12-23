@@ -44,21 +44,16 @@ def fmt(n):
     return f"{n:,}"
 
 
-def svg(height, body, t, title):
+def svg(height, body, t, title, width=None):
+    w = width or W
     return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{height}" '
-        f'viewBox="0 0 {W} {height}" role="img" aria-label="{escape(title)}">\n'
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{height}" '
+        f'viewBox="0 0 {w} {height}" role="img" aria-label="{escape(title)}">\n'
         f"<title>{escape(title)}</title>\n"
         f"<style>text{{font-family:{SANS};fill:{t['text']}}}"
         f".m{{fill:{t['muted']}}}.n{{font-family:{MONO}}}"
-        f"@keyframes up{{from{{transform:scaleY(0)}}to{{transform:scaleY(1)}}}}"
-        f"@keyframes grow{{from{{transform:scaleX(0)}}to{{transform:scaleX(1)}}}}"
-        f"@keyframes fade{{from{{opacity:0}}to{{opacity:1}}}}"
-        f".col{{transform-box:fill-box;transform-origin:bottom;animation:up .9s ease-out both}}"
-        f".bar{{transform-box:fill-box;transform-origin:left;animation:grow .9s ease-out both}}"
-        f".fd{{animation:fade 1s ease-out both}}"
-        f"@media (prefers-reduced-motion:reduce){{.col,.bar,.fd{{animation:none}}}}</style>\n"
-        f'<rect x="0.5" y="0.5" width="{W-1}" height="{height-1}" rx="12" '
+        f"</style>\n"
+        f'<rect x="0.5" y="0.5" width="{w-1}" height="{height-1}" rx="12" '
         f'fill="{t["bg"]}" stroke="{t["border"]}"/>\n{body}</svg>\n'
     )
 
@@ -299,7 +294,7 @@ def growth(t):
     out.append('<g clip-path="url(#rv-gr)">')
     out.append(f'<path d="{line}L{X(n-1):.1f} {base}L{X(0):.1f} {base}Z" fill="{t["s1"]}" fill-opacity=".12"/>')
     out.append(f'<path d="{line}" fill="none" stroke="{t["s1"]}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>')
-    for k, mark in enumerate(m for m in (1000, 5000, 10000) if m <= total):
+    for k, mark in enumerate(m for m in (1000, 5000, 10000, 15000) if m <= total):
         i = next(j for j, v in enumerate(cum) if v >= mark)
         d = start + dt.timedelta(days=i)
         x, y = X(i), Y(cum[i])
@@ -335,8 +330,9 @@ def heatmap(t, mode):
             return 0
         return 1 + sum(v > x for x in q)
 
-    cell, gap = 12, 3
-    x0, y0 = 66, 104
+    x0, y0, gap = 66, 104, 2.6
+    pitch = min(15, (W - x0 - 28) / math.ceil(len(days) / 7))
+    cell = round(pitch - gap, 2)
     out = [heading(t, "Daily commit calendar — Dec 2025 to now",
                    "Every repository, private included · darker = more commits that day")]
     for r, name in ((0, "Mon"), (2, "Wed"), (4, "Fri"), (6, "Sun")):
@@ -426,7 +422,7 @@ def rank_bars(t, spec):
         w = max(4, track_w * r["value"] / vmax)
         by = y + 6
         out.append(f'<text x="28" y="{y+10}" font-size="11" font-weight="700" class="m n">{i+1:02d}</text>')
-        out.append(f'<text x="52" y="{y+10}" font-size="13" font-weight="600">{escape(r["label"])}</text>')
+        out.append(f'<text x="52" y="{y+10}" font-size="13" font-weight="600">{escape(r["label"] if len(r["label"]) <= 38 else r["label"][:37] + "…")}</text>')
         out.append(f'<text x="52" y="{y+25}" font-size="10.5" class="m">{escape(r["tag"])}</text>')
         out.append(f'<path class="bar" style="animation-delay:{i*0.05:.2f}s" d="{bar_path(x0, by, w, bh)}" fill="{t["s1"]}"/>')
         out.append(f'<text class="fd" x="{x0 + w + 10:.1f}" y="{by + 9}" font-size="12" font-weight="700">{escape(r["display"])}</text>')
@@ -447,38 +443,62 @@ def wave_path(width, base, amp, period, height):
     return " ".join(pts)
 
 
-def banner_header():
-    h = DATA["banner"]
-    height, base = 190, 128
-    long = W * 2
-    front = wave_path(long, base, 12, 215, height)
-    back = wave_path(long, base + 10, 14, 287, height)
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{height}" viewBox="0 0 {W} {height}" role="img" aria-label="{escape(h["name"])} — {escape(h["tagline"])}">
-<title>{escape(h["name"])}</title>
-<style>
-text{{font-family:{SANS};fill:#ffffff}}
-@keyframes flow{{from{{transform:translateX(0)}}to{{transform:translateX(-{W}px)}}}}
-@keyframes sheen{{from{{transform:translateX(-{W}px)}}to{{transform:translateX({W}px)}}}}
-@keyframes rise{{from{{opacity:0;transform:translateY(8px)}}to{{opacity:1;transform:none}}}}
-.f1{{animation:flow 9s linear infinite}}.f2{{animation:flow 14s linear infinite}}
-.sh{{animation:sheen 6s ease-in-out infinite}}.t{{animation:rise .9s ease-out both}}
-@media (prefers-reduced-motion:reduce){{.f1,.f2,.sh,.t{{animation:none}}}}
-</style>
-<defs>
-<clipPath id="card"><rect width="{W}" height="{height}" rx="14"/></clipPath>
-<linearGradient id="gl" x1="0" x2="1" y1="0" y2="0">
-<stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
-</linearGradient>
-</defs>
-<g clip-path="url(#card)">
-<rect width="{W}" height="{height}" fill="#ffffff"/>
-<path class="f2" d="{back}" fill="{FLAG_RED}" fill-opacity=".35"/>
-<path class="f1" d="{front}" fill="{FLAG_RED}"/>
-<rect class="sh" x="0" y="0" width="{W*0.45:.0f}" height="{base+20}" fill="url(#gl)"/>
-<text class="t" x="{W/2}" y="70" font-size="40" font-weight="800" text-anchor="middle" letter-spacing=".3">{escape(h["name"])}</text>
-<text class="t" style="animation-delay:.25s" x="{W/2}" y="102" font-size="16" font-weight="600" text-anchor="middle" fill-opacity=".95">{escape(h["tagline"])}</text>
-</g>
-<rect x=".5" y=".5" width="{W-1}" height="{height-1}" rx="14" fill="none" stroke="#d1d9e0" stroke-opacity=".6"/>
+def hero_banner(w=W, height=292, mobile=False):
+    """Merah-putih hero: name and role on red, the headline numbers on the white wave."""
+    t = DATA["totals"]
+    name, (first, *rest) = CV["headline"], DATA["profile"]["name"].split(" ")
+    base = height - (118 if mobile else 92)
+    long = w * 2
+    period = w / 4 if not mobile else w / 2
+
+    def wave(y, amp):
+        pts = [f"M0 {height}V{y}"]
+        x = 0
+        while x < long:
+            pts.append(f"Q{x + period/4:.1f} {y - amp} {x + period/2:.1f} {y}T{x + period:.1f} {y}")
+            x += period
+        return "".join(pts) + f"V{height}Z"
+
+    px = 24 if mobile else 40
+    kpis = [(f'{CV["years"]}', "years"), (fmt(C["project_repos"]), "projects"), (fmt(C["live"]), "live"),
+            (fmt(t["commits"]), "commits")]
+    if not mobile:
+        kpis.insert(2, (fmt(C["repositories"]), "repositories"))
+    kw = (w - 2 * px) / len(kpis)
+    ky = height - (44 if mobile else 36)
+    nums = "".join(
+        f'<text x="{px + i*kw:.1f}" y="{ky}" font-size="{25 if mobile else 27}" font-weight="800" fill="#1f2328">{v}</text>'
+        f'<text x="{px + i*kw:.1f}" y="{ky+20}" font-size="{14 if mobile else 13}" fill="#59636e">{lab}</text>'
+        for i, (v, lab) in enumerate(kpis))
+    if mobile:
+        text = (f'<text x="{px}" y="50" font-size="15" font-weight="600" fill-opacity=".9">Hi, I\'m</text>'
+                f'<text x="{px}" y="90" font-size="37" font-weight="800">{first} {rest[0]}</text>'
+                f'<text x="{px}" y="130" font-size="37" font-weight="800">{" ".join(rest[1:])}</text>'
+                f'<text x="{px}" y="168" font-size="17" font-weight="600">Senior Full Stack &amp; AI</text>'
+                f'<text x="{px}" y="190" font-size="17" font-weight="600">Automation Engineer</text>'
+                f'<text x="{px}" y="217" font-size="14.5" fill-opacity=".9">{escape(CV["location"])}</text>')
+    else:
+        text = (f'<text x="{px}" y="50" font-size="15" font-weight="600" fill-opacity=".9">Hi, I\'m</text>'
+                f'<text x="{px}" y="96" font-size="43" font-weight="800">{escape(DATA["profile"]["name"])}</text>'
+                f'<text x="{px}" y="128" font-size="19" font-weight="600">{escape(name)}</text>'
+                f'<text x="{px}" y="153" font-size="14.5" fill-opacity=".9">{escape(CV["location"])}  ·  ERP, SaaS, AI, GIS &amp; 3D  ·  Remote or hybrid</text>')
+    dots = "".join(f'<circle cx="{w - 18 - c*18}" cy="{20 + r*18}" r="1.7" fill="#fff" fill-opacity="{max(0, .5 - .05*c - .04*r):.2f}"/>'
+                   for c in range(6 if mobile else 10) for r in range(6))
+    label = f'{DATA["profile"]["name"]}, {name}, {CV["location"]}'
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{height}" viewBox="0 0 {w} {height}" role="img" aria-label="{escape(label)}">
+<title>{escape(label)}</title>
+<style>text{{font-family:{SANS};fill:#fff}}
+@keyframes flow{{from{{transform:translateX(0)}}to{{transform:translateX(-{w}px)}}}}
+.f1{{animation:flow 16s linear infinite}}.f2{{animation:flow 24s linear infinite}}
+@media (prefers-reduced-motion:reduce){{.f1,.f2{{animation:none}}}}</style>
+<defs><clipPath id="c"><rect width="{w}" height="{height}" rx="16"/></clipPath>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{FLAG_RED}"/><stop offset=".55" stop-color="#C4001A"/><stop offset="1" stop-color="#7A0A2C"/></linearGradient></defs>
+<g clip-path="url(#c)"><rect width="{w}" height="{height}" fill="url(#g)"/>{dots}
+<path class="f2" d="{wave(base - 9, 13)}" fill="#fff" fill-opacity=".28"/>
+<path class="f1" d="{wave(base, 11)}" fill="#fff"/>
+{text}
+{nums.replace('fill="#1f2328"', 'style="fill:#1f2328"').replace('fill="#59636e"', 'style="fill:#59636e"')}</g>
+<rect x=".5" y=".5" width="{w-1}" height="{height-1}" rx="16" fill="none" stroke="#d1d9e0" stroke-opacity=".7"/>
 </svg>
 '''
 
@@ -819,28 +839,27 @@ def horus_card(t):
     y, h = 92, 112
     box(28, y, 150, h, "Browser", ["Analyst opens", "/warroom in the hub"], t["muted"])
     box(214, y, 300, h, "Hub gateway", ["Admin session + role check on every call",
-                                        "43 allow-listed API routes, nothing else",
+                                        "Allow-listed API routes, nothing else",
                                         "SSRF and ../ path tricks refused"], t["s1"])
     box(550, y, 282, h, "HORUS app", ["Next.js 16 + MapLibre 3D globe",
                                       "Open-source OSIRIS (MIT), pinned to",
                                       "one reviewed commit, white-labelled"], t["s1"])
     arrow(178, 214, y + h / 2)
     arrow(514, 550, y + h / 2)
-    tiles = [("AI forecasts kept", ["Broken replies repaired,", "every run kept, Run again"], t["s2"]),
+    tiles = [("AI forecasts kept", ["Runs archived, compared,", "scored against reality"], t["s2"]),
              ("CCTV relay", ["City HLS cameras played", "through one origin"], t["s1"]),
              ("Idle power saving", ["GPU 973 → 39 ms/s", "when nobody is watching"], t["s1"]),
-             ("White-label build", ["10 patch scripts, each", "fails if upstream drifts"], t["s1"])]
+             ("White-label build", ["Patch scripts that fail", "loudly if upstream drifts"], t["s1"])]
     tw, gap, ty = (W - 56 - 3 * 14) / 4, 14, 232
     for k, (title, lines, accent) in enumerate(tiles):
         box(28 + k * (tw + gap), ty, tw, 104, title, lines, accent)
-    out.append(f'<text x="28" y="{ty + 136}" font-size="11.5" class="m">38 commits, Jul–Oct 2026. OSIRIS is '
+    out.append(f'<text x="28" y="{ty + 136}" font-size="11.5" class="m">OSIRIS is '
                'MIT-licensed; HORUS is my integration, security and white-label layer on top of it,</text>')
     out.append(f'<text x="28" y="{ty + 154}" font-size="11.5" class="m">running inside the AI operations hub I build '
                'at KOMINA, next to Juno 3D GIS and the document-automation tools.</text>')
     return svg(height, "\n".join(out), t, "HORUS architecture")
 
 
-# ------------------------------------------------------------- category banner
 def live_total(projects):
     return sum(p.get("live_count", p.get("count", 1)) for p in projects if p["live"])
 
@@ -849,98 +868,6 @@ def repo_total(projects):
     return sum(p.get("count", 1) for p in projects)
 
 
-def category_banner(t, cat, idx, total):
-    act = DATA["category_activity"][cat["key"]]
-    height = 124
-    out = [
-        f'<rect x="1" y="18" width="4" height="{height-36}" rx="2" fill="{t["s1"]}"/>',
-        f'<text x="28" y="36" font-size="11" font-weight="700" class="m n" letter-spacing="1">'
-        f'CATEGORY {idx:02d} / {total:02d}</text>',
-        f'<text x="28" y="64" font-size="20" font-weight="700">{escape(cat["title"])}</text>',
-    ]
-    for j, line in enumerate(wrap(cat["tagline"], 62)[:2]):
-        out.append(f'<text x="28" y="{88 + j*17}" font-size="12.5" class="m">{escape(line)}</text>')
-    # stats
-    stats = [("REPOS", fmt(repo_total(cat["projects"]))), ("COMMITS", fmt(act["commits"])),
-             ("LIVE", fmt(live_total(cat["projects"])))]
-    sx = 520
-    for k, (label, value) in enumerate(stats):
-        x = sx + k * 104
-        out.append(f'<text x="{x}" y="36" font-size="10.5" font-weight="700" class="m" letter-spacing=".6">{label}</text>')
-        out.append(f'<text x="{x}" y="60" font-size="22" font-weight="700">{value}</text>')
-    # sparkline of weekly commits in the activity window
-    series = DATA["category_weekly"][cat["key"]]
-    weeks = DATA["category_weeks"]
-    smax = max(series) or 1
-    x0, x1, base, h = 520, W - 28, 100, 26
-    slot = (x1 - x0) / len(series)
-    bw = max(2.5, slot - 2)
-    out.append(f'<line x1="{x0}" x2="{x1}" y1="{base+0.5}" y2="{base+0.5}" stroke="{t["grid"]}"/>')
-    for i, v in enumerate(series):
-        bh = max(1.5, h * v / smax) if v else 0
-        if bh:
-            out.append(f'<rect class="col" style="animation-delay:{i*0.015:.2f}s" x="{x0 + i*slot:.1f}" '
-                       f'y="{base-bh:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="1" fill="{t["s1"]}"/>')
-    abbr = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
-    lab = lambda m: f"{abbr[int(m[5:7]) - 1]} '{m[2:4]}"
-    out.append(f'<text x="{x0}" y="{base+15}" font-size="10" class="m">{lab(weeks[0])}</text>')
-    out.append(f'<text x="{(x0+x1)/2:.0f}" y="{base+15}" font-size="10" class="m" text-anchor="middle">commits / week</text>')
-    out.append(f'<text x="{x1}" y="{base+15}" font-size="10" class="m" text-anchor="end">now</text>')
-    return svg(height, "\n".join(out), t, cat["title"])
-
-
-# ------------------------------------------------------------------ hero terminal
-def hero_terminal():
-    h = DATA["hero"]
-    red, violet, fg, mute = "#F2545B", "#B49CF6", "#e6edf3", "#9198a1"
-    lines = []
-    for cmd, output in h["lines"]:
-        lines.append(("cmd", cmd))
-        lines.append(("out", output))
-    top, step = 66, 25
-    height = top + step * len(lines) + 14
-    body = [
-        f'<rect x="0.5" y="0.5" width="{W-1}" height="{height-1}" rx="12" fill="#0d1117" stroke="#30363d"/>',
-        f'<path d="M0.5 36 H{W-0.5}" stroke="#30363d"/>',
-        '<circle cx="24" cy="18" r="6" fill="#ff5f57"/><circle cx="44" cy="18" r="6" fill="#febc2e"/>'
-        '<circle cx="64" cy="18" r="6" fill="#28c840"/>',
-        f'<text x="{W/2}" y="22" font-size="12" fill="{mute}" text-anchor="middle" class="n">{escape(h["title"])}</text>',
-    ]
-    delay = 0.3
-    for i, (kind, text) in enumerate(lines):
-        y = top + i * step
-        if kind == "cmd":
-            body.append(f'<text x="28" y="{y}" font-size="15" class="n type" style="animation-delay:{delay:.2f}s">'
-                        f'<tspan fill="{red}" font-weight="700">$ </tspan><tspan fill="{fg}">{escape(text)}</tspan></text>')
-            delay += 0.9
-        else:
-            parts = text.split("**")
-            bold = ' font-weight="700"'
-            spans = "".join(
-                f'<tspan fill="{fg if k % 2 else mute}"{bold if k % 2 else ""}>{escape(c)}</tspan>'
-                for k, c in enumerate(parts))
-            body.append(f'<text x="28" y="{y}" font-size="14" class="n show" style="animation-delay:{delay:.2f}s">{spans}</text>')
-            delay += 0.45
-    cy = top + (len(lines) - 1) * step
-    body.append(f'<rect class="cur" x="{28 + 8.6 * (len(lines[-1][1].replace("**", "")) + 1):.0f}" y="{cy-13}" '
-                f'width="9" height="17" fill="{violet}" style="animation-delay:{delay:.2f}s"/>')
-    style = (
-        f"<style>text{{font-family:{MONO}}}.n{{font-family:{MONO}}}"
-        "@keyframes type{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}"
-        "@keyframes show{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}"
-        "@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}"
-        ".type{animation:type .8s steps(28,end) both}.show{animation:show .4s ease-out both}"
-        ".cur{animation:blink 1s step-end infinite}"
-        "@media (prefers-reduced-motion:reduce){.type,.show,.cur{animation:none}}</style>"
-    )
-    return (
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{height}" viewBox="0 0 {W} {height}" '
-        f'role="img" aria-label="{escape(h["alt"])}">\n<title>{escape(h["alt"])}</title>\n{style}\n'
-        + "\n".join(body) + "\n</svg>\n"
-    )
-
-
-# ------------------------------------------------------------- README section
 def chips(stack):
     # non-breaking spaces keep each tag on one line ("PHP&nbsp;8.1")
     return " ".join(f"<code>{escape(part.strip()).replace(' ', '&nbsp;')}</code>" for part in stack.split("·"))
@@ -954,92 +881,6 @@ def status_label(p):
     return "🟢 <sub>live</sub>" if lc == n else f"🟢 <sub>{lc}/{n} live</sub>"
 
 
-def project_rows(projects):
-    """Full-width HTML table: GitHub sizes tables to their content, so the
-    long description cells stretch every table edge to edge."""
-    rows = ['<table>', '<thead><tr>',
-            '<th align="left" width="30%">Project</th>',
-            '<th align="left" width="32%">Main function</th>',
-            '<th align="left" width="38%">What makes it notable</th>',
-            '</tr></thead>', '<tbody>']
-    for p in projects:
-        n = p.get("count", 1)
-        name = f'<a href="{p["url"]}">{escape(p["name"])}</a>' if p.get("url") else escape(p["name"])
-        count = f" <sub>×{n}</sub>" if n > 1 else ""
-        public = " 🔓" if p.get("public") else ""
-        rows.append(
-            f'<tr><td valign="top"><b>{name}</b>{count}{public}<br/>{status_label(p)} <sub>· since {p["year"]}</sub><br/>{chips(p["stack"])}</td>'
-            f'<td valign="top">{escape(p["function"])}</td>'
-            f'<td valign="top">{escape(p["highlights"])}</td></tr>')
-    rows += ["</tbody>", "</table>"]
-    return "\n".join(rows)
-
-
-def picture(name, alt):
-    return (f'<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="assets/{name}-dark.svg"/>\n'
-            f'  <img width="100%" alt="{escape(alt, {chr(34): "&quot;"})}" src="assets/{name}-light.svg"/>\n</picture>')
-
-
-def readme_projects(catalog):
-    cats = catalog["categories"]
-    out = []
-    total_repos = sum(repo_total(c["projects"]) for c in cats)
-    out.append(f"<sub>{total_repos} project repositories in {len(cats)} categories. Open a category to see each "
-               "project: what it does first, then what makes it interesting. 🟢 in production · "
-               "⚪ delivered, internal or staging · ×N groups sibling repositories.</sub>\n")
-    out.append(pic("universe", "Project universe treemap: every catalogued project grouped by domain, tile area "
-                   "growing with commits. Largest: " + "; ".join(
-                       f'{u["name"]} {fmt(u["commits"])}' for u in sorted(DATA["universe"], key=lambda u: -u["commits"])[:8])))
-    out.append("<table>")
-    for i in range(0, len(cats), 2):
-        out.append("<tr>")
-        for c in cats[i:i + 2]:
-            act = DATA["category_activity"][c["key"]]
-            out.append(
-                f'<td width="50%" valign="top"><a href="#cat-{c["key"]}"><b>{c["emoji"]} {escape(c["title"])}</b></a><br/>'
-                f'<sub>{repo_total(c["projects"])} repos · {fmt(act["commits"])} commits · '
-                f'{live_total(c["projects"])} live</sub><br/>{escape(c["tagline"])}</td>')
-        out.append("</tr>")
-    out.append("</table>\n")
-    for c in cats:
-        act = DATA["category_activity"][c["key"]]
-        alt = (f'{c["title"]}: {repo_total(c["projects"])} repositories, {fmt(act["commits"])} commits, '
-               f'{live_total(c["projects"])} live. {c["tagline"]}')
-        out.append(f'<a id="cat-{c["key"]}"></a>\n')
-        out.append(picture(f"cat-{c['key']}", alt) + "\n")
-        n = repo_total(c["projects"])
-        out.append(f'<details>\n<summary><b>See all {len(c["projects"])} projects</b> <sub>· {n} repos · '
-                   f'{live_total(c["projects"])} live</sub></summary>\n\n{project_rows(c["projects"])}\n\n</details>\n')
-        out.append('<div align="right"><sub><a href="#projects">↑ back to categories</a></sub></div>\n')
-    collab = catalog["collaborations"]
-    out.append('<a id="cat-collab"></a>\n')
-    out.append(f"**🤝 Collaborations & open source** <sub>— {len(collab)} repos</sub>\n")
-    out.append(project_rows(collab))
-    return "\n".join(out)
-
-
-def readme_stack_table():
-    spec = DATA["stack_commits"]
-    total = sum(r["value"] for r in spec["rows"])
-    repos = sum(r["repos"] for r in spec["rows"])
-    rows = ['<table>', '<thead><tr>',
-            '<th align="left" width="26%">Main stack</th>',
-            '<th align="right" width="8%">Repos</th>',
-            '<th align="right" width="11%">Commits</th>',
-            '<th align="right" width="9%">Share</th>',
-            '<th align="left" width="46%">Typical projects</th>',
-            '</tr></thead>', '<tbody>']
-    for r in spec["rows"]:
-        rows.append(f'<tr><td><b>{escape(r["label"])}</b></td><td align="right">{r["repos"]}</td>'
-                    f'<td align="right"><code>{fmt(r["value"])}</code></td>'
-                    f'<td align="right">{100 * r["value"] / total:.1f}%</td><td>{escape(r["examples"])}</td></tr>')
-    rows.append(f'<tr><td><b>Total</b></td><td align="right"><b>{repos}</b></td>'
-                f'<td align="right"><b><code>{fmt(total)}</code></b></td><td align="right"><b>100%</b></td>'
-                f'<td><sub>All {C["project_repos"]} project repos</sub></td></tr>')
-    rows += ["</tbody>", "</table>"]
-    return "\n".join(rows)
-
-
 def beyond_spec():
     rows = sorted((c for c in BEYOND["categories"] if "sessions" in c), key=lambda c: -c["sessions"])
     return {"title": "Beyond the commit log — work that lives outside GitHub",
@@ -1047,32 +888,6 @@ def beyond_spec():
                         'produced a non-code deliverable · one session can count twice',
             "rows": [{"label": c["short"], "tag": c["lives_in"], "value": c["sessions"],
                       "display": f'{c["sessions"]} sessions'} for c in rows]}
-
-
-def readme_beyond():
-    spec = beyond_spec()
-    rows = ['<table>', '<thead><tr>',
-            '<th align="left" width="24%">Category</th>',
-            '<th align="left" width="26%">What I delivered</th>',
-            '<th align="left" width="40%">Examples</th>',
-            '<th align="right" width="10%">Volume</th>',
-            '</tr></thead>', '<tbody>']
-    for c in sorted(BEYOND["categories"], key=lambda c: -c.get("sessions", 0)):
-        vol = "<br/>".join(f'<code>{c[k]}</code>&nbsp;<sub>{k}</sub>' for k in ("sessions", "designs", "brands") if k in c)
-        rows.append(f'<tr><td valign="top"><b>{c["emoji"]} {escape(c["title"])}</b><br/><sub>{escape(c["lives_in"])}</sub></td>'
-                    f'<td valign="top">{escape(c["what"])}</td>'
-                    f'<td valign="top"><sub>{escape(c["examples"])}</sub></td>'
-                    f'<td valign="top" align="right">{vol}</td></tr>')
-    rows += ["</tbody>", "</table>"]
-    return "\n".join([
-        f'<sub>Not everything ships as a commit. Of <b>{BEYOND["sessions"]} Claude Code sessions</b> since Nov 2025 across '
-        f'{BEYOND["repos_touched"]} repositories, <b>{BEYOND["non_code_sessions"]}</b> produced something that lives outside '
-        'GitHub: decks, estimates, guides, compliance studies, server work, content and data operations. Design work '
-        'comes from Canva. Client names withheld.</sub>\n',
-        pic("beyond", "Beyond GitHub, sessions per deliverable type: "
-            + "; ".join(f'{r["label"]} {r["value"]}' for r in spec["rows"])),
-        "\n".join(rows),
-    ])
 
 
 def cv_text(text):
@@ -1084,155 +899,8 @@ def cv_period(start, end):
     return f"{f(start)} – {f(end)}"
 
 
-def readme_experience():
-    exp = CV["experience"]
-    current = [e for e in exp if e["end"] is None]
-    rows = ['<table>', '<thead><tr>',
-            '<th align="left" width="30%">Role &amp; organisation</th>',
-            '<th align="left" width="16%">Period</th>',
-            '<th align="left" width="54%">Highlights</th>',
-            '</tr></thead>', '<tbody>']
-    for e in exp:
-        now = " 🟢" if e["end"] is None else ""
-        mode = f' · {escape(e["mode"].lower())}' if e.get("mode") else ""
-        bullets = "<br/>".join(f"• {escape(cv_text(h))}" for h in e["highlights"])
-        rows.append(f'<tr><td valign="top"><b>{escape(e["role"])}</b>{now}<br/><sub>{escape(e["org"])}{mode}</sub></td>'
-                    f'<td valign="top"><sub>{cv_period(e["start"], e["end"])}</sub></td>'
-                    f'<td valign="top"><sub>{bullets}</sub></td></tr>')
-    rows += ["</tbody>", "</table>"]
-    lead = (f'<sub>{CV["years"]} years across engineering, product and operations · clients in '
-            f'{", ".join(CV["markets"][:-1])} and {CV["markets"][-1]} · now: '
-            + " and ".join(f'{e["role"]} at {e.get("short", e["org"]).split(" · ")[0]}' for e in current)
-            + f'. 🟢 = current role. Open to {CV["open_to"][0].lower() + CV["open_to"][1:]}.</sub>\n')
-    alt = (f'Career timeline: {len(exp)} roles and {len(CV["education"])} degrees from 2010 to now. '
-           + "; ".join(f'{e["role"]}, {e["org"]}, {cv_period(e["start"], e["end"])}' for e in exp))
-    return "\n".join([lead, pic("career", alt), "\n".join(rows)])
-
-
-def readme_education():
-    edu = ['<table>', '<thead><tr>',
-           '<th align="left" width="34%">Degree</th>', '<th align="left" width="30%">Field</th>',
-           '<th align="left" width="24%">School</th>', '<th align="right" width="12%">Years</th>',
-           '</tr></thead>', '<tbody>']
-    for e in CV["education"]:
-        edu.append(f'<tr><td><b>{escape(e["degree"])}</b></td><td>{escape(e["field"])}</td>'
-                   f'<td>{escape(e["school"])}</td><td align="right"><sub>{e["start"]}–{e["end"]}</sub></td></tr>')
-    edu += ["</tbody>", "</table>", ""]
-    groups = {}
-    for c in CV["certifications"]:
-        groups.setdefault(c["group"], []).append(c)
-    certs = ['<table>', '<thead><tr>', '<th align="left" width="22%">Certifications</th>',
-             '<th align="left" width="78%">Credential · year</th>', '</tr></thead>', '<tbody>']
-    for g, items in groups.items():
-        chips_ = " ".join(f'<code>{escape(c["name"]).replace(" ", "&nbsp;")}{"&nbsp;·&nbsp;" + str(c["year"]) if c["year"] else ""}</code>'
-                          for c in items)
-        certs.append(f'<tr><td valign="top"><b>{escape(g)}</b></td><td>{chips_}</td></tr>')
-    certs += ["</tbody>", "</table>", ""]
-    lead = ["| | |", "|---|---|"]
-    for l in CV["leadership"]:
-        lead.append(f'| 🏅 **{escape(l["role"])}** · {escape(l["org"])} | {escape(l["what"])} · {escape(l["when"])} |')
-    lead.append("| 🗣️ **Languages** | " + " · ".join(f'{x["name"]} ({x["level"]})' for x in CV["languages"]) + " |")
-    return "\n".join(edu + certs + lead)
-
-
-def readme_skills():
-    rows = ['<table>', '<thead><tr>', '<th align="left" width="24%">Skill area</th>',
-            '<th align="left" width="76%">Tools &amp; techniques</th>', '</tr></thead>', '<tbody>']
-    for k in CV["skills"]:
-        rows.append(f'<tr><td valign="top"><b>{k["emoji"]} {escape(k["area"])}</b></td><td>{escape(k["items"])}</td></tr>')
-    rows += ["</tbody>", "</table>"]
-    return "\n".join(rows)
-
-
 GALLERY = json.loads((ROOT / "data" / "gallery.json").read_text())
-
-
-def readme_about():
-    """Reviewer-first card: who I am, what I do, the numbers and how to reach me."""
-    t = DATA["totals"]
-    now = [e for e in CV["experience"] if e["end"] is None]
-    short = lambda e: "Newtype" if "Newtype" in e["org"] else e.get("short", e["org"]).split(" · ")[0]
-    roles = escape(" · ".join(f'{e["role"].replace("Chief Technology Officer", "CTO")} @ {short(e)}' for e in reversed(now)))
-    facts = [
-        ("💼", "Role", f'{escape(CV["headline"])}'),
-        ("🏢", "Now", roles),
-        ("🗓️", "Experience", f'{CV["years"]} years · M.T., Institut Teknologi Bandung'),
-        ("📍", "Based in", f'{escape(CV["location"])} 🇮🇩 · clients in {", ".join(CV["markets"][:-1])} &amp; {CV["markets"][-1]}'),
-        ("🧰", "Daily tools", "Laravel · TypeScript &amp; Node · React &amp; Vue · Python · n8n · WordPress · Docker"),
-        ("📈", "Track record", f'{C["repositories"]} repos · {C["project_repos"]} projects · {C["live"]} live · '
-                              f'{fmt(t["commits"])} commits · 10k+ tests'),
-        ("🎯", "Looking for", escape(CV["open_to"]).replace(" · ", " — ")),
-    ]
-    rows = "<br/>\n      ".join(f'{e} <b>{k}</b> — {v}' for e, k, v in facts)
-    return f'''<table>
-  <tr>
-    <td width="150" align="center" valign="top">
-      <a href="https://github.com/auliamuslim"><img src="https://avatars.githubusercontent.com/u/5130100?v=4" width="128" alt="Aulia Muslim Hidayatullah"/></a><br/>
-      <sub><b>@auliamuslim</b></sub><br/>
-      <img src="https://img.shields.io/badge/Open_to-Senior_·_SRE_·_AI_roles-0CA30C?style=flat-square" alt="Open to senior full stack, SRE or AI automation roles"/>
-    </td>
-    <td valign="top">
-      I build the software that organisations actually run on: ERPs for government labs, complete university systems,
-      courier SaaS and online stores. Around them I build AI tools that turn meetings, forms and recordings into finished
-      documents. I also keep the servers running, and make sure the sites turn up in Google and in AI answers.<br/><br/>
-      {rows}<br/><br/>
-      🔒 Most of this is private client work under NDA, so names are left out here. <a href="mailto:auliamuslim@gmail.com">I'm happy to walk you through any of it.</a>
-    </td>
-  </tr>
-</table>'''
-
-
-def readme_gallery():
-    tiles = GALLERY["tiles"]
-    out = ['<table>']
-    row = []
-
-    def cell(tile, span):
-        if tile.get("picture"):
-            img = (f'<picture><source media="(prefers-color-scheme: dark)" srcset="assets/{tile["picture"]}-dark.svg"/>'
-                   f'<img width="100%" alt="{alt_attr(tile["title"] + ". " + tile["caption"])}" '
-                   f'src="assets/{tile["picture"]}-light.svg"/></picture>')
-        else:
-            img = f'<img width="100%" alt="{alt_attr(tile["title"] + ". " + tile["caption"])}" src="assets/{tile["img"]}"/>'
-        width = "" if span == 2 else ' width="50%"'
-        col = ' colspan="2"' if span == 2 else ""
-        return (f'<td{col}{width} valign="top">{img}<br/><b>{escape(tile["title"])}</b><br/>'
-                f'<sub>{escape(tile["caption"])}</sub></td>')
-
-    for tile in tiles:
-        if tile.get("wide"):
-            if row:
-                out.append("<tr>" + "".join(row) + "</tr>")
-                row = []
-            out.append("<tr>" + cell(tile, 2) + "</tr>")
-            continue
-        row.append(cell(tile, 1))
-        if len(row) == 2:
-            out.append("<tr>" + "".join(row) + "</tr>")
-            row = []
-    if row:
-        out.append("<tr>" + "".join(row) + "</tr>")
-    out.append("</table>")
-    return ("<sub>Ten things I've built, shown as they really look. Every screenshot comes from one of the repositories "
-            "(user guides, QA captures or test proofs). Client logos and names are blurred, and the data is demo or "
-            "synthetic.</sub>\n\n" + "\n".join(out))
-
-
-def readme_tldr(catalog):
-    t = DATA["totals"]
-    now = [e for e in CV["experience"] if e["end"] is None]
-    lead = next(e for e in now if "Officer" in e["role"])
-    ai = next(e for e in now if e is not lead)
-    return (
-        f'> **TL;DR** — I\'m Aulia, a {CV["headline"].lower().replace("ai ", "AI ")} from {CV["location"]}. '
-        f'I\'ve been shipping software for {CV["years"]} years. These days I\'m CTO &amp; R&amp;D lead at Newtype '
-        f'(since {lead["start"][:4]}), and I build AI, GIS and 3D tools as a {ai["role"].lower().replace(" ai ", " AI ")} '
-        f'at {ai.get("short", ai["org"]).split(" · ")[0]}. '
-        f'On GitHub that comes to **{C["repositories"]} repositories**: {C["project_repos"]} real projects, '
-        f'{C["live"]} of them running in production, and **{fmt(t["commits"])} commits**. About {t["ai_share"]}% of '
-        f'those I wrote together with Claude Code. '
-        f'I\'m open to {CV["open_to"][0].lower() + CV["open_to"][1:].replace(" · ", ", ")}.'
-    )
+FLAGSHIPS = json.loads((ROOT / "data" / "flagships.json").read_text())
 
 
 def readme_ai_profile(catalog):
@@ -1294,8 +962,9 @@ def readme_ai_profile(catalog):
         vol = ", ".join(f"{k}: {b[k]}" for k in ("sessions", "designs", "brands") if k in b)
         out.append(f"    - {{name: {q(b['title'])}, {vol}, lives_in: {q(b['lives_in'])}}}")
     out.append("spotlight:")
-    out += ['  - {name: "HORUS", what: "Self-hosted, hardened and white-labelled 3D OSINT war-room globe (built on MIT-licensed OSIRIS) inside an AI operations hub", commits: 38, period: "2026-07..2026-10"}',
-            '  - {name: "Juno 3D GIS", what: "Map area to glTF 3D model; GeoLibre, QGIS, Unity, npm/CLI, CesiumJS and WordPress front ends", version: "5.21", releases: 173, commits: 335, test_suites: "150+"}']
+    out += ['  - {name: "HORUS", what: "Self-hosted, hardened and white-labelled 3D OSINT war-room globe (built on MIT-licensed OSIRIS) inside an AI operations hub", period: "2026-07..2026-12"}',
+            '  - {name: "Juno 3D GIS", what: "Map area to glTF 3D model; GeoLibre, QGIS, Unity, npm/CLI, CesiumJS and WordPress front ends", version: "6.21", releases: 279, test_suites: 260}',
+            '  - {name: "AI roleplay trainer", what: "Voice conversation practice with lip-synced 3D avatars, coaching reports and a tested knowledge base", version: "1.143", automated_tests: 967}']
     out.append("featured_work:")
     out += [f"  - {q(tile['title'])}" for tile in GALLERY["tiles"]]
     out.append("ai_in_products:")
@@ -1311,87 +980,199 @@ def alt_attr(text):
     return escape(text, {'"': "&quot;"})
 
 
+
+def alt_attr(text):
+    return escape(text, {'"': "&quot;"})
+
+
 def pic(name, alt):
-    return (f'<picture>\n  <source media="(prefers-color-scheme: dark)" srcset="assets/{name}-dark.svg"/>\n'
-            f'  <img width="100%" alt="{alt_attr(alt)}" src="assets/{name}-light.svg"/>\n</picture>\n')
+    """Theme- and width-aware chart: phones get their own, larger-type drawing."""
+    return (f'<p><picture>\n'
+            f'  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/{name}-dark.svg"/>\n'
+            f'  <source media="(max-width: 640px)" srcset="assets/m/{name}-light.svg"/>\n'
+            f'  <source media="(prefers-color-scheme: dark)" srcset="assets/{name}-dark.svg"/>\n'
+            f'  <img width="100%" alt="{alt_attr(alt)}" src="assets/{name}-light.svg"/>\n</picture></p>\n')
+
+
+def fold(summary, body, extra=""):
+    return f'<details>\n<summary>{summary}</summary>\n<br/>\n\n{body}\n\n{extra}</details>\n'
+
+
+def stacked(rows):
+    """One-column table: reads the same on a phone and on a desktop."""
+    return "\n".join(["<table>"] + [f'<tr><td width="1200" valign="top">{r}</td></tr>' for r in rows] + ["</table>"])
+
+
+def readme_hero():
+    t = DATA["totals"]
+    alt = (f'{DATA["profile"]["name"]}, {CV["headline"]}, {CV["location"]}. {CV["years"]} years, '
+           f'{C["repositories"]} repositories, {C["project_repos"]} projects, {C["live"]} live, {fmt(t["commits"])} commits')
+    return (f'<picture>\n  <source media="(max-width: 640px)" srcset="assets/m/hero.svg"/>\n'
+            f'  <img width="100%" alt="{alt_attr(alt)}" src="assets/hero.svg"/>\n</picture>')
+
+
+def readme_about():
+    t = DATA["totals"]
+    return f'''I build the software organisations run on every day: ERPs for government labs, full university systems, courier SaaS,
+tills and online stores. Around them I build AI tools that turn meetings, forms and recordings into finished documents,
+and 3D tools that turn a map into a model.
+
+- **Now:** CTO &amp; R&amp;D Lead at Newtype (since 2012), and Full Stack &amp; AI Engineer at KOMINA
+- **Background:** {CV["years"]} years of shipping, M.T. from Institut Teknologi Bandung
+- **Clients in:** {", ".join(CV["markets"][:-1])} and {CV["markets"][-1]}
+- **Daily tools:** Laravel, TypeScript and Node, React and Vue, Python, n8n, WordPress, Docker
+- **How I work:** {t["ai_share"]}% of my {fmt(t["commits"])} commits were written together with Claude Code, with tests and reviews before anything ships
+- **Open to:** {CV["open_to"][0].lower() + CV["open_to"][1:].replace(" · ", ", ")}
+
+<sub>🔒 Most of this is private client work under NDA, so client names are left out. <a href="mailto:auliamuslim@gmail.com">Ask me</a> and I'll walk you through any of it.</sub>'''
+
+
+def readme_gallery():
+    out, row = ["<table>"], []
+
+    def cell(tile, wide):
+        img = f'<img width="100%" alt="{alt_attr(tile["title"] + ". " + tile["caption"])}" src="assets/gallery/{tile["img"]}.jpg"/>'
+        attrs = ' colspan="2"' if wide else ' width="50%"'
+        return (f'<td{attrs} valign="top"><a href="assets/gallery/{tile["img"]}.jpg">{img}</a><br/>'
+                f'<b>{escape(tile["title"])}</b><br/><sub>{escape(tile["caption"])}</sub></td>')
+
+    for tile in GALLERY["tiles"]:
+        if tile.get("wide"):
+            out.append("<tr>" + cell(tile, True) + "</tr>")
+            continue
+        row.append(cell(tile, False))
+        if len(row) == 2:
+            out.append("<tr>" + "".join(row) + "</tr>")
+            row = []
+    assert not row, "gallery tiles must pair up"
+    return "\n".join(out + ["</table>"])
 
 
 def readme_glance():
     t, ns = DATA["totals"], DATA["now_shipping"]
-    impact = "; ".join(f'{i["value"]} {i["label"]} ({i["note"]})' for i in DATA["impact"])
     return "\n".join([
         pic("stats", f'{C["repositories"]} repositories, {fmt(t["commits"])} commits, {t["active_days"]} active days, '
                      f'{C["live"]} systems in production, {t["ai_share"]}% of commits paired with Claude Code'),
         pic("now-shipping", f'Now shipping, last 30 days: {fmt(ns["total"])} commits. Busiest: '
             + "; ".join(f'{r["name"]} {fmt(r["commits"])}' for r in ns["rows"])),
-        pic("impact", "Impact highlights: " + impact),
-        pic("timeline", "Journey: " + "; ".join(f'{i["year"]} {i["title"]}: {i["text"]}' for i in DATA["timeline"])),
+        pic("impact", "Impact highlights: " + "; ".join(f'{i["value"]} {i["label"]} ({i["note"]})' for i in DATA["impact"])),
     ])
+
+
+def readme_experience():
+    exp = CV["experience"]
+
+    def item(e):
+        now = " 🟢" if e["end"] is None else ""
+        mode = f' · {escape(e["mode"].lower())}' if e.get("mode") else ""
+        return (f'<b>{escape(e["role"])}</b>{now}<br/>{escape(e["org"])}{mode} · <sub>{cv_period(e["start"], e["end"])}</sub><br/><br/>'
+                + "<br/>".join(f"• {escape(cv_text(h))}" for h in e["highlights"]))
+
+    alt = (f'Career timeline: {len(exp)} roles and {len(CV["education"])} degrees from 2010 to now. '
+           + "; ".join(f'{e["role"]}, {e["org"]}, {cv_period(e["start"], e["end"])}' for e in exp))
+    return "\n".join([pic("career", alt), stacked([item(e) for e in exp[:4]]) + "\n",
+                      fold(f"<b>Earlier roles, {exp[-1]['start'][:4]} to {exp[4]['start'][:4]}</b> <sub>· {len(exp) - 4} more</sub>",
+                           stacked([item(e) for e in exp[4:]])),
+                      fold("<b>The journey in one picture</b>", pic("timeline", "Journey: " + "; ".join(
+                          f'{i["year"]} {i["title"]}: {i["text"]}' for i in DATA["timeline"])))])
+
+
+def project_rows(projects):
+    def item(p):
+        n = p.get("count", 1)
+        name = f'<a href="{p["url"]}">{escape(p["name"])}</a>' if p.get("url") else escape(p["name"])
+        count = f" <sub>×{n}</sub>" if n > 1 else ""
+        public = " 🔓" if p.get("public") else ""
+        return (f'<b>{name}</b>{count}{public} {status_label(p)}<br/>{escape(p["function"])}.<br/>'
+                f'<sub>{escape(p["highlights"])}</sub><br/>{chips(p["stack"])}')
+    return stacked([item(p) for p in projects])
+
+
+def readme_projects(catalog):
+    cats = catalog["categories"]
+    out = [f"{C['project_repos']} project repositories in {len(cats)} groups. Tap a group to open it. "
+           "🟢 is running in production, ⚪ is delivered, internal or in staging, and ×N means sibling repositories.\n",
+           pic("universe", "Projects by domain, sized by commits: " + "; ".join(
+               f'{r["label"]} {fmt(r["value"])}' for r in DATA["domains"]["rows"]))]
+    for c in cats:
+        n, live = repo_total(c["projects"]), live_total(c["projects"])
+        out.append(fold(f'<b>{c["emoji"]} {escape(c["title"])}</b> <sub>· {n} repos · {live} live · '
+                        f'{fmt(DATA["category_activity"][c["key"]]["commits"])} commits</sub>',
+                        escape(c["tagline"]) + ".\n\n" + project_rows(c["projects"])))
+    collab = catalog["collaborations"]
+    out.append(fold(f"<b>🤝 Collaborations &amp; open source</b> <sub>· {len(collab)} repos</sub>", project_rows(collab)))
+    hidden = C["repositories"] - C["project_repos"] - 1
+    out.append(f"<sub>Not listed: {hidden} version-pinned baselines, forks, archives and empty placeholders.</sub>")
+    return "\n".join(out)
+
+
+def readme_flagships():
+    out = []
+    for f in FLAGSHIPS:
+        live = " 🟢" if f["live"] else ""
+        body = (escape(f["what"]) + "\n\n" + "\n".join(f"- {escape(x)}" for x in f["points"])
+                + "\n\n" + " ".join(f"<code>{escape(x)}</code>" for x in f["stack"]))
+        out.append(fold(f'<b>{f["emoji"]} {escape(f["title"])}</b>{live} <sub>· {escape(f["when"])}</sub>', body))
+    return "\n".join(out)
 
 
 def readme_activity():
     import datetime as dt
-    w = DATA["window"]
-    abbr = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
-    end = dt.date.fromisoformat(w["end"])
-    bd = dt.date.fromisoformat(w["busiest_day"])
+    w, grid = DATA["window"], DATA["punchcard"]
+    end, bd = dt.date.fromisoformat(w["end"]), dt.date.fromisoformat(w["busiest_day"])
     peak = max(DATA["weekly"], key=lambda x: x["human"] + x["ai"])
-    pkd = dt.date.fromisoformat(peak["week"])
-    grid = DATA["punchcard"]
     best = max(((d, h) for d in range(7) for h in range(24)), key=lambda q: grid[q[0]][q[1]])
     days = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
-    return "\n".join([
-        "<sub>Every chart counts all repositories I own or contribute to, private ones included: my own commits plus "
-        "Claude Code sessions in my repositories. Upstream and other contributors are excluded. "
-        f"Window: <b>1 Dec 2025 → {end.day} {abbr[end.month-1]} {end.year}</b>, times in WIB (UTC+7).</sub>\n",
-        pic("activity", f'Weekly commits since December 2025, hand-written vs Claude Code: {fmt(w["commits"])} commits, '
-                        f'peak week of {fmt(peak["human"] + peak["ai"])} starting {pkd.day} {abbr[pkd.month-1]} {pkd.year}'),
-        pic("growth", f'Cumulative commits since 1 December 2025, reaching {fmt(w["commits"])}; '
-                      f'{round(100 * w["ai"] / max(1, w["commits"]))}% paired with Claude Code'),
-        pic("heatmap", f'Daily commit calendar since December 2025: {fmt(w["commits"])} commits on {w["active_days"]} of '
-                       f'{w["days"]} days, longest streak {w["longest_streak"]} days, busiest day {bd.day} '
-                       f'{abbr[bd.month-1]} {bd.year} with {w["busiest_count"]} commits'),
-        pic("punchcard", f'Commits by weekday and hour in WIB since December 2025; busiest slot '
-                         f'{days[best[0]]} {best[1]:02d}:00'),
+    more = "\n".join([
+        pic("growth", f'Cumulative commits since 1 December 2025, reaching {fmt(w["commits"])}'),
+        pic("punchcard", f'Commits by weekday and hour in WIB; busiest slot {days[best[0]]} {best[1]:02d}:00'),
         pic("top-projects", "Most active projects since December 2025: "
-            + "; ".join(f'{r["label"]} {fmt(r["value"])}' for r in DATA["top_projects"]["rows"])),
-        pic("domains", "All-time commits per domain: "
-            + "; ".join(f'{r["label"]} {fmt(r["value"])}' for r in DATA["domains"]["rows"])),
-    ])
+            + "; ".join(f'{r["label"]} {fmt(r["value"])}' for r in DATA["top_projects"]["rows"]))])
+    return "\n".join([
+        f"My own commits plus Claude Code sessions in my repositories, private ones included, from 1 Dec 2025 to "
+        f"{end.day} {MONTHS[end.month-1]} {end.year}. Other contributors are left out.\n",
+        pic("activity", f'Weekly commits since December 2025, hand-written vs Claude Code: {fmt(w["commits"])} commits, '
+                        f'peak week {fmt(peak["human"] + peak["ai"])}'),
+        pic("heatmap", f'Daily commit calendar: {w["active_days"]} active days of {w["days"]}, longest streak '
+                       f'{w["longest_streak"]} days, busiest day {bd.day} {MONTHS[bd.month-1]} {bd.year} with {w["busiest_count"]} commits'),
+        fold("<b>More charts</b> <sub>· momentum, working hours, busiest projects</sub>", more)])
 
 
-def sync_numbers():
-    """Keep the few hand-written figures in README.md in step with the data."""
-    import re
-    path = ROOT / "README.md"
-    text = path.read_text()
-    t = DATA["totals"]
-    stack_total = sum(r["value"] for r in DATA["stack_commits"]["rows"])
-    subs = [
-        (r"badge/Commits-[\d.]+k-", f'badge/Commits-{t["commits"] / 1000:.1f}k-'),
-        (r'alt="[\d.]+k commits"', f'alt="{t["commits"] / 1000:.1f}k commits"'),
-        (r"Terminal intro: \d+ repos, \d+ projects, [\d,]+ commits, \d+ live systems, \d+% AI-paired",
-         f'Terminal intro: {C["repositories"]} repos, {C["project_repos"]} projects, {fmt(t["commits"])} commits, '
-         f'{C["live"]} live systems, {t["ai_share"]}% AI-paired'),
-        (r"badge/Repositories-\d+-", f'badge/Repositories-{C["repositories"]}-'),
-        (r'alt="\d+ repositories"', f'alt="{C["repositories"]} repositories"'),
-        (r"badge/Live_Systems-\d+-", f'badge/Live_Systems-{C["live"]}-'),
-        (r'alt="\d+ live systems"', f'alt="{C["live"]} live systems"'),
-        (r"\d+% of [\d,]+ commits paired with Claude Code across \d+ repositories",
-         f'{t["ai_share"]}% of {fmt(t["commits"])} commits paired with Claude Code across {t["ai_repos"]} repositories'),
-        (r"add up to the [\d,]+ commits in the \d+ project repos\. The remaining \d+ of the [\d,]+ total",
-         f'add up to the {fmt(stack_total)} commits in the {C["project_repos"]} project repos. The remaining '
-         f'{t["commits"] - stack_total} of the {fmt(t["commits"])} total'),
-        (r'alt="Commits per main stack: [^"]*"',
-         'alt="Commits per main stack: ' + alt_attr("; ".join(
-             f'{r["label"]} {fmt(r["value"])} across {r["repos"]} repo{"s" if r["repos"] != 1 else ""}'
-             for r in DATA["stack_commits"]["rows"])) + '"'),
-    ]
-    for pattern, repl in subs:
-        text, n = re.subn(pattern, lambda m, r=repl: r, text)
-        if not n:
-            print(f"warning: no match for {pattern[:40]}")
-    path.write_text(text)
+def readme_stack():
+    rows = DATA["stack_commits"]["rows"]
+    skills = stacked([f'<b>{k["emoji"]} {escape(k["area"])}</b><br/>{escape(k["items"])}' for k in CV["skills"]])
+    return "\n".join([
+        pic("stack-commits", "Commits per main stack: " + "; ".join(
+            f'{r["label"]} {fmt(r["value"])} across {r["repos"]} repo{"s" if r["repos"] != 1 else ""}' for r in rows)),
+        fold("<b>🧩 Full skills list</b>", skills),
+        fold("<b>📚 Technologies by number of projects</b>", pic("languages", "Project repos using each technology: " + "; ".join(
+            f'{r["label"]} {r["value"]}' for r in DATA["languages"]["rows"])))])
+
+
+def readme_beyond():
+    spec = beyond_spec()
+
+    def item(c):
+        vol = " · ".join(f"{c[k]} {k}" for k in ("sessions", "designs", "brands") if k in c)
+        return f'<b>{c["emoji"]} {escape(c["title"])}</b> <sub>· {vol}</sub><br/>{escape(c["what"])}.<br/><sub>{escape(c["examples"])}</sub>'
+    return "\n".join([
+        f'Not everything ships as a commit. By mid-October 2026, {BEYOND["non_code_sessions"]} of {BEYOND["sessions"]} Claude Code '
+        'sessions had produced something outside GitHub: decks, estimates, guides, compliance studies, server work and content.\n',
+        pic("beyond", "Sessions per deliverable type: " + "; ".join(f'{r["label"]} {r["value"]}' for r in spec["rows"])),
+        fold("<b>What that work looked like</b>",
+             stacked([item(c) for c in sorted(BEYOND["categories"], key=lambda c: -c.get("sessions", 0))]))])
+
+
+def readme_education():
+    out = [f'- **{e["degree"]}**, {escape(e["field"])}, {escape(e["school"])} <sub>({e["start"]}–{e["end"]})</sub>' for e in CV["education"]]
+    out += [f'- 🏅 **{escape(l["role"])}**, {escape(l["org"])}: {escape(l["what"])} <sub>({escape(l["when"])})</sub>' for l in CV["leadership"]]
+    out.append("- 🗣️ **Languages:** " + ", ".join(f'{x["name"]} ({x["level"]})' for x in CV["languages"]) + "\n")
+    groups = {}
+    for c in CV["certifications"]:
+        groups.setdefault(c["group"], []).append(escape(c["name"]) + (f' <sub>{c["year"]}</sub>' if c["year"] else ""))
+    out.append(fold(f'<b>📜 {len(CV["certifications"])} certifications</b>',
+                    stacked([f"<b>{escape(g)}</b><br/>" + " · ".join(v) for g, v in groups.items()])))
+    return "\n".join(out)
 
 
 def inject_readme(marker, section):
@@ -1400,59 +1181,44 @@ def inject_readme(marker, section):
     start, end = f"<!-- {marker}:START -->", f"<!-- {marker}:END -->"
     a, b = text.index(start) + len(start), text.index(end)
     path.write_text(text[:a] + "\n" + section + "\n" + text[b:])
-    print(f"updated README.md {marker.lower()} section")
 
 
 def main():
-    OUT.mkdir(exist_ok=True)
+    import sys
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import mobile_charts
     catalog = json.loads((ROOT / "data" / "projects.json").read_text())
+    (OUT / "m").mkdir(parents=True, exist_ok=True)
     charts = {
-        "stats": stats_card,
-        "activity": activity,
-        "punchcard": punchcard,
-        "top-projects": lambda t: rank_bars(t, DATA["top_projects"]),
-        "domains": lambda t: bars(t, DATA["domains"], share=True),
-        "stack-commits": lambda t: bars(t, DATA["stack_commits"], share=True),
-        "growth": growth,
-        "career": career,
-        "horus": horus_card,
-        "languages": lambda t: bars(t, DATA["languages"]),
-        "timeline": timeline,
-        "beyond": lambda t: rank_bars(t, beyond_spec()),
+        "stats": lambda t, m: stats_card(t), "impact": lambda t, m: impact_wall(t),
+        "now-shipping": lambda t, m: now_shipping(t), "timeline": lambda t, m: timeline(t),
+        "career": lambda t, m: career(t), "horus": lambda t, m: horus_card(t),
+        "universe": lambda t, m: universe(t, m, catalog), "heatmap": heatmap,
+        "activity": lambda t, m: activity(t), "growth": lambda t, m: growth(t), "punchcard": lambda t, m: punchcard(t),
+        "top-projects": lambda t, m: rank_bars(t, DATA["top_projects"]),
+        "stack-commits": lambda t, m: bars(t, DATA["stack_commits"], share=True),
+        "languages": lambda t, m: bars(t, DATA["languages"]),
+        "beyond": lambda t, m: rank_bars(t, beyond_spec()),
     }
-    total = len(catalog["categories"])
-    for i, cat in enumerate(catalog["categories"], 1):
-        charts[f"cat-{cat['key']}"] = lambda t, c=cat, i=i: category_banner(t, c, i, total)
-    for name, fn in charts.items():
+    phone = mobile_charts.build(sys.modules[__name__])
+    assert phone.keys() == charts.keys(), phone.keys() ^ charts.keys()
+    for name in charts:
         for mode, theme in THEMES.items():
-            (OUT / f"{name}-{mode}.svg").write_text(fn(theme))
-            print(f"wrote assets/{name}-{mode}.svg")
-    charts["impact"] = impact_wall
-    charts["now-shipping"] = now_shipping
-    for name in ("impact", "now-shipping"):
-        for mode, theme in THEMES.items():
-            (OUT / f"{name}-{mode}.svg").write_text(charts[name](theme))
-    for mode, theme in THEMES.items():
-        (OUT / f"heatmap-{mode}.svg").write_text(heatmap(theme, mode))
-        (OUT / f"universe-{mode}.svg").write_text(universe(theme, mode, catalog))
-        print(f"wrote assets/heatmap-{mode}.svg, universe-{mode}.svg")
-    (OUT / "hero-terminal.svg").write_text(hero_terminal())
-    (OUT / "banner-header.svg").write_text(banner_header())
+            (OUT / f"{name}-{mode}.svg").write_text(charts[name](theme, mode))
+            (OUT / "m" / f"{name}-{mode}.svg").write_text(phone[name](theme, mode))
+    (OUT / "hero.svg").write_text(hero_banner())
+    (OUT / "m" / "hero.svg").write_text(hero_banner(430, 366, mobile=True))
     (OUT / "banner-footer.svg").write_text(banner_footer())
-    print("wrote assets/hero-terminal.svg, banner-header.svg, banner-footer.svg")
-    inject_readme("TLDR", readme_tldr(catalog))
-    inject_readme("ABOUT", readme_about())
-    inject_readme("GALLERY", readme_gallery())
-    inject_readme("GLANCE", readme_glance())
-    inject_readme("ACTIVITY", readme_activity())
-    inject_readme("PROJECTS", readme_projects(catalog))
-    inject_readme("STACK", readme_stack_table())
-    inject_readme("BEYOND", readme_beyond())
-    inject_readme("EXPERIENCE", readme_experience())
-    inject_readme("EDUCATION", readme_education())
-    inject_readme("SKILLS", readme_skills())
-    inject_readme("AI-PROFILE", readme_ai_profile(catalog))
-    sync_numbers()
+    print(f"wrote {len(charts)} charts for desktop and phone, light and dark")
+    for marker, section in {
+        "HERO": readme_hero(), "ABOUT": readme_about(), "GALLERY": readme_gallery(), "GLANCE": readme_glance(),
+        "EXPERIENCE": readme_experience(), "PROJECTS": readme_projects(catalog), "FLAGSHIPS": readme_flagships(),
+        "HORUS": pic("horus", "HORUS architecture: browser, hub gateway with login and allow-listed routes, 3D globe app, archived AI forecasts"),
+        "ACTIVITY": readme_activity(), "STACK": readme_stack(), "BEYOND": readme_beyond(),
+        "EDUCATION": readme_education(), "AI-PROFILE": readme_ai_profile(catalog),
+    }.items():
+        inject_readme(marker, section)
+    print("updated README.md")
 
 
 if __name__ == "__main__":

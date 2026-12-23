@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="334" viewBox="0 0 430 334" role="img" aria-label="When I ship">
+<title>When I ship</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#e6edf3}.m{fill:#9198a1}.n{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}</style>
+<rect x="0.5" y="0.5" width="429" height="333" rx="12" fill="#0d1117" stroke="#3d444d"/>
+<text x="20" y="36" font-size="19" font-weight="700">When I ship</text>
+<text x="20" y="60" font-size="13.5" class="m">Commits by weekday and two-hour slot, local time</text>
+<text x="20" y="78" font-size="13.5" class="m">(UTC+7)</text>
+<text x="78.4" y="106" font-size="13" class="m" text-anchor="middle">00:00</text>
+<text x="164.9" y="106" font-size="13" class="m" text-anchor="middle">06:00</text>
+<text x="251.4" y="106" font-size="13" class="m" text-anchor="middle">12:00</text>
+<text x="337.9" y="106" font-size="13" class="m" text-anchor="middle">18:00</text>
+<text x="52" y="129" font-size="13" class="m" text-anchor="end">Mon</text>
+<line x1="64" x2="410" y1="124" y2="124" stroke="#21262d"/>
+<circle cx="78.4" cy="124" r="6.2" fill="#F2545B"/>
+<circle cx="107.2" cy="124" r="4.4" fill="#F2545B"/>
+<circle cx="136.1" cy="124" r="5.7" fill="#F2545B"/>
+<circle cx="164.9" cy="124" r="6.9" fill="#F2545B"/>
+<circle cx="193.8" cy="124" r="12.3" fill="#F2545B"/>
+<circle cx="222.6" cy="124" r="11.7" fill="#F2545B"/>
+<circle cx="251.4" cy="124" r="9.3" fill="#F2545B"/>
+<circle cx="280.2" cy="124" r="9.8" fill="#F2545B"/>
+<circle cx="309.1" cy="124" r="8.5" fill="#F2545B"/>
+<circle cx="337.9" cy="124" r="4.9" fill="#F2545B"/>
+<circle cx="366.8" cy="124" r="4.9" fill="#F2545B"/>
+<circle cx="395.6" cy="124" r="5.0" fill="#F2545B"/>
+<text x="52" y="159" font-size="13" class="m" text-anchor="end">Tue</text>
+<line x1="64" x2="410" y1="154" y2="154" stroke="#21262d"/>
+<circle cx="78.4" cy="154" r="4.9" fill="#F2545B"/>
+<circle cx="107.2" cy="154" r="3.4" fill="#F2545B"/>
+<circle cx="136.1" cy="154" r="3.8" fill="#F2545B"/>
+<circle cx="164.9" cy="154" r="8.2" fill="#F2545B"/>
+<circle cx="193.8" cy="154" r="11.0" fill="#F2545B"/>
+<circle cx="222.6" cy="154" r="10.6" fill="#F2545B"/>
+<circle cx="251.4" cy="154" r="10.2" fill="#F2545B"/>
+<circle cx="280.2" cy="154" r="12.5" fill="#F2545B"/>
+<circle cx="309.1" cy="154" r="9.8" fill="#F2545B"/>
+<circle cx="337.9" cy="154" r="7.5" fill="#F2545B"/>
+<circle cx="366.8" cy="154" r="5.6" fill="#F2545B"/>
+<circle cx="395.6" cy="154" r="5.9" fill="#F2545B"/>
+<text x="52" y="189" font-size="13" class="m" text-anchor="end">Wed</text>
+<line x1="64" x2="410" y1="184" y2="184" stroke="#21262d"/>
+<circle cx="78.4" cy="184" r="4.0" fill="#F2545B"/>
+<circle cx="107.2" cy="184" r="1.8" fill="#F2545B"/>
+<circle cx="136.1" cy="184" r="4.6" fill="#F2545B"/>
+<circle cx="164.9" cy="184" r="8.2" fill="#F2545B"/>
+<circle cx="193.8" cy="184" r="11.5" fill="#F2545B"/>
+<circle cx="222.6" cy="184" r="11.0" fill="#F2545B"/>
+<circle cx="251.4" cy="184" r="9.6" fill="#F2545B"/>
+<circle cx="280.2" cy="184" r="10.7" fill="#F2545B"/>
+<circle cx="309.1" cy="184" r="7.9" fill="#F2545B"/>
+<circle cx="337.9" cy="184" r="4.6" fill="#F2545B"/>
+<circle cx="366.8" cy="184" r="5.0" fill="#F2545B"/>
+<circle cx="395.6" cy="184" r="6.3" fill="#F2545B"/>
+<text x="52" y="219" font-size="13" class="m" text-anchor="end">Thu</text>
+<line x1="64" x2="410" y1="214" y2="214" stroke="#21262d"/>
+<circle cx="78.4" cy="214" r="3.6" fill="#F2545B"/>
+<circle cx="107.2" cy="214" r="3.1" fill="#F2545B"/>
+<circle cx="136.1" cy="214" r="3.5" fill="#F2545B"/>
+<circle cx="164.9" cy="214" r="7.3" fill="#F2545B"/>
+<circle cx="193.8" cy="214" r="11.1" fill="#F2545B"/>
+<circle cx="222.6" cy="214" r="10.8" fill="#F2545B"/>
+<circle cx="251.4" cy="214" r="11.4" fill="#F2545B"/>
+<circle cx="280.2" cy="214" r="11.1" fill="#F2545B"/>
+<circle cx="309.1" cy="214" r="8.1" fill="#F2545B"/>
+<circle cx="337.9" cy="214" r="4.6" fill="#F2545B"/>
+<circle cx="366.8" cy="214" r="3.8" fill="#F2545B"/>
+<circle cx="395.6" cy="214" r="3.6" fill="#F2545B"/>
+<text x="52" y="249" font-size="13" class="m" text-anchor="end">Fri</text>
+<line x1="64" x2="410" y1="244" y2="244" stroke="#21262d"/>
+<circle cx="78.4" cy="244" r="3.8" fill="#F2545B"/>
+<circle cx="107.2" cy="244" r="2.7" fill="#F2545B"/>
+<circle cx="136.1" cy="244" r="3.0" fill="#F2545B"/>
+<circle cx="164.9" cy="244" r="6.9" fill="#F2545B"/>
+<circle cx="193.8" cy="244" r="9.3" fill="#F2545B"/>
+<circle cx="222.6" cy="244" r="9.7" fill="#F2545B"/>
+<circle cx="251.4" cy="244" r="8.9" fill="#F2545B"/>
+<circle cx="280.2" cy="244" r="10.9" fill="#F2545B"/>
+<circle cx="309.1" cy="244" r="8.2" fill="#F2545B"/>
+<circle cx="337.9" cy="244" r="4.5" fill="#F2545B"/>
+<circle cx="366.8" cy="244" r="3.5" fill="#F2545B"/>
+<circle cx="395.6" cy="244" r="2.1" fill="#F2545B"/>
+<text x="52" y="279" font-size="13" class="m" text-anchor="end">Sat</text>
+<line x1="64" x2="410" y1="274" y2="274" stroke="#21262d"/>
+<circle cx="78.4" cy="274" r="4.0" fill="#F2545B"/>
+<circle cx="107.2" cy="274" r="3.8" fill="#F2545B"/>
+<circle cx="136.1" cy="274" r="4.3" fill="#F2545B"/>
+<circle cx="164.9" cy="274" r="4.2" fill="#F2545B"/>
+<circle cx="193.8" cy="274" r="6.2" fill="#F2545B"/>
+<circle cx="222.6" cy="274" r="6.1" fill="#F2545B"/>
+<circle cx="251.4" cy="274" r="6.2" fill="#F2545B"/>
+<circle cx="280.2" cy="274" r="5.1" fill="#F2545B"/>
+<circle cx="309.1" cy="274" r="4.6" fill="#F2545B"/>
+<circle cx="337.9" cy="274" r="3.3" fill="#F2545B"/>
+<circle cx="366.8" cy="274" r="4.2" fill="#F2545B"/>
+<circle cx="395.6" cy="274" r="3.0" fill="#F2545B"/>
+<text x="52" y="309" font-size="13" class="m" text-anchor="end">Sun</text>
+<line x1="64" x2="410" y1="304" y2="304" stroke="#21262d"/>
+<circle cx="78.4" cy="304" r="3.1" fill="#F2545B"/>
+<circle cx="107.2" cy="304" r="1.8" fill="#F2545B"/>
+<circle cx="136.1" cy="304" r="2.2" fill="#F2545B"/>
+<circle cx="164.9" cy="304" r="3.0" fill="#F2545B"/>
+<circle cx="193.8" cy="304" r="5.5" fill="#F2545B"/>
+<circle cx="222.6" cy="304" r="4.5" fill="#F2545B"/>
+<circle cx="251.4" cy="304" r="5.2" fill="#F2545B"/>
+<circle cx="280.2" cy="304" r="4.6" fill="#F2545B"/>
+<circle cx="309.1" cy="304" r="4.1" fill="#F2545B"/>
+<circle cx="337.9" cy="304" r="4.3" fill="#F2545B"/>
+<circle cx="366.8" cy="304" r="4.0" fill="#F2545B"/>
+<circle cx="395.6" cy="304" r="5.1" fill="#F2545B"/></svg>

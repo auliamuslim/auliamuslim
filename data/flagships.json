@@ -1,0 +1,346 @@
+[
+  {
+    "emoji": "🏛️",
+    "title": "Government Testing-Lab ERP / CRM",
+    "live": true,
+    "when": "since 2025",
+    "stack": [
+      "Perfex CRM",
+      "CodeIgniter 3",
+      "PHP 8.1",
+      "MySQL",
+      "Vue 3",
+      "Tailwind"
+    ],
+    "what": "Work orders, invoicing, payments and non-tax revenue reporting for a state testing & certification laboratory.",
+    "points": [
+      "26 custom modules, 200+ tables and more than 200 test suites",
+      "Client for the ministry's 81-endpoint reporting API, plus treasury revenue reports",
+      "Bank SNAP virtual accounts with webhooks & auto-recorded payments",
+      "Sister deployment for a textile-testing lab with a client tracking portal"
+    ]
+  },
+  {
+    "emoji": "🤖",
+    "title": "AI Document Automation & Ops Hub",
+    "live": true,
+    "when": "2026",
+    "stack": [
+      "n8n",
+      "Node.js",
+      "Claude",
+      "Gemini",
+      "Whisper",
+      "Docker"
+    ],
+    "what": "Turns meetings, forms, Discord commands and screen recordings into ToRs, minutes, proposals and user guides in Google Docs.",
+    "points": [
+      "233-node workflow, 11 triggers and 19 Discord commands",
+      "Video to user guide: ffmpeg, Gemini transcription and Claude vision",
+      "Home of the HORUS war room, browser GIS and an API health centre",
+      "9,600+ automated checks across 177 suites"
+    ]
+  },
+  {
+    "emoji": "🗣️",
+    "title": "AI Roleplay Trainer with 3D Avatars",
+    "live": false,
+    "when": "2026",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "Three.js",
+      "LiteLLM",
+      "Ollama",
+      "Whisper",
+      "SQLite"
+    ],
+    "what": "Practise clinical, safety, sales and leadership conversations with a virtual human that listens and talks back.",
+    "points": [
+      "Voice in, spoken answer out, with lip-sync and facial emotion",
+      "A second model scores each session against the trainer's own criteria",
+      "Knowledge base with injection and PII checks, evaluation gate and cited answers",
+      "Company wallets, two payment gateways, signed certificates and two-step login"
+    ]
+  },
+  {
+    "emoji": "🎓",
+    "title": "University Digital Ecosystem",
+    "live": true,
+    "when": "2026",
+    "stack": [
+      "Laravel 8",
+      "MariaDB Galera",
+      "Passport OAuth2",
+      "Redis",
+      "Flask"
+    ],
+    "what": "Six interlocking systems for a digital university, linked by OAuth2 APIs and a shared database cluster.",
+    "points": [
+      "Academic (SIAKAD), admissions, finance, CAT exams, LMS & AI tutor",
+      "Two-way national higher-ed reporting sync (PDDikti Neo Feeder) · ~116 queue jobs",
+      "OAuth2 state APIs propagate changes between every campus system",
+      "RAG learning assistant (OpenAI + ChromaDB) embedded in the LMS"
+    ]
+  },
+  {
+    "emoji": "🚚",
+    "title": "Multi-Tenant Courier & Parcel SaaS",
+    "live": true,
+    "when": "since 2025",
+    "stack": [
+      "Laravel 10",
+      "Stancl Tenancy",
+      "MySQL",
+      "Supervisor",
+      "HestiaCP"
+    ],
+    "what": "Each courier branch runs on its own subdomain with merchant finance and live tracking.",
+    "points": [
+      "Subdomain tenancy with super-admin impersonation",
+      "Queued WhatsApp notifications · 33-status bridge to the parcel system",
+      "Embeddable tracking widget powering three forwarder websites",
+      "130 test files, 14 hardening rounds and handover docs in two languages"
+    ]
+  },
+  {
+    "emoji": "🗳️",
+    "title": "Civic Organisation SuperApp",
+    "live": true,
+    "when": "2026",
+    "stack": [
+      "TypeScript",
+      "Hono",
+      "Drizzle",
+      "PostgreSQL",
+      "Next.js 16",
+      "Expo"
+    ],
+    "what": "Nationwide membership, engagement and command-centre platform in one Turborepo.",
+    "points": [
+      "API + dashboard + public portal + mobile app across 10 modules",
+      "Digital member card with QR verification · regional drill-down maps",
+      "Claude-powered assistant, speech drafting & sentiment analysis",
+      "Data-subject rights flows for Indonesia's PDP law, with an accessibility toolbar"
+    ]
+  },
+  {
+    "emoji": "⚖️",
+    "title": "Lawyer-on-Demand Marketplace",
+    "live": true,
+    "when": "2026",
+    "stack": [
+      "Vue 3 PWA",
+      "PHP 8.1",
+      "MySQL",
+      "LiveKit",
+      "Cloudflare R2"
+    ],
+    "what": "Connects people and SMEs with verified lawyers for paid chat and video consultations.",
+    "points": [
+      "Case tenders: lawyers bid on posted client cases",
+      "Six payment gateways behind one factory with reconciliation & alerts",
+      "Claude consultation summaries + Whisper transcription",
+      "~186 API endpoints, 4,500+ test assertions, one-command deploy with auto-rollback"
+    ]
+  },
+  {
+    "emoji": "🌿",
+    "title": "Sustainability Consulting Platform",
+    "live": false,
+    "when": "2026",
+    "stack": [
+      "Node.js",
+      "Express",
+      "MySQL",
+      "Leaflet"
+    ],
+    "what": "Replaces a consultancy's WordPress site and its spreadsheets with one bilingual app.",
+    "points": [
+      "49 modules: CRM, projects, field monitoring, LMS, HR, payroll, accounting and helpdesk",
+      "Portals for clients, partners, trainees and staff",
+      "Migration tools that carry over content, Rank Math SEO data and old URLs",
+      "172 test files, and deploys to ordinary cPanel hosting"
+    ]
+  },
+  {
+    "emoji": "📈",
+    "title": "Algorithmic Crypto Trading Engine",
+    "live": true,
+    "when": "2026",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "ccxt",
+      "LightGBM",
+      "Optuna",
+      "Laravel 13",
+      "Expo"
+    ],
+    "what": "Self-hosted engine with web dashboard, admin panel, mobile app and browser extension.",
+    "points": [
+      "Smart DCA, grid and indicator-formula strategies with regime detection",
+      "LightGBM signal filter · walk-forward backtests tuned by Optuna",
+      "Six-layer risk management incl. circuit breaker · 8+ exchanges",
+      "~1,000 automated tests across trading core and dashboard"
+    ]
+  },
+  {
+    "emoji": "🧠",
+    "title": "Enterprise Talent Assessment Platform",
+    "live": true,
+    "when": "since 2025",
+    "stack": [
+      "PHP 8.1",
+      "PostgreSQL",
+      "Redis",
+      "OpenAI",
+      "LibreOffice headless"
+    ],
+    "what": "Multi-portal assessment suite for a corporate group's talent programme.",
+    "points": [
+      "Multi-format tests with webcam proctoring and per-participant shuffling",
+      "Bilingual GPT-4o narrative reports + an AI companion chatbot",
+      "Microsoft Entra ID single sign-on · dashboards from 70–100 s to near-instant",
+      "Companion AI tools: adaptive-testing engine & competency recommender"
+    ]
+  },
+  {
+    "emoji": "🌾",
+    "title": "Food Supply-Chain Governance SaaS",
+    "live": true,
+    "when": "2026",
+    "stack": [
+      "Laravel 11",
+      "Inertia v2",
+      "React 19",
+      "TypeScript",
+      "MySQL 8"
+    ],
+    "what": "Governs procurement between village cooperatives, school-meal kitchens and suppliers.",
+    "points": [
+      "Path-based multi-tenancy with six roles",
+      "Price-ceiling catalogue, quotations, QC goods receipt, daily invoicing",
+      "Three-stage audited payouts · AI trend insights (Claude / OpenAI)",
+      "~200 test files · CI on MariaDB · 96 pull requests"
+    ]
+  },
+  {
+    "emoji": "🛍️",
+    "title": "Loyalty & Brand-Protection Commerce",
+    "live": true,
+    "when": "since 2025",
+    "stack": [
+      "WordPress",
+      "WooCommerce (HPOS)",
+      "Elementor Pro",
+      "MySQL"
+    ],
+    "what": "Retail store platform where genuine products earn rewards.",
+    "points": [
+      "37-table loyalty engine: tiers, referrals, scratch-and-win, fraud rules",
+      "QR / NFC anti-counterfeit tag scans verified against a partner API",
+      "20 in-house Elementor widgets replacing seven third-party add-ons",
+      "Concurrency-safe points ledger · REST API with outbound webhooks"
+    ]
+  },
+  {
+    "emoji": "🍔",
+    "title": "Restaurant POS, ERP & Mobile Apps",
+    "live": false,
+    "when": "2026",
+    "stack": [
+      "Expo",
+      "React Native",
+      "TypeScript",
+      "Node.js",
+      "MariaDB"
+    ],
+    "what": "Runs a two-outlet burger shop, from the till to the owner's phone.",
+    "points": [
+      "Tablet till that works offline and syncs later",
+      "Stock and cost of goods worked out from recipes",
+      "One mobile app with three roles: customer, staff and owner",
+      "Features switch on and off without an app release"
+    ]
+  },
+  {
+    "emoji": "🤟",
+    "title": "Sign-Language Accessibility Platform",
+    "live": true,
+    "when": "since 2025",
+    "stack": [
+      "PHP 8",
+      "Web Components",
+      "HLS",
+      "Whisper / Vosk"
+    ],
+    "what": "Translates text and speech into Indonesian Sign Language (BISINDO) video.",
+    "points": [
+      "Ships as embed widget, browser extension, WordPress plugin and REST API v2",
+      "Pluggable speech-to-text: Whisper, Vosk, Google, Azure",
+      "WCAG 2.1 AA widget: read-aloud, captions, colour-blind filters",
+      "CSP, SRI and token-gated video segments · 49 test classes"
+    ]
+  },
+  {
+    "emoji": "🩺",
+    "title": "Telehealth Platform on a Custom Framework",
+    "live": false,
+    "when": "2026",
+    "stack": [
+      "PHP 8.2 (zero-dependency framework)",
+      "MariaDB",
+      "PWA",
+      "Docker"
+    ],
+    "what": "Doctor consultations, counselling, fitness and nutrition programmes.",
+    "points": [
+      "Own framework: router, container, query builder, queue, scheduler, CLI",
+      "Consultation state machine with chat & video · e-prescription PDFs",
+      "Append-only payment ledger with refund matrix and daily reconciliation",
+      "Claude-drafted consultation summaries (doctor-approved) · 214 tests"
+    ]
+  },
+  {
+    "emoji": "🗺️",
+    "title": "Juno 3D GIS: Map Area to 3D Model",
+    "live": true,
+    "when": "2026",
+    "stack": [
+      "GeoLibre",
+      "OpenStreetMap",
+      "glTF / GLB",
+      "CesiumJS",
+      "Unity",
+      "QGIS"
+    ],
+    "what": "Pick any spot on a map and get a 3D model back that opens in Blender, Unity or QGIS.",
+    "points": [
+      "Every building, road, park and body of water is its own object, with its own data",
+      "Real coastlines, reservoirs and bridges; terrain that stays flat where the city is flat",
+      "v6.21 after 279 releases, with 260 test suites",
+      "Seven ways in, from QGIS to Unity to WordPress"
+    ]
+  },
+  {
+    "emoji": "🥽",
+    "title": "VR Training Assistant & Simulations",
+    "live": false,
+    "when": "since 2016",
+    "stack": [
+      "Unity",
+      "Meta Quest",
+      "Claude API",
+      "Three.js",
+      "glTF"
+    ],
+    "what": "Immersive training where an AI voice assistant walks trainees through procedures.",
+    "points": [
+      "Meta Quest assistant on the Claude API for military & law-enforcement training",
+      "Anesthesia-machine VR training: guide book and product requirements",
+      "Commuter-train simulator · 3D apartment-booking walkthrough in Three.js",
+      "Roots: a Unity education game at a university research lab (2016)"
+    ]
+  }
+]
