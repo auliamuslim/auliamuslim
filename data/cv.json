@@ -10,8 +10,8 @@
   "experience": [
     {"role": "Full Stack & AI Engineer", "org": "Komando Imersif Indonesia (KOMINA)", "short": "KOMINA · remote", "mode": "Remote", "start": "2026-04", "end": null, "kind": "ai",
      "highlights": ["Built a Meta Quest VR assistant (Unity, Claude API) for military and law-enforcement training",
-                    "Automated report writing with n8n: recordings and forms become minutes and user guides in Google Docs, covered by 7,700+ checks",
-                    "Created Juno 3D GIS, a GeoLibre plugin that turns any map area into a 3D GLB model, now past 50 releases",
+                    "Automated report writing with n8n: recordings and forms become minutes and user guides in Google Docs, covered by 9,600+ checks",
+                    "Created Juno 3D GIS, a GeoLibre plugin that turns any map area into a 3D GLB model, now past 270 releases",
                     "Runs the Ubuntu servers for n8n, GeoLibre and QGIS Server"]},
     {"role": "Chief Technology Officer & R&D Lead", "org": "PT Newtype Tekno Pioneer", "start": "2012-11", "end": null, "kind": "lead",
      "highlights": ["Leads engineering for government, university and private clients; {live} of {repositories} repositories are in production",

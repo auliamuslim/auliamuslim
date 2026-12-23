@@ -1,25 +1,77 @@
 {
-  "note": "Featured-work gallery. Every screenshot comes from a real repository (user-guide captures, QA captures or test proofs). Client logos, names and URLs are blurred or removed; the data shown is demo or synthetic. HORUS is drawn as an architecture card because the live system sits behind an admin login.",
+  "note": "Featured-work gallery. Screens come from the real applications, run locally on demo data, or from the repositories' own guides and test proofs. Logos and client names are removed.",
   "tiles": [
-    {"picture": "horus", "wide": true, "title": "HORUS · 3D war room",
-     "caption": "An architecture sketch rather than a screenshot. The live system sits behind an admin login, so this shows how it's put together."},
-    {"img": "gallery/juno-coast.jpg", "title": "Juno 3D GIS · real map data",
-     "caption": "North Jakarta's coastline, islands and canals, built from 13,411 OpenStreetMap features in a single export."},
-    {"img": "gallery/juno-street.jpg", "title": "Juno 3D GIS · street detail",
-     "caption": "A row of shop-houses next to an office block. Doors face the street, and the water tanks and AC units sit on the roofs."},
-    {"img": "gallery/juno-globe.jpg", "title": "Juno 3D GIS · on a CesiumJS globe",
-     "caption": "The same export placed on real terrain and OpenStreetMap tiles. It works without a paid map account."},
-    {"img": "gallery/juno-clay.jpg", "title": "Juno 3D GIS · clay look",
-     "caption": "The city as a white architectural model with edge lines, which is easier to read in design reviews."},
-    {"img": "gallery/juno-generate-now.jpg", "wide": true, "title": "Juno 3D GIS · straight from WordPress",
-     "caption": "A site editor presses Generate now and follows the job until the model lands on the site. It uploads in small pieces so it fits on cheap hosting."},
-    {"img": "gallery/civic-dashboard.jpg", "title": "Civic organisation SuperApp",
-     "caption": "The admin overview: members, the verification queue, 12-month trends and quick actions. Synthetic data, branding blurred."},
-    {"img": "gallery/courier-dashboard.jpg", "title": "Courier & parcel SaaS",
-     "caption": "A branch dashboard showing parcel status and the 7-day trend. Every branch runs on its own subdomain. Branding blurred."},
-    {"img": "gallery/courier-tracking-widget.jpg", "title": "Courier SaaS · tracking widget",
-     "caption": "The tracking box that partner companies paste into their own websites, so their customers never leave the page."},
-    {"img": "gallery/campus-siakad.jpg", "title": "University academic system",
-     "caption": "Class scheduling with export, import and one-click copy to the next semester. Demo data, campus details blurred."}
+    {
+      "img": "talk-home",
+      "wide": true,
+      "title": "AI roleplay trainer",
+      "caption": "Practise a hard conversation with a 3D virtual human, then get a coaching report."
+    },
+    {
+      "img": "juno-coast",
+      "title": "Juno 3D GIS · real map data",
+      "caption": "North Jakarta's coast, built from 13,411 OpenStreetMap features in one export."
+    },
+    {
+      "img": "juno-street",
+      "title": "Juno 3D GIS · street detail",
+      "caption": "Doors face the street; water tanks and AC units sit on the roofs."
+    },
+    {
+      "img": "hub-graph",
+      "title": "AI operations hub · knowledge graph",
+      "caption": "564 documents, commands and modules, and how they connect."
+    },
+    {
+      "img": "consulting-project",
+      "title": "Consulting platform · project room",
+      "caption": "Nine project stages, the team's days and the invoices on one page."
+    },
+    {
+      "img": "pos-cashier",
+      "title": "Restaurant POS",
+      "caption": "A till for tablets that keeps selling when the internet drops."
+    },
+    {
+      "img": "digital-store",
+      "title": "Digital-product store",
+      "caption": "Templates and memberships with checkout and instant downloads."
+    },
+    {
+      "img": "phones",
+      "wide": true,
+      "title": "Built for the phone first",
+      "caption": "An owner's daily numbers, voice practice, and a storefront."
+    },
+    {
+      "img": "talk-avatars",
+      "title": "Roleplay trainer · avatars",
+      "caption": "Fifteen characters with their own voices and tempers."
+    },
+    {
+      "img": "talk-dashboard",
+      "title": "Roleplay trainer · progress",
+      "caption": "Scores, pass rate and practice time per team."
+    },
+    {
+      "img": "courier-dashboard",
+      "title": "Courier & parcel SaaS",
+      "caption": "Parcel status and the 7-day trend for one branch."
+    },
+    {
+      "img": "civic-dashboard",
+      "title": "Civic SuperApp · overview",
+      "caption": "Members, the verification queue and 12-month trends."
+    },
+    {
+      "img": "juno-globe",
+      "title": "Juno 3D GIS · on a globe",
+      "caption": "The same export standing on real terrain in CesiumJS."
+    },
+    {
+      "img": "juno-clay",
+      "title": "Juno 3D GIS · clay look",
+      "caption": "A white architectural model for design reviews."
+    }
   ]
 }

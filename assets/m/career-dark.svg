@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="696" viewBox="0 0 430 696" role="img" aria-label="Career timeline">
+<title>Career timeline</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#e6edf3}.m{fill:#9198a1}.n{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}</style>
+<rect x="0.5" y="0.5" width="429" height="695" rx="12" fill="#0d1117" stroke="#3d444d"/>
+<text x="20" y="36" font-size="19" font-weight="700">Career timeline</text>
+<text x="20" y="60" font-size="13.5" class="m">Work in red, education in gray, 2010 to 2027</text>
+<text x="20.0" y="86" font-size="13" class="m" text-anchor="start">2010</text>
+<text x="134.7" y="86" font-size="13" class="m" text-anchor="middle">2015</text>
+<text x="249.4" y="86" font-size="13" class="m" text-anchor="middle">2020</text>
+<text x="364.1" y="86" font-size="13" class="m" text-anchor="middle">2025</text>
+<text x="20" y="114" font-size="13.5" font-weight="600">Full Stack &amp; AI Engineer</text>
+<rect x="20" y="122" width="390" height="7" rx="3.5" fill="#151b23"/>
+<rect class="bar" x="392.8" y="122" width="15.3" height="7" rx="3.5" fill="#F2545B"/>
+<text x="20" y="156" font-size="13.5" font-weight="600">Chief Technology Officer &amp; R&amp;D Lead</text>
+<rect x="20" y="164" width="390" height="7" rx="3.5" fill="#151b23"/>
+<rect class="bar" x="85.0" y="164" width="323.1" height="7" rx="3.5" fill="#F2545B"/>
+<text x="20" y="198" font-size="13.5" font-weight="600">Full Stack Developer &amp; SEO Engineer</text>
+<rect x="20" y="206" width="390" height="7" rx="3.5" fill="#151b23"/>
+<rect class="bar" x="281.9" y="206" width="122.4" height="7" rx="3.5" fill="#F2545B"/>
+<text x="20" y="240" font-size="13.5" font-weight="600">Full Stack Developer</text>
+<rect x="20" y="248" width="390" height="7" rx="3.5" fill="#151b23"/>
+<rect class="bar" x="373.7" y="248" width="17.2" height="7" rx="3.5" fill="#F2545B"/>
+<text x="20" y="282" font-size="13.5" font-weight="600">Chief Operating Officer</text>
+<rect x="20" y="290" width="390" height="7" rx="3.5" fill="#151b23"/>
+<rect class="bar" x="325.9" y="290" width="13.4" height="7" rx="3.5" fill="#F2545B"/>
+<text x="20" y="324" font-size="13.5" font-weight="600">COO &amp; Product Owner</text>
+<rect x="20" y="332" width="390" height="7" rx="3.5" fill="#151b23"/>
+<rect class="bar" x="228.4" y="332" width="97.5" height="7" rx="3.5" fill="#F2545B"/>
+<text x="20" y="366" font-size="13.5" font-weight="600">Business Development Manager</text>
+<rect x="20" y="374" width="390" height="7" rx="3.5" fill="#151b23"/>
+<rect class="bar" x="207.4" y="374" width="21.0" height="7" rx="3.5" fill="#F2545B"/>
+<text x="20" y="408" font-size="13.5" font-weight="600">Lecturer, Computer Science</text>
+<rect x="20" y="416" width="390" height="7" rx="3.5" fill="#151b23"/>
+<rect class="bar" x="171.0" y="416" width="17.2" height="7" rx="3.5" fill="#F2545B"/>
+<text x="20" y="450" font-size="13.5" font-weight="600">Digital Consultant</text>
+<rect x="20" y="458" width="390" height="7" rx="3.5" fill="#151b23"/>
+<rect class="bar" x="161.5" y="458" width="36.3" height="7" rx="3.5" fill="#F2545B"/>
+<text x="20" y="492" font-size="13.5" font-weight="600">Senior Web Developer</text>
+<rect x="20" y="500" width="390" height="7" rx="3.5" fill="#151b23"/>
+<rect class="bar" x="138.5" y="500" width="19.1" height="7" rx="3.5" fill="#F2545B"/>
+<text x="20" y="534" font-size="13.5" font-weight="600">Full Stack Developer</text>
+<rect x="20" y="542" width="390" height="7" rx="3.5" fill="#151b23"/>
+<rect class="bar" x="129.0" y="542" width="68.8" height="7" rx="3.5" fill="#F2545B"/>
+<text x="20" y="576" font-size="13.5" font-weight="600">Master of Engineering (M.T.)</text>
+<rect x="20" y="584" width="390" height="7" rx="3.5" fill="#151b23"/>
+<rect class="bar" x="148.1" y="584" width="68.8" height="7" rx="3.5" fill="#768390"/>
+<text x="20" y="618" font-size="13.5" font-weight="600">Diploma IV, S.S.T. (Bachelor's equivalent)</text>
+<rect x="20" y="626" width="390" height="7" rx="3.5" fill="#151b23"/>
+<rect class="bar" x="102.2" y="626" width="45.9" height="7" rx="3.5" fill="#768390"/>
+<text x="20" y="660" font-size="13.5" font-weight="600">Diploma III</text>
+<rect x="20" y="668" width="390" height="7" rx="3.5" fill="#151b23"/>
+<rect class="bar" x="33.4" y="668" width="68.8" height="7" rx="3.5" fill="#768390"/></svg>

@@ -7,11 +7,12 @@
       "projects": [
         {"name": "Government testing-lab ERP / CRM", "live": true, "function": "Runs a state lab's testing services end to end, from request to work order, invoice and revenue report", "highlights": "25 custom modules · service-reporting & treasury APIs · bank SNAP VA · 3,000+ assertions", "stack": "Perfex · CodeIgniter 3 · PHP 8.1 · Vue 3", "year": 2025},
         {"name": "Textile-testing lab ERP / CRM", "live": true, "function": "Digitises a government textile lab's service lifecycle for clients and staff", "highlights": "Service-coded work orders · approvals · client tracking portal · 130+ tables", "stack": "Perfex · CodeIgniter 3 · MariaDB", "year": 2026},
+        {"name": "Government e-office", "live": true, "function": "Moves a state agency's trips, bookings, letters and approvals off paper", "highlights": "Approval chains · e-disposition · room, vehicle & staff rosters · deploy runbooks", "stack": "Laravel · MySQL", "year": 2026},
+        {"name": "Government lab request forms", "live": false, "function": "Lets clients fill in lab-service requests online and download them as PDF", "highlights": "Six service forms · runs fully in the browser · no data leaves the device", "stack": "HTML · JavaScript", "year": 2026},
         {"name": "ISP modular ERP", "live": true, "function": "Operates an internet provider: subscribers, field jobs, billing, HR and accounting", "highlights": "25 modules · survey / install / dismantle work orders · prorated recurring billing", "stack": "Laravel 11 · Alpine.js · Tailwind", "year": 2025},
         {"name": "Food supply-chain governance SaaS", "live": true, "function": "Governs procurement between village cooperatives, school-meal kitchens and suppliers", "highlights": "Price ceilings · QC goods receipt · daily invoicing · audited payouts · AI insights", "stack": "Laravel 11 · Inertia · React 19 · TypeScript", "year": 2026},
         {"name": "CRM ↔ FluentCRM sync", "live": false, "function": "Keeps one CRM and several marketing sites in sync", "highlights": "Bi-directional contact & tag sync · exhibition lead import · hardened endpoints", "stack": "Perfex · CodeIgniter 3 · WordPress", "year": 2026},
         {"name": "HRIS & payroll suite", "live": false, "function": "Manages staff records, attendance, leave and payroll", "highlights": "Shifts · salary components · self-service portal · offboarding", "stack": "Laravel 12 · Vue 3", "year": 2026},
-        {"name": "HR & attendance suite + mobile app", "live": false, "function": "Tracks attendance from QR, NFC and biometric devices", "highlights": "Payroll & overtime · leave workflows · Flutter employee app", "stack": "Laravel 10 · Flutter", "year": 2026},
         {"name": "Fleet & vehicle booking PWA", "live": true, "function": "Books vehicles and keeps a fleet maintained", "highlights": "Driver, fuel & expense ledgers · maintenance work orders · public-information module", "stack": "Laravel 10 · PWA", "year": 2025},
         {"name": "Stock-exchange → CRM lead pipeline", "live": false, "function": "Turns listed-company data into CRM-ready B2B leads", "highlights": "957 company leads · director & shareholder graph · CRM CSV converter", "stack": "Python · pandas · Neo4j", "year": 2026}
       ]
@@ -28,21 +29,24 @@
         {"name": "Higher-ed reporting feeder kit", "live": false, "function": "Installs and upgrades the national higher-ed reporting app", "highlights": "Dockerised installer · verified 3.0 → 3.1 upgrade · backup & rollback", "stack": "Docker · PostgreSQL · Nginx", "year": 2026},
         {"name": "School library management plugin", "live": false, "function": "Lends books and tracks returns for school libraries", "highlights": "Branches & bookcases · late fines · CSV import · validation fixes", "stack": "WordPress", "year": 2025},
         {"name": "LMS dynamic profile fields", "live": false, "function": "Adds custom student and instructor profiles to an LMS", "highlights": "Nine field types · public profiles · searchable student directory", "stack": "WordPress · Tutor LMS", "year": 2025},
-        {"name": "Course registration & enrolment", "live": true, "function": "Sells training programmes and enrols buyers automatically", "highlights": "Prerequisite checks · LMS enrolment API · 70–94% faster pages", "stack": "WooCommerce · ACF", "year": 2025}
+        {"name": "Course registration & enrolment", "live": true, "function": "Sells training programmes and enrols buyers automatically", "highlights": "Prerequisite checks · LMS enrolment API · 70–94% faster pages", "stack": "WooCommerce · ACF", "year": 2025},
+        {"name": "Campus knowledge handover kit", "live": false, "function": "Hands seven campus systems over to a new engineer or AI session", "highlights": "Architecture maps · hard rules · redacted docs from seven repos", "stack": "Markdown · Claude Code", "year": 2026}
       ]
     },
     {
       "key": "ai", "emoji": "🤖", "title": "AI, ML & Automation",
       "tagline": "LLMs, agents and machine learning put to work on real operations",
       "projects": [
-        {"name": "AI document automation & ops hub", "live": true, "function": "Turns meetings, recordings and chat commands into finished documents", "highlights": "215-node n8n flow · 19 Discord commands · video → user guide · 7,700+ checks", "stack": "n8n · Node.js · Claude · Gemini", "year": 2026},
+        {"name": "AI document automation & ops hub", "live": true, "function": "Turns meetings, recordings and chat commands into finished documents", "highlights": "233-node n8n flow · 19 Discord commands · HORUS war room · 9,600+ checks", "stack": "n8n · Node.js · Claude · Gemini", "year": 2026},
+        {"name": "AI roleplay trainer with 3D avatars", "live": false, "function": "Lets staff rehearse hard conversations with a talking virtual human", "highlights": "Voice in, lip-synced avatar out · coaching reports · knowledge base with evals · 967 tests", "stack": "Python · FastAPI · Three.js · LiteLLM", "year": 2026},
         {"name": "Algorithmic crypto trading engine", "live": true, "function": "Trades crypto automatically under strict risk limits", "highlights": "DCA, grid & formula strategies · LightGBM filter · 8+ exchanges · ~1,000 tests", "stack": "Python · ccxt · LightGBM · Optuna", "year": 2026},
         {"name": "AI incident-response platform", "live": false, "function": "Triages production incidents for a microservice fleet", "highlights": "Claude incident-commander agent · log triage with redaction · n8n war rooms", "stack": "NestJS · Next.js · Prisma · n8n", "year": 2026},
         {"name": "RAG learning assistant", "live": true, "function": "Answers students' questions from the campus knowledge base", "highlights": "OpenAI + ChromaDB retrieval · per-user memory · one-tag embed widget", "stack": "Flask · LangChain · ChromaDB", "year": 2026},
         {"name": "AI competency recommender", "live": true, "function": "Generates personal development plans per competency and level", "highlights": "GPT plans streamed over SSE · response caching · rate limiting", "stack": "PHP 8.1 · OpenAI", "year": 2025},
         {"name": "Ops knowledge base & AI CV screening", "live": false, "function": "Documents company operations and shortlists job applicants", "highlights": "44 guide volumes · 1,000+ CVs screened · auto Top-10 reports", "stack": "Python · Claude Code skills", "year": 2026},
         {"name": "Contact master-list automation", "live": true, "function": "Keeps a community's contact lists in sync automatically", "highlights": "Hub-and-spoke Sheets sync · four Apps Script projects · event imports", "stack": "Google Apps Script", "year": 2026},
-        {"name": "Mobile QA, social & device-fleet workbench", "live": false, "function": "Tests apps on real phones, schedules social posts and manages company devices from one console", "highlights": "3 modules · web dashboard + Android/iOS app · outbound device agents · human-approved AI replies · runs on cPanel", "stack": "TypeScript · Fastify · React · Expo", "year": 2026}
+        {"name": "Mobile QA, social & device-fleet workbench", "live": false, "function": "Tests apps on real phones, schedules social posts and manages company devices from one console", "highlights": "3 modules · web dashboard + Android/iOS app · outbound device agents · human-approved AI replies · runs on cPanel", "stack": "TypeScript · Fastify · React · Expo", "year": 2026},
+        {"name": "AI product-business engine", "live": false, "function": "Takes a digital-product idea from research to launch with AI agents", "highlights": "11-phase playbook · go / no-go gates · unit-economics calculators", "stack": "Python · Claude Code", "year": 2026}
       ]
     },
     {
@@ -60,7 +64,7 @@
       "tagline": "Vertical products for legal, health, civic, social impact, accessibility and gaming",
       "projects": [
         {"name": "Lawyer-on-demand marketplace", "live": true, "function": "Connects people and SMEs with verified lawyers", "highlights": "Chat & video consults · case tenders · six gateways · Claude summaries", "stack": "Vue 3 PWA · PHP · LiveKit", "year": 2026},
-        {"name": "Civic organisation SuperApp", "live": true, "function": "Runs nationwide membership, engagement and a command centre", "highlights": "10 modules · QR e-member card · regional maps · 344 tests", "stack": "Hono · Drizzle · Next.js · Expo", "year": 2026},
+        {"name": "Civic organisation SuperApp", "live": true, "function": "Runs nationwide membership, engagement and a command centre", "highlights": "10 modules · 3D network globe · QR e-member card · regional maps · 344 tests", "stack": "Hono · Drizzle · Next.js · Expo", "year": 2026},
         {"name": "Donation & social-foundation platform", "live": true, "function": "Raises funds for campaigns, communities and events", "highlights": "Six in-house gateways · AI blog drafts · auto social sharing · 615 tests", "stack": "Laravel 12 · Sentry", "year": 2025},
         {"name": "Sign-language accessibility SaaS", "live": true, "function": "Makes websites accessible to the Deaf community", "highlights": "Text & speech → BISINDO video · widget, extension, plugin & API", "stack": "PHP 8 · Web Components · HLS", "year": 2025},
         {"name": "Telehealth & wellness platform", "live": false, "function": "Delivers doctor consults, counselling and wellness programmes", "highlights": "Own zero-dependency framework · e-prescriptions · payment ledger · 214 tests", "stack": "PHP 8.2 · Docker", "year": 2026},
@@ -68,6 +72,9 @@
         {"name": "Game top-up & voucher platform", "live": false, "function": "Sells game top-ups and digital vouchers", "highlights": "Gateway & supplier failover · five-tier reseller H2H API · PWA", "stack": "Laravel 12 · Vue 3 · Filament", "year": 2026},
         {"name": "Binary MLM & multi-store commerce", "live": false, "function": "Runs a network-marketing business with an online shop", "highlights": "Binary BV tree · wallets · new multi-store extension", "stack": "Laravel 11", "year": 2025},
         {"name": "Mining digital-twin 3D dashboard", "live": false, "function": "Visualises a mine site and its fleet in 3D", "highlights": "Simulated live fleet · KPI analytics · admin with audit log", "stack": "Next.js 16 · Three.js", "year": 2025},
+        {"name": "Juno 3D GIS", "live": true, "function": "Turns any map area into a 3D model for Blender, Unity or QGIS", "highlights": "279 releases · 7 front ends · 260 test suites · measured vs estimated heights", "stack": "JavaScript · glTF · CesiumJS · Unity", "year": 2026},
+        {"name": "Sustainability consulting platform", "live": false, "function": "Runs a consultancy's website, projects, training, HR and accounting in one app", "highlights": "49 modules · client & partner portals · LMS · WordPress + Rank Math migration · 172 test files", "stack": "Node.js · MySQL · Leaflet", "year": 2026},
+        {"name": "Membership & profit-sharing commerce", "live": false, "function": "Sells products through members and shares the commission fairly", "highlights": "WhatsApp OTP login · capped commission pool · payouts · mobile app", "stack": "Node.js · Express · MySQL · Expo", "year": 2026},
         {"name": "Cybersecurity services site", "live": false, "function": "Sells managed security services with live demos", "highlights": "DDoS, WAF & VAPT dashboards · Gemini threat analyser", "stack": "React 19 · Vite", "year": 2026}
       ]
     },
@@ -94,6 +101,8 @@
         {"name": "B2B export catalogue & quotations", "live": true, "function": "Lets overseas buyers request quotations online", "highlights": "Cart-to-quotation · PDF & Excel quotes · order tracking", "stack": "Laravel 8", "year": 2025},
         {"name": "Excel → WooCommerce import pipeline", "live": true, "function": "Loads a retailer's inventory master into the store", "highlights": "57-column mapping · reconciliation · verification reports", "stack": "Python · openpyxl", "year": 2026},
         {"name": "Product-recommendation quiz", "live": true, "function": "Recommends the right product and captures leads", "highlights": "Weighted scoring · emailed results · analytics · PHPUnit", "stack": "PHP · MySQL", "year": 2025},
+        {"name": "Digital-product store", "live": false, "function": "Sells templates, courses and memberships with instant downloads", "highlights": "Bilingual · affiliate programme · 14 switchable modules · Mayar checkout", "stack": "Node.js · Express · Tailwind", "year": 2026},
+        {"name": "Auto-parts catalogue app", "live": false, "function": "Helps mechanics find the part that fits a customer's car", "highlights": "Vehicle & OEM-number search · admin panel · WhatsApp lead tracking", "stack": "Expo · React-Admin · Express", "year": 2026},
         {"name": "Storefront child themes", "count": 3, "live": true, "function": "Keep three client storefronts fast and stable", "highlights": "500 / 504 root-cause fixes · PayNow & POS hooks · 69 template refreshes", "stack": "Woodmart · Astra", "year": 2025},
         {"name": "SKU-restricted coupons", "live": true, "function": "Limits coupons to specific product SKUs", "highlights": "Per-product discount display · AJAX cart filtering", "stack": "WooCommerce", "year": 2025},
         {"name": "Guest-checkout defaults", "live": true, "function": "Makes payment rules work for guest buyers", "highlights": "Default guest info · forced-country mode · order-pay support", "stack": "WooCommerce", "year": 2025},
@@ -112,7 +121,8 @@
         {"name": "Singapore PayNow QR gateway", "live": true, "function": "Takes fee-free bank payments via dynamic QR codes", "highlights": "SGQR codes · order-pay & POS support · PHP 8.2 hardening", "stack": "WooCommerce", "year": 2025},
         {"name": "Payment Fees Pro", "live": false, "function": "Passes card-processing fees on to shoppers", "highlights": "Per-gateway % + fixed fees · live AJAX recalculation", "stack": "WooCommerce", "year": 2025},
         {"name": "OpenPOS omnichannel add-ons", "count": 4, "live": true, "function": "Connects the shop counter with the online store", "highlights": "Order locking · public e-receipts · composite products · Pay-on-Website", "stack": "OpenPOS · WooCommerce", "year": 2025},
-        {"name": "Sports-arena POS ecosystem", "count": 6, "live": true, "live_count": 4, "function": "Runs POS, bookings, memberships and entry gates for sports venues", "highlights": "Audits & hardening across six apps · Midtrans Core API migration · CI & tests", "stack": "Bun · Hono · Next.js · Flutter", "year": 2025}
+        {"name": "Sports-arena POS ecosystem", "count": 7, "live": true, "live_count": 4, "function": "Runs POS, bookings, memberships and entry gates for sports venues", "highlights": "Audits & hardening across six apps · Midtrans Core API migration · CI & tests · 385-page handover docs", "stack": "Bun · Hono · Next.js · Flutter", "year": 2025},
+        {"name": "Restaurant POS, ERP & mobile apps", "live": false, "function": "Runs a two-outlet burger shop: till, kitchen stock, staff and owner reports", "highlights": "Offline till · recipe-level stock · one app for customer, staff and owner · feature switches", "stack": "Expo · Node.js · MariaDB", "year": 2026}
       ]
     },
     {
@@ -135,12 +145,13 @@
         {"name": "Corporate group website CMS", "live": true, "function": "Publishes a business group's news, careers and reports", "highlights": "Whistleblowing section · chunked video uploads past the WAF", "stack": "Laravel 10 · AdminLTE", "year": 2026},
         {"name": "Page & media visibility control", "live": true, "function": "Restricts pages and files to the right people", "highlights": "Role / user rules · protected media URLs · robots control", "stack": "WordPress", "year": 2025},
         {"name": "WordPress audit hub", "live": false, "function": "Audits any WordPress site from a single page", "highlights": "REST discovery · SEO, GDPR & SSL audits · API tester", "stack": "PHP · cURL", "year": 2025},
-        {"name": "WordPress plugin toolkit", "count": 3, "live": true, "function": "Fixes common WordPress production pains", "highlights": "Early-translation fixer · asset-cleanup patch · Gravity Forms notification tester", "stack": "WordPress", "year": 2025}
+        {"name": "WordPress plugin toolkit", "count": 3, "live": true, "function": "Fixes common WordPress production pains", "highlights": "Early-translation fixer · asset-cleanup patch · Gravity Forms notification tester", "stack": "WordPress", "year": 2025},
+        {"name": "VR-training landing-page plugins", "count": 3, "live_count": 1, "live": true, "function": "Markets VR training with leads and analytics built in", "highlights": "Click heatmaps · leads saved before WhatsApp opens · SEO / GEO / AEO · ID + EN", "stack": "WordPress · PHP", "year": 2026}
       ]
     }
   ],
   "collaborations": [
-    {"name": "B2G e-procurement & multi-vendor marketplace", "live": true, "function": "Lets government buyers procure from SME vendors", "highlights": "Core collaborator, 176 commits · procurement state machine · VAT engine · bank VA", "stack": "Laravel 12 · Flutter", "year": 2026},
+    {"name": "B2G e-procurement & multi-vendor marketplace", "live": true, "function": "Lets government buyers procure from SME vendors", "highlights": "Core collaborator, 600 commits · procurement state machine · VAT engine · bank VA", "stack": "Laravel 12 · Flutter", "year": 2026},
     {"name": "Multi-vendor marketplace mobile app", "live": false, "function": "Native shopping app for a medical-equipment marketplace", "highlights": "Web-build configuration", "stack": "React Native · Expo", "year": 2019},
     {"name": "Pathfinding Adventures", "url": "https://github.com/lskk/Pathfinding_Adventures", "public": true, "live": false, "function": "Teaches grade-8 coordinate systems through play", "highlights": "2D platformer & turn-based modes · Android & Windows builds · ITB's LSKK lab", "stack": "Unity", "year": 2016}
   ]

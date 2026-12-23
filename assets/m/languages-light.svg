@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="634" viewBox="0 0 430 634" role="img" aria-label="Technologies across projects">
+<title>Technologies across projects</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#1f2328}.m{fill:#59636e}.n{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}</style>
+<rect x="0.5" y="0.5" width="429" height="633" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="20" y="36" font-size="19" font-weight="700">Technologies across projects</text>
+<text x="20" y="60" font-size="13.5" class="m">Number of project repos that use each technology (a</text>
+<text x="20" y="78" font-size="13.5" class="m">repo can use several)</text>
+<text x="20" y="112" font-size="14" font-weight="600">WordPress &amp; WooCommerce</text>
+<text x="410" y="112" font-size="14" font-weight="700" text-anchor="end">45</text>
+<rect x="20" y="120" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 120.0H406.0A4.0 4.0 0 0 1 410.0 124.0V124.0A4.0 4.0 0 0 1 406.0 128.0H20.0Z" fill="#E11D2E"/>
+<text x="20" y="156" font-size="14" font-weight="600">MySQL / MariaDB</text>
+<text x="410" y="156" font-size="14" font-weight="700" text-anchor="end">39</text>
+<rect x="20" y="164" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 164.0H354.0A4.0 4.0 0 0 1 358.0 168.0V168.0A4.0 4.0 0 0 1 354.0 172.0H20.0Z" fill="#E11D2E"/>
+<text x="20" y="200" font-size="14" font-weight="600">Laravel</text>
+<text x="410" y="200" font-size="14" font-weight="700" text-anchor="end">22</text>
+<rect x="20" y="208" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 208.0H206.7A4.0 4.0 0 0 1 210.7 212.0V212.0A4.0 4.0 0 0 1 206.7 216.0H20.0Z" fill="#E11D2E"/>
+<text x="20" y="244" font-size="14" font-weight="600">GitHub Actions CI</text>
+<text x="410" y="244" font-size="14" font-weight="700" text-anchor="end">18</text>
+<rect x="20" y="252" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 252.0H172.0A4.0 4.0 0 0 1 176.0 256.0V256.0A4.0 4.0 0 0 1 172.0 260.0H20.0Z" fill="#E11D2E"/>
+<text x="20" y="288" font-size="14" font-weight="600">Tailwind CSS</text>
+<text x="410" y="288" font-size="14" font-weight="700" text-anchor="end">14</text>
+<rect x="20" y="296" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 296.0H137.3A4.0 4.0 0 0 1 141.3 300.0V300.0A4.0 4.0 0 0 1 137.3 304.0H20.0Z" fill="#E11D2E"/>
+<text x="20" y="332" font-size="14" font-weight="600">Python</text>
+<text x="410" y="332" font-size="14" font-weight="700" text-anchor="end">13</text>
+<rect x="20" y="340" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 340.0H128.7A4.0 4.0 0 0 1 132.7 344.0V344.0A4.0 4.0 0 0 1 128.7 348.0H20.0Z" fill="#E11D2E"/>
+<text x="20" y="376" font-size="14" font-weight="600">Docker</text>
+<text x="410" y="376" font-size="14" font-weight="700" text-anchor="end">13</text>
+<rect x="20" y="384" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 384.0H128.7A4.0 4.0 0 0 1 132.7 388.0V388.0A4.0 4.0 0 0 1 128.7 392.0H20.0Z" fill="#E11D2E"/>
+<text x="20" y="420" font-size="14" font-weight="600">React, Next.js &amp; Expo</text>
+<text x="410" y="420" font-size="14" font-weight="700" text-anchor="end">11</text>
+<rect x="20" y="428" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 428.0H111.3A4.0 4.0 0 0 1 115.3 432.0V432.0A4.0 4.0 0 0 1 111.3 436.0H20.0Z" fill="#E11D2E"/>
+<text x="20" y="464" font-size="14" font-weight="600">TypeScript</text>
+<text x="410" y="464" font-size="14" font-weight="700" text-anchor="end">11</text>
+<rect x="20" y="472" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 472.0H111.3A4.0 4.0 0 0 1 115.3 476.0V476.0A4.0 4.0 0 0 1 111.3 480.0H20.0Z" fill="#E11D2E"/>
+<text x="20" y="508" font-size="14" font-weight="600">PostgreSQL</text>
+<text x="410" y="508" font-size="14" font-weight="700" text-anchor="end">7</text>
+<rect x="20" y="516" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 516.0H76.7A4.0 4.0 0 0 1 80.7 520.0V520.0A4.0 4.0 0 0 1 76.7 524.0H20.0Z" fill="#E11D2E"/>
+<text x="20" y="552" font-size="14" font-weight="600">Vue 3</text>
+<text x="410" y="552" font-size="14" font-weight="700" text-anchor="end">6</text>
+<rect x="20" y="560" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 560.0H68.0A4.0 4.0 0 0 1 72.0 564.0V564.0A4.0 4.0 0 0 1 68.0 568.0H20.0Z" fill="#E11D2E"/>
+<text x="20" y="596" font-size="14" font-weight="600">Flutter</text>
+<text x="410" y="596" font-size="14" font-weight="700" text-anchor="end">4</text>
+<rect x="20" y="604" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 604.0H50.7A4.0 4.0 0 0 1 54.7 608.0V608.0A4.0 4.0 0 0 1 50.7 612.0H20.0Z" fill="#E11D2E"/></svg>

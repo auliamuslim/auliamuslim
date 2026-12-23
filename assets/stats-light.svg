@@ -1,46 +1,46 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="192" viewBox="0 0 860 192" role="img" aria-label="Portfolio at a glance">
 <title>Portfolio at a glance</title>
-<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#1f2328}.m{fill:#59636e}.n{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}@keyframes up{from{transform:scaleY(0)}to{transform:scaleY(1)}}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes fade{from{opacity:0}to{opacity:1}}.col{transform-box:fill-box;transform-origin:bottom;animation:up .9s ease-out both}.bar{transform-box:fill-box;transform-origin:left;animation:grow .9s ease-out both}.fd{animation:fade 1s ease-out both}@media (prefers-reduced-motion:reduce){.col,.bar,.fd{animation:none}}</style>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#1f2328}.m{fill:#59636e}.n{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}</style>
 <rect x="0.5" y="0.5" width="859" height="191" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
-<g class="fd" style="animation-delay:0.00s"><rect x="24.0" y="24" width="152.8" height="132" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/><text x="40.0" y="50" font-size="12" font-weight="600" class="m">Repositories</text><text x="40.0" y="86" font-size="30" font-weight="700">110</text><text x="40.0" y="105" font-size="11" class="m">94 with custom work</text>
+<g class="fd" style="animation-delay:0.00s"><rect x="24.0" y="24" width="152.8" height="132" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/><text x="40.0" y="50" font-size="12" font-weight="600" class="m">Repositories</text><text x="40.0" y="86" font-size="30" font-weight="700">127</text><text x="40.0" y="105" font-size="11" class="m">108 with custom work</text>
 <text x="160.8" y="50" font-size="11" font-weight="600" class="m" text-anchor="end">85%</text>
 <rect x="40.0" y="132" width="120.8" height="6" rx="3" fill="#fde8ea"/>
-<rect class="bar" x="40.0" y="132" width="103.2" height="6" rx="3" fill="#E11D2E"/>
+<rect class="bar" x="40.0" y="132" width="102.7" height="6" rx="3" fill="#E11D2E"/>
 </g>
-<g class="fd" style="animation-delay:0.08s"><rect x="188.8" y="24" width="152.8" height="132" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/><text x="204.8" y="50" font-size="12" font-weight="600" class="m">Commits</text><text x="204.8" y="86" font-size="30" font-weight="700">14,696</text><text x="204.8" y="105" font-size="11" class="m">private repos included</text>
-<path d="M204.8 129.2C206.9 129.7 209.0 129.7 211.2 130.6C213.3 131.5 215.4 134.5 217.5 134.5C219.6 134.5 221.8 133.9 223.9 132.9C226.0 132.0 228.1 128.6 230.2 128.6C232.4 128.6 234.5 129.1 236.6 129.7C238.7 130.3 240.8 132.3 242.9 132.3C245.1 132.3 247.2 132.0 249.3 131.7C251.4 131.3 253.5 130.3 255.7 130.3C257.8 130.3 259.9 131.7 262.0 131.7C264.1 131.7 266.3 120.0 268.4 120.0C270.5 120.0 272.6 130.5 274.7 130.5C276.9 130.5 279.0 127.4 281.1 127.4C283.2 127.4 285.3 131.9 287.5 133.3C289.6 134.7 291.7 136.0 293.8 136.0C295.9 136.0 298.0 134.7 300.2 134.7C302.3 134.7 304.4 134.7 306.5 134.7C308.6 134.6 310.8 121.1 312.9 121.1C315.0 121.1 317.1 130.8 319.2 133.2C321.4 135.7 323.5 135.0 325.6 135.9L325.6 142L204.8 142Z" fill="#E11D2E" fill-opacity=".12"/>
-<path d="M204.8 129.2C206.9 129.7 209.0 129.7 211.2 130.6C213.3 131.5 215.4 134.5 217.5 134.5C219.6 134.5 221.8 133.9 223.9 132.9C226.0 132.0 228.1 128.6 230.2 128.6C232.4 128.6 234.5 129.1 236.6 129.7C238.7 130.3 240.8 132.3 242.9 132.3C245.1 132.3 247.2 132.0 249.3 131.7C251.4 131.3 253.5 130.3 255.7 130.3C257.8 130.3 259.9 131.7 262.0 131.7C264.1 131.7 266.3 120.0 268.4 120.0C270.5 120.0 272.6 130.5 274.7 130.5C276.9 130.5 279.0 127.4 281.1 127.4C283.2 127.4 285.3 131.9 287.5 133.3C289.6 134.7 291.7 136.0 293.8 136.0C295.9 136.0 298.0 134.7 300.2 134.7C302.3 134.7 304.4 134.7 306.5 134.7C308.6 134.6 310.8 121.1 312.9 121.1C315.0 121.1 317.1 130.8 319.2 133.2C321.4 135.7 323.5 135.0 325.6 135.9" fill="none" stroke="#E11D2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="325.6" cy="135.9" r="4" fill="#E11D2E" stroke="#f6f8fa" stroke-width="2"/>
+<g class="fd" style="animation-delay:0.08s"><rect x="188.8" y="24" width="152.8" height="132" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/><text x="204.8" y="50" font-size="12" font-weight="600" class="m">Commits</text><text x="204.8" y="86" font-size="30" font-weight="700">17,063</text><text x="204.8" y="105" font-size="11" class="m">private repos included</text>
+<path d="M204.8 131.7C206.9 131.2 209.0 130.3 211.2 130.3C213.3 130.3 215.4 131.7 217.5 131.7C219.6 131.7 221.8 120.0 223.9 120.0C226.0 120.0 228.1 130.5 230.2 130.5C232.4 130.5 234.5 127.4 236.6 127.4C238.7 127.4 240.8 131.9 242.9 133.3C245.1 134.7 247.2 136.0 249.3 136.0C251.4 136.0 253.5 134.7 255.7 134.7C257.8 134.7 259.9 134.7 262.0 134.7C264.1 134.6 266.3 121.1 268.4 121.1C270.5 121.1 272.6 130.8 274.7 133.2C276.9 135.7 279.0 135.9 281.1 135.9C283.2 135.9 285.3 135.4 287.5 135.1C289.6 134.7 291.7 134.1 293.8 134.1C295.9 134.1 298.0 134.2 300.2 134.2C302.3 134.2 304.4 130.2 306.5 130.2C308.6 130.2 310.8 132.4 312.9 132.4C315.0 132.4 317.1 125.7 319.2 125.7C321.4 125.7 323.5 130.8 325.6 133.3L325.6 142L204.8 142Z" fill="#E11D2E" fill-opacity=".12"/>
+<path d="M204.8 131.7C206.9 131.2 209.0 130.3 211.2 130.3C213.3 130.3 215.4 131.7 217.5 131.7C219.6 131.7 221.8 120.0 223.9 120.0C226.0 120.0 228.1 130.5 230.2 130.5C232.4 130.5 234.5 127.4 236.6 127.4C238.7 127.4 240.8 131.9 242.9 133.3C245.1 134.7 247.2 136.0 249.3 136.0C251.4 136.0 253.5 134.7 255.7 134.7C257.8 134.7 259.9 134.7 262.0 134.7C264.1 134.6 266.3 121.1 268.4 121.1C270.5 121.1 272.6 130.8 274.7 133.2C276.9 135.7 279.0 135.9 281.1 135.9C283.2 135.9 285.3 135.4 287.5 135.1C289.6 134.7 291.7 134.1 293.8 134.1C295.9 134.1 298.0 134.2 300.2 134.2C302.3 134.2 304.4 130.2 306.5 130.2C308.6 130.2 310.8 132.4 312.9 132.4C315.0 132.4 317.1 125.7 319.2 125.7C321.4 125.7 323.5 130.8 325.6 133.3" fill="none" stroke="#E11D2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="325.6" cy="133.3" r="4" fill="#E11D2E" stroke="#f6f8fa" stroke-width="2"/>
 </g>
-<g class="fd" style="animation-delay:0.16s"><rect x="353.6" y="24" width="152.8" height="132" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/><text x="369.6" y="50" font-size="12" font-weight="600" class="m">Active days</text><text x="369.6" y="86" font-size="30" font-weight="700">424</text><text x="369.6" y="105" font-size="11" class="m">days with ≥ 1 commit</text>
-<rect class="col" style="animation-delay:0.00s" x="369.6" y="120.0" width="4.0" height="22.0" rx="1.5" fill="#E11D2E" fill-opacity="1.00"/>
-<rect class="col" style="animation-delay:0.02s" x="375.6" y="123.1" width="4.0" height="18.9" rx="1.5" fill="#E11D2E" fill-opacity="0.91"/>
-<rect class="col" style="animation-delay:0.04s" x="381.7" y="120.0" width="4.0" height="22.0" rx="1.5" fill="#E11D2E" fill-opacity="1.00"/>
+<g class="fd" style="animation-delay:0.16s"><rect x="353.6" y="24" width="152.8" height="132" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/><text x="369.6" y="50" font-size="12" font-weight="600" class="m">Active days</text><text x="369.6" y="86" font-size="30" font-weight="700">471</text><text x="369.6" y="105" font-size="11" class="m">days with ≥ 1 commit</text>
+<rect class="col" style="animation-delay:0.00s" x="369.6" y="126.3" width="4.0" height="15.7" rx="1.5" fill="#E11D2E" fill-opacity="0.81"/>
+<rect class="col" style="animation-delay:0.02s" x="375.6" y="120.0" width="4.0" height="22.0" rx="1.5" fill="#E11D2E" fill-opacity="1.00"/>
+<rect class="col" style="animation-delay:0.04s" x="381.7" y="126.3" width="4.0" height="15.7" rx="1.5" fill="#E11D2E" fill-opacity="0.81"/>
 <rect class="col" style="animation-delay:0.06s" x="387.7" y="120.0" width="4.0" height="22.0" rx="1.5" fill="#E11D2E" fill-opacity="1.00"/>
-<rect class="col" style="animation-delay:0.08s" x="393.8" y="120.0" width="4.0" height="22.0" rx="1.5" fill="#E11D2E" fill-opacity="1.00"/>
+<rect class="col" style="animation-delay:0.08s" x="393.8" y="123.1" width="4.0" height="18.9" rx="1.5" fill="#E11D2E" fill-opacity="0.91"/>
 <rect class="col" style="animation-delay:0.10s" x="399.8" y="126.3" width="4.0" height="15.7" rx="1.5" fill="#E11D2E" fill-opacity="0.81"/>
-<rect class="col" style="animation-delay:0.12s" x="405.8" y="126.3" width="4.0" height="15.7" rx="1.5" fill="#E11D2E" fill-opacity="0.81"/>
-<rect class="col" style="animation-delay:0.14s" x="411.9" y="126.3" width="4.0" height="15.7" rx="1.5" fill="#E11D2E" fill-opacity="0.81"/>
-<rect class="col" style="animation-delay:0.16s" x="417.9" y="120.0" width="4.0" height="22.0" rx="1.5" fill="#E11D2E" fill-opacity="1.00"/>
+<rect class="col" style="animation-delay:0.12s" x="405.8" y="123.1" width="4.0" height="18.9" rx="1.5" fill="#E11D2E" fill-opacity="0.91"/>
+<rect class="col" style="animation-delay:0.14s" x="411.9" y="120.0" width="4.0" height="22.0" rx="1.5" fill="#E11D2E" fill-opacity="1.00"/>
+<rect class="col" style="animation-delay:0.16s" x="417.9" y="123.1" width="4.0" height="18.9" rx="1.5" fill="#E11D2E" fill-opacity="0.91"/>
 <rect class="col" style="animation-delay:0.18s" x="424.0" y="126.3" width="4.0" height="15.7" rx="1.5" fill="#E11D2E" fill-opacity="0.81"/>
-<rect class="col" style="animation-delay:0.20s" x="430.0" y="120.0" width="4.0" height="22.0" rx="1.5" fill="#E11D2E" fill-opacity="1.00"/>
-<rect class="col" style="animation-delay:0.22s" x="436.0" y="123.1" width="4.0" height="18.9" rx="1.5" fill="#E11D2E" fill-opacity="0.91"/>
-<rect class="col" style="animation-delay:0.24s" x="442.1" y="126.3" width="4.0" height="15.7" rx="1.5" fill="#E11D2E" fill-opacity="0.81"/>
-<rect class="col" style="animation-delay:0.26s" x="448.1" y="123.1" width="4.0" height="18.9" rx="1.5" fill="#E11D2E" fill-opacity="0.91"/>
-<rect class="col" style="animation-delay:0.28s" x="454.2" y="120.0" width="4.0" height="22.0" rx="1.5" fill="#E11D2E" fill-opacity="1.00"/>
-<rect class="col" style="animation-delay:0.30s" x="460.2" y="123.1" width="4.0" height="18.9" rx="1.5" fill="#E11D2E" fill-opacity="0.91"/>
-<rect class="col" style="animation-delay:0.32s" x="466.2" y="126.3" width="4.0" height="15.7" rx="1.5" fill="#E11D2E" fill-opacity="0.81"/>
-<rect class="col" style="animation-delay:0.34s" x="472.3" y="123.1" width="4.0" height="18.9" rx="1.5" fill="#E11D2E" fill-opacity="0.91"/>
-<rect class="col" style="animation-delay:0.36s" x="478.3" y="129.4" width="4.0" height="12.6" rx="1.5" fill="#E11D2E" fill-opacity="0.72"/>
-<rect class="col" style="animation-delay:0.38s" x="484.4" y="123.1" width="4.0" height="18.9" rx="1.5" fill="#E11D2E" fill-opacity="0.91"/>
+<rect class="col" style="animation-delay:0.20s" x="430.0" y="123.1" width="4.0" height="18.9" rx="1.5" fill="#E11D2E" fill-opacity="0.91"/>
+<rect class="col" style="animation-delay:0.22s" x="436.0" y="129.4" width="4.0" height="12.6" rx="1.5" fill="#E11D2E" fill-opacity="0.72"/>
+<rect class="col" style="animation-delay:0.24s" x="442.1" y="123.1" width="4.0" height="18.9" rx="1.5" fill="#E11D2E" fill-opacity="0.91"/>
+<rect class="col" style="animation-delay:0.26s" x="448.1" y="120.0" width="4.0" height="22.0" rx="1.5" fill="#E11D2E" fill-opacity="1.00"/>
+<rect class="col" style="animation-delay:0.28s" x="454.2" y="123.1" width="4.0" height="18.9" rx="1.5" fill="#E11D2E" fill-opacity="0.91"/>
+<rect class="col" style="animation-delay:0.30s" x="460.2" y="120.0" width="4.0" height="22.0" rx="1.5" fill="#E11D2E" fill-opacity="1.00"/>
+<rect class="col" style="animation-delay:0.32s" x="466.2" y="120.0" width="4.0" height="22.0" rx="1.5" fill="#E11D2E" fill-opacity="1.00"/>
+<rect class="col" style="animation-delay:0.34s" x="472.3" y="120.0" width="4.0" height="22.0" rx="1.5" fill="#E11D2E" fill-opacity="1.00"/>
+<rect class="col" style="animation-delay:0.36s" x="478.3" y="120.0" width="4.0" height="22.0" rx="1.5" fill="#E11D2E" fill-opacity="1.00"/>
+<rect class="col" style="animation-delay:0.38s" x="484.4" y="126.3" width="4.0" height="15.7" rx="1.5" fill="#E11D2E" fill-opacity="0.81"/>
 </g>
-<g class="fd" style="animation-delay:0.24s"><rect x="518.4" y="24" width="152.8" height="132" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/><text x="534.4" y="50" font-size="12" font-weight="600" class="m">In production</text><text x="534.4" y="86" font-size="30" font-weight="700">65</text><text x="534.4" y="105" font-size="11" class="m">live systems &amp; sites</text>
-<text x="655.2" y="50" font-size="11" font-weight="600" class="m" text-anchor="end">69%</text>
+<g class="fd" style="animation-delay:0.24s"><rect x="518.4" y="24" width="152.8" height="132" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/><text x="534.4" y="50" font-size="12" font-weight="600" class="m">In production</text><text x="534.4" y="86" font-size="30" font-weight="700">68</text><text x="534.4" y="105" font-size="11" class="m">live systems &amp; sites</text>
+<text x="655.2" y="50" font-size="11" font-weight="600" class="m" text-anchor="end">63%</text>
 <rect x="534.4" y="132" width="120.8" height="6" rx="3" fill="#fde8ea"/>
-<rect class="bar" x="534.4" y="132" width="83.5" height="6" rx="3" fill="#E11D2E"/>
+<rect class="bar" x="534.4" y="132" width="76.1" height="6" rx="3" fill="#E11D2E"/>
 </g>
-<g class="fd" style="animation-delay:0.32s"><rect x="683.2" y="24" width="152.8" height="132" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/><text x="699.2" y="50" font-size="12" font-weight="600" class="m">AI-paired</text><text x="699.2" y="86" font-size="30" font-weight="700">70%</text><text x="699.2" y="105" font-size="11" class="m">via Claude Code</text>
+<g class="fd" style="animation-delay:0.32s"><rect x="683.2" y="24" width="152.8" height="132" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/><text x="699.2" y="50" font-size="12" font-weight="600" class="m">AI-paired</text><text x="699.2" y="86" font-size="30" font-weight="700">67%</text><text x="699.2" y="105" font-size="11" class="m">via Claude Code</text>
 <rect x="699.2" y="132" width="120.8" height="6" rx="3" fill="#ede9fe"/>
-<rect class="bar" x="699.2" y="132" width="84.6" height="6" rx="3" fill="#7C3AED"/>
+<rect class="bar" x="699.2" y="132" width="80.9" height="6" rx="3" fill="#7C3AED"/>
 </g>
 <text x="24" y="178" font-size="10.5" class="m">Sparklines: last 20 full weeks · meters: share of repositories with custom work, of project repos in production, and of commits paired with Claude Code</text></svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="546" viewBox="0 0 430 546" role="img" aria-label="Most active projects — Dec 2025 to now">
+<title>Most active projects — Dec 2025 to now</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#1f2328}.m{fill:#59636e}.n{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}</style>
+<rect x="0.5" y="0.5" width="429" height="545" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="20" y="36" font-size="19" font-weight="700">Most active projects — Dec 2025 to now</text>
+<text x="20" y="60" font-size="13.5" class="m">Commits per project in the window · client names</text>
+<text x="20" y="78" font-size="13.5" class="m">withheld</text>
+<text x="20" y="112" font-size="14" font-weight="600">AI document automation &amp; ops hub</text>
+<text x="410" y="112" font-size="14" font-weight="700" text-anchor="end">4,026</text>
+<rect x="20" y="120" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 120.0H406.0A4.0 4.0 0 0 1 410.0 124.0V124.0A4.0 4.0 0 0 1 406.0 128.0H20.0Z" fill="#E11D2E"/>
+<text x="20" y="156" font-size="14" font-weight="600">Government testing-lab ERP / CRM</text>
+<text x="410" y="156" font-size="14" font-weight="700" text-anchor="end">1,890</text>
+<rect x="20" y="164" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 164.0H199.1A4.0 4.0 0 0 1 203.1 168.0V168.0A4.0 4.0 0 0 1 199.1 172.0H20.0Z" fill="#E11D2E"/>
+<text x="20" y="200" font-size="14" font-weight="600">Multi-tenant courier &amp; parcel SaaS</text>
+<text x="410" y="200" font-size="14" font-weight="700" text-anchor="end">1,265</text>
+<rect x="20" y="208" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 208.0H138.5A4.0 4.0 0 0 1 142.5 212.0V212.0A4.0 4.0 0 0 1 138.5 216.0H20.0Z" fill="#E11D2E"/>
+<text x="20" y="244" font-size="14" font-weight="600">ISP modular ERP</text>
+<text x="410" y="244" font-size="14" font-weight="700" text-anchor="end">803</text>
+<rect x="20" y="252" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 252.0H93.8A4.0 4.0 0 0 1 97.8 256.0V256.0A4.0 4.0 0 0 1 93.8 260.0H20.0Z" fill="#E11D2E"/>
+<text x="20" y="288" font-size="14" font-weight="600">Enterprise talent discovery platform</text>
+<text x="410" y="288" font-size="14" font-weight="700" text-anchor="end">791</text>
+<rect x="20" y="296" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 296.0H92.6A4.0 4.0 0 0 1 96.6 300.0V300.0A4.0 4.0 0 0 1 92.6 304.0H20.0Z" fill="#E11D2E"/>
+<text x="20" y="332" font-size="14" font-weight="600">Civic organisation SuperApp</text>
+<text x="410" y="332" font-size="14" font-weight="700" text-anchor="end">659</text>
+<rect x="20" y="340" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 340.0H79.8A4.0 4.0 0 0 1 83.8 344.0V344.0A4.0 4.0 0 0 1 79.8 348.0H20.0Z" fill="#E11D2E"/>
+<text x="20" y="376" font-size="14" font-weight="600">Food supply-chain governance SaaS</text>
+<text x="410" y="376" font-size="14" font-weight="700" text-anchor="end">463</text>
+<rect x="20" y="384" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 384.0H60.9A4.0 4.0 0 0 1 64.9 388.0V388.0A4.0 4.0 0 0 1 60.9 392.0H20.0Z" fill="#E11D2E"/>
+<text x="20" y="420" font-size="14" font-weight="600">Donation &amp; social-foundation platfo…</text>
+<text x="410" y="420" font-size="14" font-weight="700" text-anchor="end">447</text>
+<rect x="20" y="428" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 428.0H59.3A4.0 4.0 0 0 1 63.3 432.0V432.0A4.0 4.0 0 0 1 59.3 436.0H20.0Z" fill="#E11D2E"/>
+<text x="20" y="464" font-size="14" font-weight="600">Admissions + finance + academic mon…</text>
+<text x="410" y="464" font-size="14" font-weight="700" text-anchor="end">440</text>
+<rect x="20" y="472" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 472.0H58.6A4.0 4.0 0 0 1 62.6 476.0V476.0A4.0 4.0 0 0 1 58.6 480.0H20.0Z" fill="#E11D2E"/>
+<text x="20" y="508" font-size="14" font-weight="600">Lawyer-on-demand marketplace</text>
+<text x="410" y="508" font-size="14" font-weight="700" text-anchor="end">428</text>
+<rect x="20" y="516" width="390" height="8" rx="4" fill="#fde8ea"/>
+<path class="bar" d="M20.0 516.0H57.5A4.0 4.0 0 0 1 61.5 520.0V520.0A4.0 4.0 0 0 1 57.5 524.0H20.0Z" fill="#E11D2E"/></svg>

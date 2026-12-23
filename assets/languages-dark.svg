@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="490" viewBox="0 0 860 490" role="img" aria-label="Technologies across projects">
 <title>Technologies across projects</title>
-<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#e6edf3}.m{fill:#9198a1}.n{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}@keyframes up{from{transform:scaleY(0)}to{transform:scaleY(1)}}@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}@keyframes fade{from{opacity:0}to{opacity:1}}.col{transform-box:fill-box;transform-origin:bottom;animation:up .9s ease-out both}.bar{transform-box:fill-box;transform-origin:left;animation:grow .9s ease-out both}.fd{animation:fade 1s ease-out both}@media (prefers-reduced-motion:reduce){.col,.bar,.fd{animation:none}}</style>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#e6edf3}.m{fill:#9198a1}.n{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}</style>
 <rect x="0.5" y="0.5" width="859" height="489" rx="12" fill="#0d1117" stroke="#3d444d"/>
 <text x="28" y="40" font-size="17" font-weight="700">Technologies across projects</text>
 <text x="28" y="62" font-size="12.5" class="m">Number of project repos that use each technology (a repo can use several)</text>
@@ -8,37 +8,37 @@
 <line x1="278" x2="278" y1="88" y2="470" stroke="#3d444d"/>
 <text x="28" y="107" font-size="13">WordPress &amp; WooCommerce</text>
 <path class="bar" style="animation-delay:0.00s" d="M278.0 98.0H734.8A4.0 4.0 0 0 1 738.8 102.0V104.0A4.0 4.0 0 0 1 734.8 108.0H278.0Z" fill="#F2545B"/>
-<text class="fd" x="748.8" y="107" font-size="12"><tspan font-weight="700">42 projects</tspan></text>
+<text class="fd" x="748.8" y="107" font-size="12"><tspan font-weight="700">45 projects</tspan></text>
 <text x="28" y="139" font-size="13">MySQL / MariaDB</text>
-<path class="bar" style="animation-delay:0.05s" d="M278.0 130.0H647.0A4.0 4.0 0 0 1 651.0 134.0V136.0A4.0 4.0 0 0 1 647.0 140.0H278.0Z" fill="#F2545B"/>
-<text class="fd" x="661.0" y="139" font-size="12"><tspan font-weight="700">34 projects</tspan></text>
+<path class="bar" style="animation-delay:0.05s" d="M278.0 130.0H673.4A4.0 4.0 0 0 1 677.4 134.0V136.0A4.0 4.0 0 0 1 673.4 140.0H278.0Z" fill="#F2545B"/>
+<text class="fd" x="687.4" y="139" font-size="12"><tspan font-weight="700">39 projects</tspan></text>
 <text x="28" y="171" font-size="13">Laravel</text>
-<path class="bar" style="animation-delay:0.10s" d="M278.0 162.0H515.4A4.0 4.0 0 0 1 519.4 166.0V168.0A4.0 4.0 0 0 1 515.4 172.0H278.0Z" fill="#F2545B"/>
-<text class="fd" x="529.4" y="171" font-size="12"><tspan font-weight="700">22 projects</tspan></text>
-<text x="28" y="203" font-size="13">Tailwind CSS</text>
-<path class="bar" style="animation-delay:0.15s" d="M278.0 194.0H405.7A4.0 4.0 0 0 1 409.7 198.0V200.0A4.0 4.0 0 0 1 405.7 204.0H278.0Z" fill="#F2545B"/>
-<text class="fd" x="419.7" y="203" font-size="12"><tspan font-weight="700">12 projects</tspan></text>
-<text x="28" y="235" font-size="13">Python</text>
-<path class="bar" style="animation-delay:0.20s" d="M278.0 226.0H394.7A4.0 4.0 0 0 1 398.7 230.0V232.0A4.0 4.0 0 0 1 394.7 236.0H278.0Z" fill="#F2545B"/>
-<text class="fd" x="408.7" y="235" font-size="12"><tspan font-weight="700">11 projects</tspan></text>
-<text x="28" y="267" font-size="13">Docker</text>
-<path class="bar" style="animation-delay:0.25s" d="M278.0 258.0H383.7A4.0 4.0 0 0 1 387.7 262.0V264.0A4.0 4.0 0 0 1 383.7 268.0H278.0Z" fill="#F2545B"/>
-<text class="fd" x="397.7" y="267" font-size="12"><tspan font-weight="700">10 projects</tspan></text>
-<text x="28" y="299" font-size="13">GitHub Actions CI</text>
-<path class="bar" style="animation-delay:0.30s" d="M278.0 290.0H383.7A4.0 4.0 0 0 1 387.7 294.0V296.0A4.0 4.0 0 0 1 383.7 300.0H278.0Z" fill="#F2545B"/>
-<text class="fd" x="397.7" y="299" font-size="12"><tspan font-weight="700">10 projects</tspan></text>
-<text x="28" y="331" font-size="13">Next.js / React</text>
-<path class="bar" style="animation-delay:0.35s" d="M278.0 322.0H361.8A4.0 4.0 0 0 1 365.8 326.0V328.0A4.0 4.0 0 0 1 361.8 332.0H278.0Z" fill="#F2545B"/>
-<text class="fd" x="375.8" y="331" font-size="12"><tspan font-weight="700">8 projects</tspan></text>
+<path class="bar" style="animation-delay:0.10s" d="M278.0 162.0H499.3A4.0 4.0 0 0 1 503.3 166.0V168.0A4.0 4.0 0 0 1 499.3 172.0H278.0Z" fill="#F2545B"/>
+<text class="fd" x="513.3" y="171" font-size="12"><tspan font-weight="700">22 projects</tspan></text>
+<text x="28" y="203" font-size="13">GitHub Actions CI</text>
+<path class="bar" style="animation-delay:0.15s" d="M278.0 194.0H458.3A4.0 4.0 0 0 1 462.3 198.0V200.0A4.0 4.0 0 0 1 458.3 204.0H278.0Z" fill="#F2545B"/>
+<text class="fd" x="472.3" y="203" font-size="12"><tspan font-weight="700">18 projects</tspan></text>
+<text x="28" y="235" font-size="13">Tailwind CSS</text>
+<path class="bar" style="animation-delay:0.20s" d="M278.0 226.0H417.4A4.0 4.0 0 0 1 421.4 230.0V232.0A4.0 4.0 0 0 1 417.4 236.0H278.0Z" fill="#F2545B"/>
+<text class="fd" x="431.4" y="235" font-size="12"><tspan font-weight="700">14 projects</tspan></text>
+<text x="28" y="267" font-size="13">Python</text>
+<path class="bar" style="animation-delay:0.25s" d="M278.0 258.0H407.1A4.0 4.0 0 0 1 411.1 262.0V264.0A4.0 4.0 0 0 1 407.1 268.0H278.0Z" fill="#F2545B"/>
+<text class="fd" x="421.1" y="267" font-size="12"><tspan font-weight="700">13 projects</tspan></text>
+<text x="28" y="299" font-size="13">Docker</text>
+<path class="bar" style="animation-delay:0.30s" d="M278.0 290.0H407.1A4.0 4.0 0 0 1 411.1 294.0V296.0A4.0 4.0 0 0 1 407.1 300.0H278.0Z" fill="#F2545B"/>
+<text class="fd" x="421.1" y="299" font-size="12"><tspan font-weight="700">13 projects</tspan></text>
+<text x="28" y="331" font-size="13">React, Next.js &amp; Expo</text>
+<path class="bar" style="animation-delay:0.35s" d="M278.0 322.0H386.6A4.0 4.0 0 0 1 390.6 326.0V328.0A4.0 4.0 0 0 1 386.6 332.0H278.0Z" fill="#F2545B"/>
+<text class="fd" x="400.6" y="331" font-size="12"><tspan font-weight="700">11 projects</tspan></text>
 <text x="28" y="363" font-size="13">TypeScript</text>
-<path class="bar" style="animation-delay:0.40s" d="M278.0 354.0H361.8A4.0 4.0 0 0 1 365.8 358.0V360.0A4.0 4.0 0 0 1 361.8 364.0H278.0Z" fill="#F2545B"/>
-<text class="fd" x="375.8" y="363" font-size="12"><tspan font-weight="700">8 projects</tspan></text>
+<path class="bar" style="animation-delay:0.40s" d="M278.0 354.0H386.6A4.0 4.0 0 0 1 390.6 358.0V360.0A4.0 4.0 0 0 1 386.6 364.0H278.0Z" fill="#F2545B"/>
+<text class="fd" x="400.6" y="363" font-size="12"><tspan font-weight="700">11 projects</tspan></text>
 <text x="28" y="395" font-size="13">PostgreSQL</text>
-<path class="bar" style="animation-delay:0.45s" d="M278.0 386.0H350.8A4.0 4.0 0 0 1 354.8 390.0V392.0A4.0 4.0 0 0 1 350.8 396.0H278.0Z" fill="#F2545B"/>
-<text class="fd" x="364.8" y="395" font-size="12"><tspan font-weight="700">7 projects</tspan></text>
+<path class="bar" style="animation-delay:0.45s" d="M278.0 386.0H345.7A4.0 4.0 0 0 1 349.7 390.0V392.0A4.0 4.0 0 0 1 345.7 396.0H278.0Z" fill="#F2545B"/>
+<text class="fd" x="359.7" y="395" font-size="12"><tspan font-weight="700">7 projects</tspan></text>
 <text x="28" y="427" font-size="13">Vue 3</text>
-<path class="bar" style="animation-delay:0.50s" d="M278.0 418.0H339.8A4.0 4.0 0 0 1 343.8 422.0V424.0A4.0 4.0 0 0 1 339.8 428.0H278.0Z" fill="#F2545B"/>
-<text class="fd" x="353.8" y="427" font-size="12"><tspan font-weight="700">6 projects</tspan></text>
+<path class="bar" style="animation-delay:0.50s" d="M278.0 418.0H335.4A4.0 4.0 0 0 1 339.4 422.0V424.0A4.0 4.0 0 0 1 335.4 428.0H278.0Z" fill="#F2545B"/>
+<text class="fd" x="349.4" y="427" font-size="12"><tspan font-weight="700">6 projects</tspan></text>
 <text x="28" y="459" font-size="13">Flutter</text>
-<path class="bar" style="animation-delay:0.55s" d="M278.0 450.0H328.9A4.0 4.0 0 0 1 332.9 454.0V456.0A4.0 4.0 0 0 1 328.9 460.0H278.0Z" fill="#F2545B"/>
-<text class="fd" x="342.9" y="459" font-size="12"><tspan font-weight="700">5 projects</tspan></text></svg>
+<path class="bar" style="animation-delay:0.55s" d="M278.0 450.0H315.0A4.0 4.0 0 0 1 319.0 454.0V456.0A4.0 4.0 0 0 1 315.0 460.0H278.0Z" fill="#F2545B"/>
+<text class="fd" x="329.0" y="459" font-size="12"><tspan font-weight="700">4 projects</tspan></text></svg>

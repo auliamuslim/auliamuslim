@@ -1,928 +1,845 @@
-<div align="center">
-<img width="100%" src="assets/banner-header.svg" alt="Aulia Muslim Hidayatullah — Senior Full Stack &amp; AI Automation Engineer, SRE, SEO · GEO · AEO, Bandung, Indonesia"/>
-<img width="100%" src="assets/hero-terminal.svg" alt="Terminal intro: 110 repos, 94 projects, 14,696 commits, 65 live systems, 70% AI-paired"/><br/>
-<img src="https://img.shields.io/badge/Experience-15%2B_years-FFFFFF?style=for-the-badge&labelColor=E70011" alt="15+ years experience"/>
-<img src="https://img.shields.io/badge/Repositories-110-FFFFFF?style=for-the-badge&labelColor=E70011" alt="110 repositories"/>
-<img src="https://img.shields.io/badge/Commits-14.7k-FFFFFF?style=for-the-badge&labelColor=E70011" alt="14.7k commits"/>
-<img src="https://img.shields.io/badge/Live_Systems-65-FFFFFF?style=for-the-badge&labelColor=E70011" alt="65 live systems"/>
-<img src="https://img.shields.io/badge/AI--Paired-70%25-FFFFFF?style=for-the-badge&labelColor=7C3AED" alt="70% AI-paired"/>
-<img src="https://img.shields.io/badge/On_GitHub_Since-2013-FFFFFF?style=for-the-badge&labelColor=E70011" alt="On GitHub since 2013"/>
-<br/>
-<sub><a href="#-hi-im-aulia">About</a> · <a href="#-featured-work">Featured work</a> · <a href="#-spotlight-horus--juno-3d-gis">Spotlight</a> · <a href="#-portfolio-at-a-glance">At a glance</a> · <a href="#-experience">Experience</a> · <a href="#projects">Projects</a> · <a href="#-flagship-deep-dives">Flagships</a> · <a href="#-beyond-github">Beyond GitHub</a> · <a href="#-engineering-activity">Activity</a> · <a href="#-how-i-build">How I build</a> · <a href="#-tech-stack--integrations">Stack</a> · <a href="#-education-certifications--leadership">Education</a> · <a href="#-contact">Contact</a></sub>
-</div>
+<!-- HERO:START -->
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/m/hero.svg"/>
+  <img width="100%" alt="Aulia Muslim Hidayatullah, Senior Full Stack &amp; AI Automation Engineer, Bandung, Indonesia. 15+ years, 127 repositories, 108 projects, 68 live, 17,063 commits" src="assets/hero.svg"/>
+</picture>
+<!-- HERO:END -->
 
-<!-- TLDR:START -->
-> **TL;DR** — I'm Aulia, a senior full stack & AI automation engineer from Bandung, Indonesia. I've been shipping software for 15+ years. These days I'm CTO &amp; R&amp;D lead at Newtype (since 2012), and I build AI, GIS and 3D tools as a full stack & AI engineer at KOMINA. On GitHub that comes to **110 repositories**: 94 real projects, 65 of them running in production, and **14,696 commits**. About 70% of those I wrote together with Claude Code. I'm open to senior full stack, SRE or AI automation roles, remote or hybrid.
-<!-- TLDR:END -->
-
-## 👋 Hi, I'm Aulia
+<p align="center">
+<a href="https://www.linkedin.com/in/auliamuslim/"><img src="https://img.shields.io/badge/LinkedIn-connect-E70011?style=for-the-badge&labelColor=1f2328" alt="Connect on LinkedIn"/></a>
+<a href="mailto:auliamuslim@gmail.com"><img src="https://img.shields.io/badge/Email-say_hi-E70011?style=for-the-badge&labelColor=1f2328" alt="Send an email"/></a>
+<a href="https://newtype.co.id"><img src="https://img.shields.io/badge/Website-newtype.co.id-E70011?style=for-the-badge&labelColor=1f2328" alt="Visit newtype.co.id"/></a>
+</p>
 
 <!-- ABOUT:START -->
-<table>
-  <tr>
-    <td width="150" align="center" valign="top">
-      <a href="https://github.com/auliamuslim"><img src="https://avatars.githubusercontent.com/u/5130100?v=4" width="128" alt="Aulia Muslim Hidayatullah"/></a><br/>
-      <sub><b>@auliamuslim</b></sub><br/>
-      <img src="https://img.shields.io/badge/Open_to-Senior_·_SRE_·_AI_roles-0CA30C?style=flat-square" alt="Open to senior full stack, SRE or AI automation roles"/>
-    </td>
-    <td valign="top">
-      I build the software that organisations actually run on: ERPs for government labs, complete university systems,
-      courier SaaS and online stores. Around them I build AI tools that turn meetings, forms and recordings into finished
-      documents. I also keep the servers running, and make sure the sites turn up in Google and in AI answers.<br/><br/>
-      💼 <b>Role</b> — Senior Full Stack &amp; AI Automation Engineer<br/>
-      🏢 <b>Now</b> — CTO &amp; R&amp;D Lead @ Newtype · Full Stack &amp; AI Engineer @ KOMINA<br/>
-      🗓️ <b>Experience</b> — 15+ years · M.T., Institut Teknologi Bandung<br/>
-      📍 <b>Based in</b> — Bandung, Indonesia 🇮🇩 · clients in Indonesia, Singapore, Australia &amp; Belgium<br/>
-      🧰 <b>Daily tools</b> — Laravel · TypeScript &amp; Node · React &amp; Vue · Python · n8n · WordPress · Docker<br/>
-      📈 <b>Track record</b> — 110 repos · 94 projects · 65 live · 14,696 commits · 10k+ tests<br/>
-      🎯 <b>Looking for</b> — Senior full stack, SRE or AI automation roles — remote or hybrid<br/><br/>
-      🔒 Most of this is private client work under NDA, so names are left out here. <a href="mailto:auliamuslim@gmail.com">I'm happy to walk you through any of it.</a>
-    </td>
-  </tr>
-</table>
+I build the software organisations run on every day: ERPs for government labs, full university systems, courier SaaS,
+tills and online stores. Around them I build AI tools that turn meetings, forms and recordings into finished documents,
+and 3D tools that turn a map into a model.
+
+- **Now:** CTO &amp; R&amp;D Lead at Newtype (since 2012), and Full Stack &amp; AI Engineer at KOMINA
+- **Background:** 15+ years of shipping, M.T. from Institut Teknologi Bandung
+- **Clients in:** Indonesia, Singapore, Australia and Belgium
+- **Daily tools:** Laravel, TypeScript and Node, React and Vue, Python, n8n, WordPress, Docker
+- **How I work:** 67% of my 17,063 commits were written together with Claude Code, with tests and reviews before anything ships
+- **Open to:** senior full stack, SRE or AI automation roles, remote or hybrid
+
+<sub>🔒 Most of this is private client work under NDA, so client names are left out. <a href="mailto:auliamuslim@gmail.com">Ask me</a> and I'll walk you through any of it.</sub>
 <!-- ABOUT:END -->
+
+### Where to look first
+
+| If you're a… | Start here |
+|---|---|
+| 🧑‍💼 **Recruiter or hiring manager** | [Screenshots](#-featured-work) · [Experience](#-experience) · [Education](#-education-certifications--leadership) |
+| 🧑‍💻 **Engineer or tech lead** | [Case studies](#-case-studies) · [Stack](#-tech-stack--integrations) · [How I build](#-how-i-build) · [Activity](#-engineering-activity) |
+| 🏢 **Company with a project** | [All projects by industry](#%EF%B8%8F-projects-by-category) · [Work outside GitHub](#-beyond-github) · [Contact](#-contact) |
 
 ## 📸 Featured Work
 
-<!-- GALLERY:START -->
-<sub>Ten things I've built, shown as they really look. Every screenshot comes from one of the repositories (user guides, QA captures or test proofs). Client logos and names are blurred, and the data is demo or synthetic.</sub>
+Real screens from systems I built, running on demo data. Logos and client names are removed. Tap any picture to see it full size.
 
+<!-- GALLERY:START -->
 <table>
-<tr><td colspan="2" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/horus-dark.svg"/><img width="100%" alt="HORUS · 3D war room. An architecture sketch rather than a screenshot. The live system sits behind an admin login, so this shows how it's put together." src="assets/horus-light.svg"/></picture><br/><b>HORUS · 3D war room</b><br/><sub>An architecture sketch rather than a screenshot. The live system sits behind an admin login, so this shows how it's put together.</sub></td></tr>
-<tr><td width="50%" valign="top"><img width="100%" alt="Juno 3D GIS · real map data. North Jakarta's coastline, islands and canals, built from 13,411 OpenStreetMap features in a single export." src="assets/gallery/juno-coast.jpg"/><br/><b>Juno 3D GIS · real map data</b><br/><sub>North Jakarta's coastline, islands and canals, built from 13,411 OpenStreetMap features in a single export.</sub></td><td width="50%" valign="top"><img width="100%" alt="Juno 3D GIS · street detail. A row of shop-houses next to an office block. Doors face the street, and the water tanks and AC units sit on the roofs." src="assets/gallery/juno-street.jpg"/><br/><b>Juno 3D GIS · street detail</b><br/><sub>A row of shop-houses next to an office block. Doors face the street, and the water tanks and AC units sit on the roofs.</sub></td></tr>
-<tr><td width="50%" valign="top"><img width="100%" alt="Juno 3D GIS · on a CesiumJS globe. The same export placed on real terrain and OpenStreetMap tiles. It works without a paid map account." src="assets/gallery/juno-globe.jpg"/><br/><b>Juno 3D GIS · on a CesiumJS globe</b><br/><sub>The same export placed on real terrain and OpenStreetMap tiles. It works without a paid map account.</sub></td><td width="50%" valign="top"><img width="100%" alt="Juno 3D GIS · clay look. The city as a white architectural model with edge lines, which is easier to read in design reviews." src="assets/gallery/juno-clay.jpg"/><br/><b>Juno 3D GIS · clay look</b><br/><sub>The city as a white architectural model with edge lines, which is easier to read in design reviews.</sub></td></tr>
-<tr><td colspan="2" valign="top"><img width="100%" alt="Juno 3D GIS · straight from WordPress. A site editor presses Generate now and follows the job until the model lands on the site. It uploads in small pieces so it fits on cheap hosting." src="assets/gallery/juno-generate-now.jpg"/><br/><b>Juno 3D GIS · straight from WordPress</b><br/><sub>A site editor presses Generate now and follows the job until the model lands on the site. It uploads in small pieces so it fits on cheap hosting.</sub></td></tr>
-<tr><td width="50%" valign="top"><img width="100%" alt="Civic organisation SuperApp. The admin overview: members, the verification queue, 12-month trends and quick actions. Synthetic data, branding blurred." src="assets/gallery/civic-dashboard.jpg"/><br/><b>Civic organisation SuperApp</b><br/><sub>The admin overview: members, the verification queue, 12-month trends and quick actions. Synthetic data, branding blurred.</sub></td><td width="50%" valign="top"><img width="100%" alt="Courier &amp; parcel SaaS. A branch dashboard showing parcel status and the 7-day trend. Every branch runs on its own subdomain. Branding blurred." src="assets/gallery/courier-dashboard.jpg"/><br/><b>Courier &amp; parcel SaaS</b><br/><sub>A branch dashboard showing parcel status and the 7-day trend. Every branch runs on its own subdomain. Branding blurred.</sub></td></tr>
-<tr><td width="50%" valign="top"><img width="100%" alt="Courier SaaS · tracking widget. The tracking box that partner companies paste into their own websites, so their customers never leave the page." src="assets/gallery/courier-tracking-widget.jpg"/><br/><b>Courier SaaS · tracking widget</b><br/><sub>The tracking box that partner companies paste into their own websites, so their customers never leave the page.</sub></td><td width="50%" valign="top"><img width="100%" alt="University academic system. Class scheduling with export, import and one-click copy to the next semester. Demo data, campus details blurred." src="assets/gallery/campus-siakad.jpg"/><br/><b>University academic system</b><br/><sub>Class scheduling with export, import and one-click copy to the next semester. Demo data, campus details blurred.</sub></td></tr>
+<tr><td colspan="2" valign="top"><a href="assets/gallery/talk-home.jpg"><img width="100%" alt="AI roleplay trainer. Practise a hard conversation with a 3D virtual human, then get a coaching report." src="assets/gallery/talk-home.jpg"/></a><br/><b>AI roleplay trainer</b><br/><sub>Practise a hard conversation with a 3D virtual human, then get a coaching report.</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="assets/gallery/juno-coast.jpg"><img width="100%" alt="Juno 3D GIS · real map data. North Jakarta's coast, built from 13,411 OpenStreetMap features in one export." src="assets/gallery/juno-coast.jpg"/></a><br/><b>Juno 3D GIS · real map data</b><br/><sub>North Jakarta's coast, built from 13,411 OpenStreetMap features in one export.</sub></td><td width="50%" valign="top"><a href="assets/gallery/juno-street.jpg"><img width="100%" alt="Juno 3D GIS · street detail. Doors face the street; water tanks and AC units sit on the roofs." src="assets/gallery/juno-street.jpg"/></a><br/><b>Juno 3D GIS · street detail</b><br/><sub>Doors face the street; water tanks and AC units sit on the roofs.</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="assets/gallery/hub-graph.jpg"><img width="100%" alt="AI operations hub · knowledge graph. 564 documents, commands and modules, and how they connect." src="assets/gallery/hub-graph.jpg"/></a><br/><b>AI operations hub · knowledge graph</b><br/><sub>564 documents, commands and modules, and how they connect.</sub></td><td width="50%" valign="top"><a href="assets/gallery/consulting-project.jpg"><img width="100%" alt="Consulting platform · project room. Nine project stages, the team's days and the invoices on one page." src="assets/gallery/consulting-project.jpg"/></a><br/><b>Consulting platform · project room</b><br/><sub>Nine project stages, the team's days and the invoices on one page.</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="assets/gallery/pos-cashier.jpg"><img width="100%" alt="Restaurant POS. A till for tablets that keeps selling when the internet drops." src="assets/gallery/pos-cashier.jpg"/></a><br/><b>Restaurant POS</b><br/><sub>A till for tablets that keeps selling when the internet drops.</sub></td><td width="50%" valign="top"><a href="assets/gallery/digital-store.jpg"><img width="100%" alt="Digital-product store. Templates and memberships with checkout and instant downloads." src="assets/gallery/digital-store.jpg"/></a><br/><b>Digital-product store</b><br/><sub>Templates and memberships with checkout and instant downloads.</sub></td></tr>
+<tr><td colspan="2" valign="top"><a href="assets/gallery/phones.jpg"><img width="100%" alt="Built for the phone first. An owner's daily numbers, voice practice, and a storefront." src="assets/gallery/phones.jpg"/></a><br/><b>Built for the phone first</b><br/><sub>An owner's daily numbers, voice practice, and a storefront.</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="assets/gallery/talk-avatars.jpg"><img width="100%" alt="Roleplay trainer · avatars. Fifteen characters with their own voices and tempers." src="assets/gallery/talk-avatars.jpg"/></a><br/><b>Roleplay trainer · avatars</b><br/><sub>Fifteen characters with their own voices and tempers.</sub></td><td width="50%" valign="top"><a href="assets/gallery/talk-dashboard.jpg"><img width="100%" alt="Roleplay trainer · progress. Scores, pass rate and practice time per team." src="assets/gallery/talk-dashboard.jpg"/></a><br/><b>Roleplay trainer · progress</b><br/><sub>Scores, pass rate and practice time per team.</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="assets/gallery/courier-dashboard.jpg"><img width="100%" alt="Courier &amp; parcel SaaS. Parcel status and the 7-day trend for one branch." src="assets/gallery/courier-dashboard.jpg"/></a><br/><b>Courier &amp; parcel SaaS</b><br/><sub>Parcel status and the 7-day trend for one branch.</sub></td><td width="50%" valign="top"><a href="assets/gallery/civic-dashboard.jpg"><img width="100%" alt="Civic SuperApp · overview. Members, the verification queue and 12-month trends." src="assets/gallery/civic-dashboard.jpg"/></a><br/><b>Civic SuperApp · overview</b><br/><sub>Members, the verification queue and 12-month trends.</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="assets/gallery/juno-globe.jpg"><img width="100%" alt="Juno 3D GIS · on a globe. The same export standing on real terrain in CesiumJS." src="assets/gallery/juno-globe.jpg"/></a><br/><b>Juno 3D GIS · on a globe</b><br/><sub>The same export standing on real terrain in CesiumJS.</sub></td><td width="50%" valign="top"><a href="assets/gallery/juno-clay.jpg"><img width="100%" alt="Juno 3D GIS · clay look. A white architectural model for design reviews." src="assets/gallery/juno-clay.jpg"/></a><br/><b>Juno 3D GIS · clay look</b><br/><sub>A white architectural model for design reviews.</sub></td></tr>
 </table>
 <!-- GALLERY:END -->
 
-## 🔭 Spotlight: HORUS &amp; Juno 3D GIS
+## 🔭 Spotlight
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 🗣️ AI roleplay trainer
 
-### 🛰️ HORUS
-<sub>3D global-intelligence war room · 2026 · inside the AI operations hub at KOMINA</sub>
+Hard conversations are easier the second time. This web app lets a nurse, a supervisor or a sales rep practise them first with a virtual human who listens, answers out loud, reacts to tone, and then writes a coaching report.
 
-HORUS is a live 3D globe for situational awareness. It puts flights, undersea cables and public cameras on one map, and adds an AI analyst that can run forecasts. The globe itself is the open-source OSIRIS project (MIT). My part was making it safe to run inside our own platform, and making it ours.
+- **Fully self-hosted.** Speech recognition, the language model and the voice can all run on one laptop with a GPU, or fall back to cloud models.
+- **Feels like a person.** 15 avatars with lip-sync, gestures and personalities, in 12 settings from an emergency room to an open-pit mine.
+- **Answers you can check.** Its knowledge base passes a guardrail and an evaluation gate before anything is published, and replies carry their sources.
+- **Built to run a business.** Company accounts, credits, payments, verifiable certificates, two-step login and privacy consent.
 
-- **On our domain, behind our login.** No new subdomain or DNS. Every request passes the hub's admin session and role checks first.
-- **A gateway that says no.** Only 43 known API routes get through. SSRF tricks and `../` paths are refused before they ever reach the app.
-- **Forecasts you don't lose.** When the model returns broken JSON, HORUS repairs it instead of throwing the run away. Every run is archived, so you can reopen it, share a link or run it again.
-- **City cameras that just play.** Some public CCTV servers only allow their own website. A same-origin relay plays them anyway.
-- **Quiet when nobody's watching.** After 30 seconds without input it pauses its animations, and GPU work drops from 973 to 39 ms per second.
-- **White-labelled without a fork.** Ten patch scripts sit on top of one pinned, reviewed upstream commit. If upstream changes under them, the build fails loudly instead of shipping the wrong brand.
-
-<sub>38 commits · Jul–Oct 2026 · Next.js 16 · MapLibre · Node proxy · Docker</sub>
-
-</td>
-<td width="50%" valign="top">
+<sub>v1.143 in seven weeks · Python, FastAPI, Three.js, LiteLLM, Whisper · 967 automated tests</sub>
 
 ### 🗺️ Juno 3D GIS
-<sub>Any map area → a 3D model · v5.21 · Aug–Oct 2026</sub>
 
-Juno turns any piece of a map into a 3D model you can open in Blender, Unity or QGIS. You pick an address or draw a shape. Juno pulls the buildings, roads, water, trees and terrain from OpenStreetMap and builds a glTF model where every building is its own object with its own data.
+Pick a place on the map, and get a 3D model you can open in Blender, Unity or QGIS. Every building, road, tree and body of water is its own object with its own data.
 
-- **173 releases in two months**, from 1.0 to 5.21, across 335 commits.
-- **One engine, seven ways in:** a GeoLibre plugin, a Node sync server, a QGIS plugin, a Unity package, an npm library and CLI, a CesiumJS kit, and a WordPress plugin with a *Generate now* button.
-- **Honest about the data.** OpenStreetMap rarely records building heights in Indonesia, so Juno marks which heights were measured and which were estimated, and shows you the count before you show a client.
-- **Real places, not just boxes.** Coastlines, reservoirs, bridges that meet their roads, and terrain that stays flat in a flat city centre. The look runs from full colour to a white clay model.
-- **Tested like a product.** 150+ strict test suites, visual-regression baselines, and a Unity round trip that matches the plugin's own viewer pixel for pixel.
+- **279 releases since August**, now at v6.21 in its own repository.
+- **One engine, seven ways in:** GeoLibre, QGIS, Unity, an npm library and CLI, CesiumJS, WordPress, and a sync server.
+- **Honest about the data.** OpenStreetMap rarely records building heights in Indonesia, so Juno tells you which heights were measured and which were estimated.
+- **Tested like a product**, with 260 test suites and visual-regression checks.
 
-<sub>335 commits · JavaScript · glTF 2.0 · CesiumJS · Unity (C#) · PHP · Python</sub>
+<sub>JavaScript, glTF 2.0, CesiumJS, Unity (C#), PHP, Python</sub>
 
-</td>
-</tr>
-</table>
+### 🛰️ HORUS
 
-## 📊 Portfolio at a Glance
+A live 3D globe for situational awareness: flights, cables, public cameras, and an AI analyst that can run forecasts. The globe is the open-source OSIRIS project (MIT). My part was making it safe to run inside our own platform, and building the forecasting tools on top.
+
+- **A gateway that says no.** Admin login first, then only an allow-list of API routes. SSRF and path tricks are refused before they reach the app.
+- **Forecasts you can score.** Every run is archived, can be compared with another, and gets marked against what really happened, by type of event and by city.
+- **Easy on the machine.** Idle mode cuts GPU work from 973 to 39 ms per second.
+
+<!-- HORUS:START -->
+<p><picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/horus-dark.svg"/>
+  <source media="(max-width: 640px)" srcset="assets/m/horus-light.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/horus-dark.svg"/>
+  <img width="100%" alt="HORUS architecture: browser, hub gateway with login and allow-listed routes, 3D globe app, archived AI forecasts" src="assets/horus-light.svg"/>
+</picture></p>
+
+<!-- HORUS:END -->
+
+## 📊 At a Glance
 
 <!-- GLANCE:START -->
-<picture>
+<p><picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/stats-dark.svg"/>
+  <source media="(max-width: 640px)" srcset="assets/m/stats-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"/>
-  <img width="100%" alt="110 repositories, 14,696 commits, 424 active days, 65 systems in production, 70% of commits paired with Claude Code" src="assets/stats-light.svg"/>
-</picture>
+  <img width="100%" alt="127 repositories, 17,063 commits, 471 active days, 68 systems in production, 67% of commits paired with Claude Code" src="assets/stats-light.svg"/>
+</picture></p>
 
-<picture>
+<p><picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/now-shipping-dark.svg"/>
+  <source media="(max-width: 640px)" srcset="assets/m/now-shipping-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="assets/now-shipping-dark.svg"/>
-  <img width="100%" alt="Now shipping, last 30 days: 1,480 commits. Busiest: AI document automation &amp; ops hub 375; Admissions + finance + academic monorepo 134; ISP modular ERP 124; Government testing-lab ERP / CRM 123" src="assets/now-shipping-light.svg"/>
-</picture>
+  <img width="100%" alt="Now shipping, last 30 days: 1,374 commits. Busiest: AI document automation &amp; ops hub 302; AI roleplay trainer with 3D avatars 278; Sustainability consulting platform 221; Enterprise talent discovery platform 137" src="assets/now-shipping-light.svg"/>
+</picture></p>
 
-<picture>
+<p><picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/impact-dark.svg"/>
+  <source media="(max-width: 640px)" srcset="assets/m/impact-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="assets/impact-dark.svg"/>
-  <img width="100%" alt="Impact highlights: 215 workflow nodes (in one AI automation hub); 81 gov API endpoints (wired into a state-lab ERP); 6 campus systems (linked by OAuth2 &amp; one DB cluster); 10k+ automated checks (tests across the portfolio); 70+ third-party APIs (payments, gov, AI, messaging); 15+ AI-powered products (RAG, agents, LLM reports, ML); 8+ crypto exchanges (traded by one ML-filtered engine); 1,000+ CVs screened (with an AI recruitment pipeline)" src="assets/impact-light.svg"/>
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"/>
-  <img width="100%" alt="Journey: 2010 Informatics: Diploma in informatics management at Telkom University; first web builds.; 2012 Newtype: CTO &amp; R&amp;D lead for government, campus and private clients.; 2015 ITB &amp; SE Asia: M.T. in digital media &amp; game at ITB; e-learning across Southeast Asia.; 2019 Product &amp; ops: COO and product owner of an HR and e-learning SaaS for four years.; 2021 Growth engineering: Full stack plus SEO, GEO &amp; AEO for 20+ accounts in three countries.; 2026 AI-native: Claude Code as daily pair · VR, 3D GIS and agents at scale." src="assets/timeline-light.svg"/>
-</picture>
+  <img width="100%" alt="Impact highlights: 233 workflow nodes (in one AI automation hub); 81 gov API endpoints (wired into a state-lab ERP); 6 campus systems (linked by OAuth2 &amp; one DB cluster); 10k+ automated checks (tests across the portfolio); 70+ third-party APIs (payments, gov, AI, messaging); 15+ AI-powered products (RAG, agents, LLM reports, ML); 279 Juno 3D releases (since August 2026); 1,000+ CVs screened (with an AI recruitment pipeline)" src="assets/impact-light.svg"/>
+</picture></p>
 
 <!-- GLANCE:END -->
-
-<a id="projects"></a>
 
 ## 💼 Experience
 
 <!-- EXPERIENCE:START -->
-<sub>15+ years across engineering, product and operations · clients in Indonesia, Singapore, Australia and Belgium · now: Full Stack & AI Engineer at KOMINA and Chief Technology Officer & R&D Lead at PT Newtype Tekno Pioneer. 🟢 = current role. Open to senior full stack, SRE or AI automation roles · remote or hybrid.</sub>
-
-<picture>
+<p><picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/career-dark.svg"/>
+  <source media="(max-width: 640px)" srcset="assets/m/career-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg"/>
   <img width="100%" alt="Career timeline: 11 roles and 3 degrees from 2010 to now. Full Stack &amp; AI Engineer, Komando Imersif Indonesia (KOMINA), Apr 2026 – now; Chief Technology Officer &amp; R&amp;D Lead, PT Newtype Tekno Pioneer, Nov 2012 – now; Full Stack Developer &amp; SEO Engineer, Peter &amp; Co, Jun 2021 – Oct 2026; Full Stack Developer, Glints (Singapore clients), Jun 2025 – Mar 2026; Chief Operating Officer, Happy Play Indonesia, May 2023 – Dec 2023; COO &amp; Product Owner, Worklife &amp; Beyond (ESQ Group), Feb 2019 – May 2023; Business Development Manager, Digital Creativa Asia, Mar 2018 – Feb 2019; Lecturer, Computer Science, Universitas Internasional Batam, Aug 2016 – May 2017; Digital Consultant, Gofit Inspirasi Indonesia, Mar 2016 – Oct 2017; Senior Web Developer, Siskom Digital Pte. Ltd, Mar 2015 – Jan 2016; Full Stack Developer, SEAMEO SEAMOLEC, Oct 2014 – Oct 2017" src="assets/career-light.svg"/>
-</picture>
+</picture></p>
 
 <table>
-<thead><tr>
-<th align="left" width="30%">Role &amp; organisation</th>
-<th align="left" width="16%">Period</th>
-<th align="left" width="54%">Highlights</th>
-</tr></thead>
-<tbody>
-<tr><td valign="top"><b>Full Stack &amp; AI Engineer</b> 🟢<br/><sub>Komando Imersif Indonesia (KOMINA) · remote</sub></td><td valign="top"><sub>Apr 2026 – now</sub></td><td valign="top"><sub>• Built a Meta Quest VR assistant (Unity, Claude API) for military and law-enforcement training<br/>• Automated report writing with n8n: recordings and forms become minutes and user guides in Google Docs, covered by 7,700+ checks<br/>• Created Juno 3D GIS, a GeoLibre plugin that turns any map area into a 3D GLB model, now past 50 releases<br/>• Runs the Ubuntu servers for n8n, GeoLibre and QGIS Server</sub></td></tr>
-<tr><td valign="top"><b>Chief Technology Officer &amp; R&amp;D Lead</b> 🟢<br/><sub>PT Newtype Tekno Pioneer</sub></td><td valign="top"><sub>Nov 2012 – now</sub></td><td valign="top"><sub>• Leads engineering for government, university and private clients; 65 of 110 repositories are in production<br/>• Shipped a donation platform, an online academy, a lawyer marketplace and a multi-vendor store<br/>• Deploys on 3 cloud providers with Docker, Coolify and GitHub Actions, with backups and fast rollback</sub></td></tr>
-<tr><td valign="top"><b>Full Stack Developer &amp; SEO Engineer</b><br/><sub>Peter &amp; Co · freelance</sub></td><td valign="top"><sub>Jun 2021 – Oct 2026</sub></td><td valign="top"><sub>• Grew organic traffic 30–60% for top clients across 20+ web, SEO, GEO and AEO accounts in Indonesia, Australia and Belgium<br/>• Delivered an ISP ERP/CRM in Laravel 11 covering billing, work orders, HR and accounting<br/>• Cut manual client reporting by about 80% with a Python invoice and PDF report generator<br/>• Recovered 3 web apps after a client's server was attacked; managed servers for 5+ client groups on AWS and GCP</sub></td></tr>
-<tr><td valign="top"><b>Full Stack Developer</b><br/><sub>Glints (Singapore clients)</sub></td><td valign="top"><sub>Jun 2025 – Mar 2026</sub></td><td valign="top"><sub>• Kept 7+ Singapore WooCommerce, CRM and membership sites fast on WP Engine by tuning PHP, Redis and MySQL<br/>• Cut plugin HTTP calls by over 60% with a custom plugin and fixed recurring 504 errors on two LMS sites<br/>• Set up 39 ActiveCampaign automations and built a lifestyle store with Shopee, POS and PayNow</sub></td></tr>
-<tr><td valign="top"><b>Chief Operating Officer</b><br/><sub>Happy Play Indonesia</sub></td><td valign="top"><sub>May 2023 – Dec 2023</sub></td><td valign="top"><sub>• Delivered 216% more projects in four months after introducing KPI tracking<br/>• Set up the company CRM, launched the company website and secured the server to an A+ headers rating</sub></td></tr>
-<tr><td valign="top"><b>COO &amp; Product Owner</b><br/><sub>Worklife &amp; Beyond (ESQ Group)</sub></td><td valign="top"><sub>Feb 2019 – May 2023</sub></td><td valign="top"><sub>• Owned the HC Apps HR and e-learning product for 4 years, used by enterprise customers<br/>• Brought Scrum and BPMN to a team of 4 functions (DevOps, QA, implementation, support), shortening delivery times</sub></td></tr>
-<tr><td valign="top"><b>Business Development Manager</b><br/><sub>Digital Creativa Asia</sub></td><td valign="top"><sub>Mar 2018 – Feb 2019</sub></td><td valign="top"><sub>• Won new clients in retail, FMCG and tech, and oversaw web and social media work for key accounts</sub></td></tr>
-<tr><td valign="top"><b>Lecturer, Computer Science</b><br/><sub>Universitas Internasional Batam</sub></td><td valign="top"><sub>Aug 2016 – May 2017</sub></td><td valign="top"><sub>• Taught 4 courses (web, networking, databases, multimedia) and ran the campus web server and Moodle LMS</sub></td></tr>
-<tr><td valign="top"><b>Digital Consultant</b><br/><sub>Gofit Inspirasi Indonesia</sub></td><td valign="top"><sub>Mar 2016 – Oct 2017</sub></td><td valign="top"><sub>• Advised corporate clients on digital strategy and managed their hosting, domains and SSL</sub></td></tr>
-<tr><td valign="top"><b>Senior Web Developer</b><br/><sub>Siskom Digital Pte. Ltd</sub></td><td valign="top"><sub>Mar 2015 – Jan 2016</sub></td><td valign="top"><sub>• Connected enterprise websites to ERP, CRM, SMS gateway and payment services for clients in Singapore and Indonesia</sub></td></tr>
-<tr><td valign="top"><b>Full Stack Developer</b><br/><sub>SEAMEO SEAMOLEC</sub></td><td valign="top"><sub>Oct 2014 – Oct 2017</sub></td><td valign="top"><sub>• Built distance-learning platforms used across Southeast Asia, including a VMOOC with partner institutions in Ho Chi Minh City</sub></td></tr>
-</tbody>
+<tr><td width="1200" valign="top"><b>Full Stack &amp; AI Engineer</b> 🟢<br/>Komando Imersif Indonesia (KOMINA) · remote · <sub>Apr 2026 – now</sub><br/><br/>• Built a Meta Quest VR assistant (Unity, Claude API) for military and law-enforcement training<br/>• Automated report writing with n8n: recordings and forms become minutes and user guides in Google Docs, covered by 9,600+ checks<br/>• Created Juno 3D GIS, a GeoLibre plugin that turns any map area into a 3D GLB model, now past 270 releases<br/>• Runs the Ubuntu servers for n8n, GeoLibre and QGIS Server</td></tr>
+<tr><td width="1200" valign="top"><b>Chief Technology Officer &amp; R&amp;D Lead</b> 🟢<br/>PT Newtype Tekno Pioneer · <sub>Nov 2012 – now</sub><br/><br/>• Leads engineering for government, university and private clients; 68 of 127 repositories are in production<br/>• Shipped a donation platform, an online academy, a lawyer marketplace and a multi-vendor store<br/>• Deploys on 3 cloud providers with Docker, Coolify and GitHub Actions, with backups and fast rollback</td></tr>
+<tr><td width="1200" valign="top"><b>Full Stack Developer &amp; SEO Engineer</b><br/>Peter &amp; Co · freelance · <sub>Jun 2021 – Oct 2026</sub><br/><br/>• Grew organic traffic 30–60% for top clients across 20+ web, SEO, GEO and AEO accounts in Indonesia, Australia and Belgium<br/>• Delivered an ISP ERP/CRM in Laravel 11 covering billing, work orders, HR and accounting<br/>• Cut manual client reporting by about 80% with a Python invoice and PDF report generator<br/>• Recovered 3 web apps after a client's server was attacked; managed servers for 5+ client groups on AWS and GCP</td></tr>
+<tr><td width="1200" valign="top"><b>Full Stack Developer</b><br/>Glints (Singapore clients) · <sub>Jun 2025 – Mar 2026</sub><br/><br/>• Kept 7+ Singapore WooCommerce, CRM and membership sites fast on WP Engine by tuning PHP, Redis and MySQL<br/>• Cut plugin HTTP calls by over 60% with a custom plugin and fixed recurring 504 errors on two LMS sites<br/>• Set up 39 ActiveCampaign automations and built a lifestyle store with Shopee, POS and PayNow</td></tr>
 </table>
+
+<details>
+<summary><b>Earlier roles, 2014 to 2023</b> <sub>· 7 more</sub></summary>
+<br/>
+
+<table>
+<tr><td width="1200" valign="top"><b>Chief Operating Officer</b><br/>Happy Play Indonesia · <sub>May 2023 – Dec 2023</sub><br/><br/>• Delivered 216% more projects in four months after introducing KPI tracking<br/>• Set up the company CRM, launched the company website and secured the server to an A+ headers rating</td></tr>
+<tr><td width="1200" valign="top"><b>COO &amp; Product Owner</b><br/>Worklife &amp; Beyond (ESQ Group) · <sub>Feb 2019 – May 2023</sub><br/><br/>• Owned the HC Apps HR and e-learning product for 4 years, used by enterprise customers<br/>• Brought Scrum and BPMN to a team of 4 functions (DevOps, QA, implementation, support), shortening delivery times</td></tr>
+<tr><td width="1200" valign="top"><b>Business Development Manager</b><br/>Digital Creativa Asia · <sub>Mar 2018 – Feb 2019</sub><br/><br/>• Won new clients in retail, FMCG and tech, and oversaw web and social media work for key accounts</td></tr>
+<tr><td width="1200" valign="top"><b>Lecturer, Computer Science</b><br/>Universitas Internasional Batam · <sub>Aug 2016 – May 2017</sub><br/><br/>• Taught 4 courses (web, networking, databases, multimedia) and ran the campus web server and Moodle LMS</td></tr>
+<tr><td width="1200" valign="top"><b>Digital Consultant</b><br/>Gofit Inspirasi Indonesia · <sub>Mar 2016 – Oct 2017</sub><br/><br/>• Advised corporate clients on digital strategy and managed their hosting, domains and SSL</td></tr>
+<tr><td width="1200" valign="top"><b>Senior Web Developer</b><br/>Siskom Digital Pte. Ltd · <sub>Mar 2015 – Jan 2016</sub><br/><br/>• Connected enterprise websites to ERP, CRM, SMS gateway and payment services for clients in Singapore and Indonesia</td></tr>
+<tr><td width="1200" valign="top"><b>Full Stack Developer</b><br/>SEAMEO SEAMOLEC · <sub>Oct 2014 – Oct 2017</sub><br/><br/>• Built distance-learning platforms used across Southeast Asia, including a VMOOC with partner institutions in Ho Chi Minh City</td></tr>
+</table>
+
+</details>
+
+<details>
+<summary><b>The journey in one picture</b></summary>
+<br/>
+
+<p><picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/timeline-dark.svg"/>
+  <source media="(max-width: 640px)" srcset="assets/m/timeline-light.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"/>
+  <img width="100%" alt="Journey: 2010 Informatics: Diploma in informatics management at Telkom University; first web builds.; 2012 Newtype: CTO &amp; R&amp;D lead for government, campus and private clients.; 2015 ITB &amp; SE Asia: M.T. in digital media &amp; game at ITB; e-learning across Southeast Asia.; 2019 Product &amp; ops: COO and product owner of an HR and e-learning SaaS for four years.; 2021 Growth engineering: Full stack plus SEO, GEO &amp; AEO for 20+ accounts in three countries.; 2026 AI-native: Claude Code as daily pair · talking avatars, 3D GIS and agents at scale." src="assets/timeline-light.svg"/>
+</picture></p>
+
+
+</details>
+
 <!-- EXPERIENCE:END -->
 
 ## 🗂️ Projects by Category
 
 <!-- PROJECTS:START -->
-<sub>94 project repositories in 10 categories. Open a category to see each project: what it does first, then what makes it interesting. 🟢 in production · ⚪ delivered, internal or staging · ×N groups sibling repositories.</sub>
+108 project repositories in 10 groups. Tap a group to open it. 🟢 is running in production, ⚪ is delivered, internal or in staging, and ×N means sibling repositories.
 
-<picture>
+<p><picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/universe-dark.svg"/>
+  <source media="(max-width: 640px)" srcset="assets/m/universe-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="assets/universe-dark.svg"/>
-  <img width="100%" alt="Project universe treemap: every catalogued project grouped by domain, tile area growing with commits. Largest: AI document automation &amp; ops hub 3,644; Government testing-lab ERP / CRM 1,868; Multi-tenant courier &amp; parcel SaaS 1,295; Enterprise talent discovery platform 777; ISP modular ERP 631; Civic organisation SuperApp 557; Food supply-chain governance SaaS 463; Donation &amp; social-foundation platform 439" src="assets/universe-light.svg"/>
-</picture>
-
-<table>
-<tr>
-<td width="50%" valign="top"><a href="#cat-gov"><b>🏛️ Government, ERP &amp; Enterprise Ops</b></a><br/><sub>9 repos · 3,029 commits · 5 live</sub><br/>Back-office systems that run operations: work orders, billing, HR, fleet and procurement</td>
-<td width="50%" valign="top"><a href="#cat-edu"><b>🎓 Higher-Education &amp; EdTech</b></a><br/><sub>9 repos · 886 commits · 6 live</sub><br/>The student lifecycle, digitised: admission, academics, finance, exams and learning</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="#cat-ai"><b>🤖 AI, ML &amp; Automation</b></a><br/><sub>8 repos · 4,226 commits · 5 live</sub><br/>LLMs, agents and machine learning put to work on real operations</td>
-<td width="50%" valign="top"><a href="#cat-talent"><b>🧠 Talent Assessment &amp; Recruitment</b></a><br/><sub>4 repos · 913 commits · 2 live</sub><br/>Measuring, ranking and developing people with AI-assisted assessment</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="#cat-saas"><b>🧩 Industry Platforms &amp; SaaS</b></a><br/><sub>10 repos · 1,889 commits · 5 live</sub><br/>Vertical products for legal, health, civic, social impact, accessibility and gaming</td>
-<td width="50%" valign="top"><a href="#cat-logi"><b>🚚 Logistics &amp; Shipping</b></a><br/><sub>8 repos · 1,405 commits · 5 live</sub><br/>Moving parcels: courier SaaS, live tracking and shipping-rate engines</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="#cat-shop"><b>🛒 E-Commerce &amp; WooCommerce</b></a><br/><sub>17 repos · 1,104 commits · 14 live</sub><br/>Selling more: loyalty, catalogues, checkout and storefront engineering</td>
-<td width="50%" valign="top"><a href="#cat-pay"><b>💳 Payments, Accounting &amp; POS</b></a><br/><sub>14 repos · 329 commits · 11 live</sub><br/>Collecting money and keeping the books: gateways, accounting sync and point of sale</td>
-</tr>
-<tr>
-<td width="50%" valign="top"><a href="#cat-mkt"><b>📣 Membership, Events &amp; Email</b></a><br/><sub>8 repos · 489 commits · 6 live</sub><br/>Growing and retaining audiences: memberships, events and newsletters</td>
-<td width="50%" valign="top"><a href="#cat-web"><b>🌐 Corporate Web, CMS &amp; WordPress Tooling</b></a><br/><sub>7 repos · 185 commits · 6 live</sub><br/>Publishing and protecting: corporate sites, custom CMS and WordPress tooling</td>
-</tr>
-</table>
-
-<a id="cat-gov"></a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-gov-dark.svg"/>
-  <img width="100%" alt="Government, ERP &amp; Enterprise Ops: 9 repositories, 3,029 commits, 5 live. Back-office systems that run operations: work orders, billing, HR, fleet and procurement" src="assets/cat-gov-light.svg"/>
-</picture>
+  <img width="100%" alt="Projects by domain, sized by commits: AI, ML &amp; Automation 5,042; Government, ERP &amp; Enterprise Ops 3,275; Industry Platforms &amp; SaaS 2,348; Logistics &amp; Shipping 1,423; E-Commerce &amp; WooCommerce 1,211; Talent Assessment &amp; Recruitment 1,071; Higher-Education &amp; EdTech 1,002; Membership, Events &amp; Email 489; Payments, Accounting &amp; POS 376; Corporate Web, CMS &amp; WordPress Tooling 194" src="assets/universe-light.svg"/>
+</picture></p>
 
 <details>
-<summary><b>See all 9 projects</b> <sub>· 9 repos · 5 live</sub></summary>
+<summary><b>🏛️ Government, ERP &amp; Enterprise Ops</b> <sub>· 10 repos · 6 live · 3,275 commits</sub></summary>
+<br/>
+
+Back-office systems that run operations: work orders, billing, HR, fleet and procurement.
 
 <table>
-<thead><tr>
-<th align="left" width="30%">Project</th>
-<th align="left" width="32%">Main function</th>
-<th align="left" width="38%">What makes it notable</th>
-</tr></thead>
-<tbody>
-<tr><td valign="top"><b>Government testing-lab ERP / CRM</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>Perfex</code> <code>CodeIgniter&nbsp;3</code> <code>PHP&nbsp;8.1</code> <code>Vue&nbsp;3</code></td><td valign="top">Runs a state lab's testing services end to end, from request to work order, invoice and revenue report</td><td valign="top">25 custom modules · service-reporting &amp; treasury APIs · bank SNAP VA · 3,000+ assertions</td></tr>
-<tr><td valign="top"><b>Textile-testing lab ERP / CRM</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>Perfex</code> <code>CodeIgniter&nbsp;3</code> <code>MariaDB</code></td><td valign="top">Digitises a government textile lab's service lifecycle for clients and staff</td><td valign="top">Service-coded work orders · approvals · client tracking portal · 130+ tables</td></tr>
-<tr><td valign="top"><b>ISP modular ERP</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>Laravel&nbsp;11</code> <code>Alpine.js</code> <code>Tailwind</code></td><td valign="top">Operates an internet provider: subscribers, field jobs, billing, HR and accounting</td><td valign="top">25 modules · survey / install / dismantle work orders · prorated recurring billing</td></tr>
-<tr><td valign="top"><b>Food supply-chain governance SaaS</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>Laravel&nbsp;11</code> <code>Inertia</code> <code>React&nbsp;19</code> <code>TypeScript</code></td><td valign="top">Governs procurement between village cooperatives, school-meal kitchens and suppliers</td><td valign="top">Price ceilings · QC goods receipt · daily invoicing · audited payouts · AI insights</td></tr>
-<tr><td valign="top"><b>CRM ↔ FluentCRM sync</b><br/>⚪ <sub>delivered</sub> <sub>· since 2026</sub><br/><code>Perfex</code> <code>CodeIgniter&nbsp;3</code> <code>WordPress</code></td><td valign="top">Keeps one CRM and several marketing sites in sync</td><td valign="top">Bi-directional contact &amp; tag sync · exhibition lead import · hardened endpoints</td></tr>
-<tr><td valign="top"><b>HRIS &amp; payroll suite</b><br/>⚪ <sub>delivered</sub> <sub>· since 2026</sub><br/><code>Laravel&nbsp;12</code> <code>Vue&nbsp;3</code></td><td valign="top">Manages staff records, attendance, leave and payroll</td><td valign="top">Shifts · salary components · self-service portal · offboarding</td></tr>
-<tr><td valign="top"><b>HR &amp; attendance suite + mobile app</b><br/>⚪ <sub>delivered</sub> <sub>· since 2026</sub><br/><code>Laravel&nbsp;10</code> <code>Flutter</code></td><td valign="top">Tracks attendance from QR, NFC and biometric devices</td><td valign="top">Payroll &amp; overtime · leave workflows · Flutter employee app</td></tr>
-<tr><td valign="top"><b>Fleet &amp; vehicle booking PWA</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>Laravel&nbsp;10</code> <code>PWA</code></td><td valign="top">Books vehicles and keeps a fleet maintained</td><td valign="top">Driver, fuel &amp; expense ledgers · maintenance work orders · public-information module</td></tr>
-<tr><td valign="top"><b>Stock-exchange → CRM lead pipeline</b><br/>⚪ <sub>delivered</sub> <sub>· since 2026</sub><br/><code>Python</code> <code>pandas</code> <code>Neo4j</code></td><td valign="top">Turns listed-company data into CRM-ready B2B leads</td><td valign="top">957 company leads · director &amp; shareholder graph · CRM CSV converter</td></tr>
-</tbody>
+<tr><td width="1200" valign="top"><b>Government testing-lab ERP / CRM</b> 🟢 <sub>live</sub><br/>Runs a state lab's testing services end to end, from request to work order, invoice and revenue report.<br/><sub>25 custom modules · service-reporting &amp; treasury APIs · bank SNAP VA · 3,000+ assertions</sub><br/><code>Perfex</code> <code>CodeIgniter&nbsp;3</code> <code>PHP&nbsp;8.1</code> <code>Vue&nbsp;3</code></td></tr>
+<tr><td width="1200" valign="top"><b>Textile-testing lab ERP / CRM</b> 🟢 <sub>live</sub><br/>Digitises a government textile lab's service lifecycle for clients and staff.<br/><sub>Service-coded work orders · approvals · client tracking portal · 130+ tables</sub><br/><code>Perfex</code> <code>CodeIgniter&nbsp;3</code> <code>MariaDB</code></td></tr>
+<tr><td width="1200" valign="top"><b>Government e-office</b> 🟢 <sub>live</sub><br/>Moves a state agency's trips, bookings, letters and approvals off paper.<br/><sub>Approval chains · e-disposition · room, vehicle &amp; staff rosters · deploy runbooks</sub><br/><code>Laravel</code> <code>MySQL</code></td></tr>
+<tr><td width="1200" valign="top"><b>Government lab request forms</b> ⚪ <sub>delivered</sub><br/>Lets clients fill in lab-service requests online and download them as PDF.<br/><sub>Six service forms · runs fully in the browser · no data leaves the device</sub><br/><code>HTML</code> <code>JavaScript</code></td></tr>
+<tr><td width="1200" valign="top"><b>ISP modular ERP</b> 🟢 <sub>live</sub><br/>Operates an internet provider: subscribers, field jobs, billing, HR and accounting.<br/><sub>25 modules · survey / install / dismantle work orders · prorated recurring billing</sub><br/><code>Laravel&nbsp;11</code> <code>Alpine.js</code> <code>Tailwind</code></td></tr>
+<tr><td width="1200" valign="top"><b>Food supply-chain governance SaaS</b> 🟢 <sub>live</sub><br/>Governs procurement between village cooperatives, school-meal kitchens and suppliers.<br/><sub>Price ceilings · QC goods receipt · daily invoicing · audited payouts · AI insights</sub><br/><code>Laravel&nbsp;11</code> <code>Inertia</code> <code>React&nbsp;19</code> <code>TypeScript</code></td></tr>
+<tr><td width="1200" valign="top"><b>CRM ↔ FluentCRM sync</b> ⚪ <sub>delivered</sub><br/>Keeps one CRM and several marketing sites in sync.<br/><sub>Bi-directional contact &amp; tag sync · exhibition lead import · hardened endpoints</sub><br/><code>Perfex</code> <code>CodeIgniter&nbsp;3</code> <code>WordPress</code></td></tr>
+<tr><td width="1200" valign="top"><b>HRIS &amp; payroll suite</b> ⚪ <sub>delivered</sub><br/>Manages staff records, attendance, leave and payroll.<br/><sub>Shifts · salary components · self-service portal · offboarding</sub><br/><code>Laravel&nbsp;12</code> <code>Vue&nbsp;3</code></td></tr>
+<tr><td width="1200" valign="top"><b>Fleet &amp; vehicle booking PWA</b> 🟢 <sub>live</sub><br/>Books vehicles and keeps a fleet maintained.<br/><sub>Driver, fuel &amp; expense ledgers · maintenance work orders · public-information module</sub><br/><code>Laravel&nbsp;10</code> <code>PWA</code></td></tr>
+<tr><td width="1200" valign="top"><b>Stock-exchange → CRM lead pipeline</b> ⚪ <sub>delivered</sub><br/>Turns listed-company data into CRM-ready B2B leads.<br/><sub>957 company leads · director &amp; shareholder graph · CRM CSV converter</sub><br/><code>Python</code> <code>pandas</code> <code>Neo4j</code></td></tr>
 </table>
 
 </details>
 
-<div align="right"><sub><a href="#projects">↑ back to categories</a></sub></div>
-
-<a id="cat-edu"></a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-edu-dark.svg"/>
-  <img width="100%" alt="Higher-Education &amp; EdTech: 9 repositories, 886 commits, 6 live. The student lifecycle, digitised: admission, academics, finance, exams and learning" src="assets/cat-edu-light.svg"/>
-</picture>
-
 <details>
-<summary><b>See all 9 projects</b> <sub>· 9 repos · 6 live</sub></summary>
+<summary><b>🎓 Higher-Education &amp; EdTech</b> <sub>· 10 repos · 6 live · 1,002 commits</sub></summary>
+<br/>
+
+The student lifecycle, digitised: admission, academics, finance, exams and learning.
 
 <table>
-<thead><tr>
-<th align="left" width="30%">Project</th>
-<th align="left" width="32%">Main function</th>
-<th align="left" width="38%">What makes it notable</th>
-</tr></thead>
-<tbody>
-<tr><td valign="top"><b>University academic system (SIAKAD)</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>Laravel&nbsp;8</code> <code>MariaDB&nbsp;Galera</code></td><td valign="top">The campus hub: curriculum, classes, course registration, grades and transcripts</td><td valign="top">Two-way PDDikti Neo Feeder sync · ~116 queue jobs · org-scoped RBAC</td></tr>
-<tr><td valign="top"><b>Admissions + finance + academic monorepo</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>Laravel&nbsp;8</code> <code>Redis</code> <code>Passport</code></td><td valign="top">Takes applicants from sign-up to student ID and first invoice</td><td valign="top">Seven-stage admissions funnel · Midtrans billing · OAuth2 state APIs</td></tr>
-<tr><td valign="top"><b>University finance &amp; billing</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>MariaDB</code> <code>Midtrans</code></td><td valign="top">Bills tuition and gates exams on payment status</td><td valign="top">69-table schema · four-level chart of accounts · instalments · gateway logs</td></tr>
-<tr><td valign="top"><b>Computer-based admission exam (CAT)</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>MariaDB</code> <code>Laravel</code></td><td valign="top">Runs proctored entrance exams with automatic scoring</td><td valign="top">Question banks &amp; batches · camera proctoring · multi-level scoring</td></tr>
-<tr><td valign="top"><b>University LMS "AI Class"</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>Laravel&nbsp;8</code> <code>S3</code></td><td valign="top">Delivers courses, quizzes and assignments for six user roles</td><td valign="top">Bloom-tagged quiz bank · queued academic-system sync · embedded AI tutor</td></tr>
-<tr><td valign="top"><b>Higher-ed reporting feeder kit</b><br/>⚪ <sub>delivered</sub> <sub>· since 2026</sub><br/><code>Docker</code> <code>PostgreSQL</code> <code>Nginx</code></td><td valign="top">Installs and upgrades the national higher-ed reporting app</td><td valign="top">Dockerised installer · verified 3.0 → 3.1 upgrade · backup &amp; rollback</td></tr>
-<tr><td valign="top"><b>School library management plugin</b><br/>⚪ <sub>delivered</sub> <sub>· since 2025</sub><br/><code>WordPress</code></td><td valign="top">Lends books and tracks returns for school libraries</td><td valign="top">Branches &amp; bookcases · late fines · CSV import · validation fixes</td></tr>
-<tr><td valign="top"><b>LMS dynamic profile fields</b><br/>⚪ <sub>delivered</sub> <sub>· since 2025</sub><br/><code>WordPress</code> <code>Tutor&nbsp;LMS</code></td><td valign="top">Adds custom student and instructor profiles to an LMS</td><td valign="top">Nine field types · public profiles · searchable student directory</td></tr>
-<tr><td valign="top"><b>Course registration &amp; enrolment</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>WooCommerce</code> <code>ACF</code></td><td valign="top">Sells training programmes and enrols buyers automatically</td><td valign="top">Prerequisite checks · LMS enrolment API · 70–94% faster pages</td></tr>
-</tbody>
+<tr><td width="1200" valign="top"><b>University academic system (SIAKAD)</b> 🟢 <sub>live</sub><br/>The campus hub: curriculum, classes, course registration, grades and transcripts.<br/><sub>Two-way PDDikti Neo Feeder sync · ~116 queue jobs · org-scoped RBAC</sub><br/><code>Laravel&nbsp;8</code> <code>MariaDB&nbsp;Galera</code></td></tr>
+<tr><td width="1200" valign="top"><b>Admissions + finance + academic monorepo</b> 🟢 <sub>live</sub><br/>Takes applicants from sign-up to student ID and first invoice.<br/><sub>Seven-stage admissions funnel · Midtrans billing · OAuth2 state APIs</sub><br/><code>Laravel&nbsp;8</code> <code>Redis</code> <code>Passport</code></td></tr>
+<tr><td width="1200" valign="top"><b>University finance &amp; billing</b> 🟢 <sub>live</sub><br/>Bills tuition and gates exams on payment status.<br/><sub>69-table schema · four-level chart of accounts · instalments · gateway logs</sub><br/><code>MariaDB</code> <code>Midtrans</code></td></tr>
+<tr><td width="1200" valign="top"><b>Computer-based admission exam (CAT)</b> 🟢 <sub>live</sub><br/>Runs proctored entrance exams with automatic scoring.<br/><sub>Question banks &amp; batches · camera proctoring · multi-level scoring</sub><br/><code>MariaDB</code> <code>Laravel</code></td></tr>
+<tr><td width="1200" valign="top"><b>University LMS "AI Class"</b> 🟢 <sub>live</sub><br/>Delivers courses, quizzes and assignments for six user roles.<br/><sub>Bloom-tagged quiz bank · queued academic-system sync · embedded AI tutor</sub><br/><code>Laravel&nbsp;8</code> <code>S3</code></td></tr>
+<tr><td width="1200" valign="top"><b>Higher-ed reporting feeder kit</b> ⚪ <sub>delivered</sub><br/>Installs and upgrades the national higher-ed reporting app.<br/><sub>Dockerised installer · verified 3.0 → 3.1 upgrade · backup &amp; rollback</sub><br/><code>Docker</code> <code>PostgreSQL</code> <code>Nginx</code></td></tr>
+<tr><td width="1200" valign="top"><b>School library management plugin</b> ⚪ <sub>delivered</sub><br/>Lends books and tracks returns for school libraries.<br/><sub>Branches &amp; bookcases · late fines · CSV import · validation fixes</sub><br/><code>WordPress</code></td></tr>
+<tr><td width="1200" valign="top"><b>LMS dynamic profile fields</b> ⚪ <sub>delivered</sub><br/>Adds custom student and instructor profiles to an LMS.<br/><sub>Nine field types · public profiles · searchable student directory</sub><br/><code>WordPress</code> <code>Tutor&nbsp;LMS</code></td></tr>
+<tr><td width="1200" valign="top"><b>Course registration &amp; enrolment</b> 🟢 <sub>live</sub><br/>Sells training programmes and enrols buyers automatically.<br/><sub>Prerequisite checks · LMS enrolment API · 70–94% faster pages</sub><br/><code>WooCommerce</code> <code>ACF</code></td></tr>
+<tr><td width="1200" valign="top"><b>Campus knowledge handover kit</b> ⚪ <sub>delivered</sub><br/>Hands seven campus systems over to a new engineer or AI session.<br/><sub>Architecture maps · hard rules · redacted docs from seven repos</sub><br/><code>Markdown</code> <code>Claude&nbsp;Code</code></td></tr>
 </table>
 
 </details>
 
-<div align="right"><sub><a href="#projects">↑ back to categories</a></sub></div>
-
-<a id="cat-ai"></a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-ai-dark.svg"/>
-  <img width="100%" alt="AI, ML &amp; Automation: 8 repositories, 4,226 commits, 5 live. LLMs, agents and machine learning put to work on real operations" src="assets/cat-ai-light.svg"/>
-</picture>
-
 <details>
-<summary><b>See all 8 projects</b> <sub>· 8 repos · 5 live</sub></summary>
+<summary><b>🤖 AI, ML &amp; Automation</b> <sub>· 10 repos · 5 live · 5,042 commits</sub></summary>
+<br/>
+
+LLMs, agents and machine learning put to work on real operations.
 
 <table>
-<thead><tr>
-<th align="left" width="30%">Project</th>
-<th align="left" width="32%">Main function</th>
-<th align="left" width="38%">What makes it notable</th>
-</tr></thead>
-<tbody>
-<tr><td valign="top"><b>AI document automation &amp; ops hub</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>n8n</code> <code>Node.js</code> <code>Claude</code> <code>Gemini</code></td><td valign="top">Turns meetings, recordings and chat commands into finished documents</td><td valign="top">215-node n8n flow · 19 Discord commands · video → user guide · 7,700+ checks</td></tr>
-<tr><td valign="top"><b>Algorithmic crypto trading engine</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>Python</code> <code>ccxt</code> <code>LightGBM</code> <code>Optuna</code></td><td valign="top">Trades crypto automatically under strict risk limits</td><td valign="top">DCA, grid &amp; formula strategies · LightGBM filter · 8+ exchanges · ~1,000 tests</td></tr>
-<tr><td valign="top"><b>AI incident-response platform</b><br/>⚪ <sub>delivered</sub> <sub>· since 2026</sub><br/><code>NestJS</code> <code>Next.js</code> <code>Prisma</code> <code>n8n</code></td><td valign="top">Triages production incidents for a microservice fleet</td><td valign="top">Claude incident-commander agent · log triage with redaction · n8n war rooms</td></tr>
-<tr><td valign="top"><b>RAG learning assistant</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>Flask</code> <code>LangChain</code> <code>ChromaDB</code></td><td valign="top">Answers students' questions from the campus knowledge base</td><td valign="top">OpenAI + ChromaDB retrieval · per-user memory · one-tag embed widget</td></tr>
-<tr><td valign="top"><b>AI competency recommender</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>PHP&nbsp;8.1</code> <code>OpenAI</code></td><td valign="top">Generates personal development plans per competency and level</td><td valign="top">GPT plans streamed over SSE · response caching · rate limiting</td></tr>
-<tr><td valign="top"><b>Ops knowledge base &amp; AI CV screening</b><br/>⚪ <sub>delivered</sub> <sub>· since 2026</sub><br/><code>Python</code> <code>Claude&nbsp;Code&nbsp;skills</code></td><td valign="top">Documents company operations and shortlists job applicants</td><td valign="top">44 guide volumes · 1,000+ CVs screened · auto Top-10 reports</td></tr>
-<tr><td valign="top"><b>Contact master-list automation</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>Google&nbsp;Apps&nbsp;Script</code></td><td valign="top">Keeps a community's contact lists in sync automatically</td><td valign="top">Hub-and-spoke Sheets sync · four Apps Script projects · event imports</td></tr>
-<tr><td valign="top"><b>Mobile QA, social &amp; device-fleet workbench</b><br/>⚪ <sub>delivered</sub> <sub>· since 2026</sub><br/><code>TypeScript</code> <code>Fastify</code> <code>React</code> <code>Expo</code></td><td valign="top">Tests apps on real phones, schedules social posts and manages company devices from one console</td><td valign="top">3 modules · web dashboard + Android/iOS app · outbound device agents · human-approved AI replies · runs on cPanel</td></tr>
-</tbody>
+<tr><td width="1200" valign="top"><b>AI document automation &amp; ops hub</b> 🟢 <sub>live</sub><br/>Turns meetings, recordings and chat commands into finished documents.<br/><sub>233-node n8n flow · 19 Discord commands · HORUS war room · 9,600+ checks</sub><br/><code>n8n</code> <code>Node.js</code> <code>Claude</code> <code>Gemini</code></td></tr>
+<tr><td width="1200" valign="top"><b>AI roleplay trainer with 3D avatars</b> ⚪ <sub>delivered</sub><br/>Lets staff rehearse hard conversations with a talking virtual human.<br/><sub>Voice in, lip-synced avatar out · coaching reports · knowledge base with evals · 967 tests</sub><br/><code>Python</code> <code>FastAPI</code> <code>Three.js</code> <code>LiteLLM</code></td></tr>
+<tr><td width="1200" valign="top"><b>Algorithmic crypto trading engine</b> 🟢 <sub>live</sub><br/>Trades crypto automatically under strict risk limits.<br/><sub>DCA, grid &amp; formula strategies · LightGBM filter · 8+ exchanges · ~1,000 tests</sub><br/><code>Python</code> <code>ccxt</code> <code>LightGBM</code> <code>Optuna</code></td></tr>
+<tr><td width="1200" valign="top"><b>AI incident-response platform</b> ⚪ <sub>delivered</sub><br/>Triages production incidents for a microservice fleet.<br/><sub>Claude incident-commander agent · log triage with redaction · n8n war rooms</sub><br/><code>NestJS</code> <code>Next.js</code> <code>Prisma</code> <code>n8n</code></td></tr>
+<tr><td width="1200" valign="top"><b>RAG learning assistant</b> 🟢 <sub>live</sub><br/>Answers students' questions from the campus knowledge base.<br/><sub>OpenAI + ChromaDB retrieval · per-user memory · one-tag embed widget</sub><br/><code>Flask</code> <code>LangChain</code> <code>ChromaDB</code></td></tr>
+<tr><td width="1200" valign="top"><b>AI competency recommender</b> 🟢 <sub>live</sub><br/>Generates personal development plans per competency and level.<br/><sub>GPT plans streamed over SSE · response caching · rate limiting</sub><br/><code>PHP&nbsp;8.1</code> <code>OpenAI</code></td></tr>
+<tr><td width="1200" valign="top"><b>Ops knowledge base &amp; AI CV screening</b> ⚪ <sub>delivered</sub><br/>Documents company operations and shortlists job applicants.<br/><sub>44 guide volumes · 1,000+ CVs screened · auto Top-10 reports</sub><br/><code>Python</code> <code>Claude&nbsp;Code&nbsp;skills</code></td></tr>
+<tr><td width="1200" valign="top"><b>Contact master-list automation</b> 🟢 <sub>live</sub><br/>Keeps a community's contact lists in sync automatically.<br/><sub>Hub-and-spoke Sheets sync · four Apps Script projects · event imports</sub><br/><code>Google&nbsp;Apps&nbsp;Script</code></td></tr>
+<tr><td width="1200" valign="top"><b>Mobile QA, social &amp; device-fleet workbench</b> ⚪ <sub>delivered</sub><br/>Tests apps on real phones, schedules social posts and manages company devices from one console.<br/><sub>3 modules · web dashboard + Android/iOS app · outbound device agents · human-approved AI replies · runs on cPanel</sub><br/><code>TypeScript</code> <code>Fastify</code> <code>React</code> <code>Expo</code></td></tr>
+<tr><td width="1200" valign="top"><b>AI product-business engine</b> ⚪ <sub>delivered</sub><br/>Takes a digital-product idea from research to launch with AI agents.<br/><sub>11-phase playbook · go / no-go gates · unit-economics calculators</sub><br/><code>Python</code> <code>Claude&nbsp;Code</code></td></tr>
 </table>
 
 </details>
 
-<div align="right"><sub><a href="#projects">↑ back to categories</a></sub></div>
-
-<a id="cat-talent"></a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-talent-dark.svg"/>
-  <img width="100%" alt="Talent Assessment &amp; Recruitment: 4 repositories, 913 commits, 2 live. Measuring, ranking and developing people with AI-assisted assessment" src="assets/cat-talent-light.svg"/>
-</picture>
-
 <details>
-<summary><b>See all 4 projects</b> <sub>· 4 repos · 2 live</sub></summary>
+<summary><b>🧠 Talent Assessment &amp; Recruitment</b> <sub>· 4 repos · 2 live · 1,071 commits</sub></summary>
+<br/>
+
+Measuring, ranking and developing people with AI-assisted assessment.
 
 <table>
-<thead><tr>
-<th align="left" width="30%">Project</th>
-<th align="left" width="32%">Main function</th>
-<th align="left" width="38%">What makes it notable</th>
-</tr></thead>
-<tbody>
-<tr><td valign="top"><b>Enterprise talent discovery platform</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>PHP&nbsp;8.1</code> <code>PostgreSQL</code> <code>Redis</code></td><td valign="top">Assesses employees for a corporate group's talent programme</td><td valign="top">Multi-format tests · webcam proctoring · GPT-4o reports · AI companion · Entra ID SSO</td></tr>
-<tr><td valign="top"><b>Corporate assessment platform</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>PHP</code> <code>PostgreSQL</code> <code>OpenAI</code></td><td valign="top">Runs the same assessment engine for a second organisation</td><td valign="top">Rebrand · session checks on 255 endpoints · SQL-injection fixes</td></tr>
-<tr><td valign="top"><b>AI adaptive testing (CAT) engine</b><br/>⚪ <sub>delivered</sub> <sub>· since 2025</sub><br/><code>PHP</code> <code>OpenAI</code></td><td valign="top">Adapts test difficulty to each candidate in real time</td><td valign="top">LLM picks question groups · ten difficulty levels · token analytics</td></tr>
-<tr><td valign="top"><b>ATS screening pipeline &amp; test kit</b><br/>⚪ <sub>delivered</sub> <sub>· since 2026</sub><br/><code>Python</code> <code>Laravel&nbsp;11</code></td><td valign="top">Screens applicants and scores technical tests</td><td valign="top">94 CVs ranked · scoring rubric · reference Laravel &amp; WordPress solutions</td></tr>
-</tbody>
+<tr><td width="1200" valign="top"><b>Enterprise talent discovery platform</b> 🟢 <sub>live</sub><br/>Assesses employees for a corporate group's talent programme.<br/><sub>Multi-format tests · webcam proctoring · GPT-4o reports · AI companion · Entra ID SSO</sub><br/><code>PHP&nbsp;8.1</code> <code>PostgreSQL</code> <code>Redis</code></td></tr>
+<tr><td width="1200" valign="top"><b>Corporate assessment platform</b> 🟢 <sub>live</sub><br/>Runs the same assessment engine for a second organisation.<br/><sub>Rebrand · session checks on 255 endpoints · SQL-injection fixes</sub><br/><code>PHP</code> <code>PostgreSQL</code> <code>OpenAI</code></td></tr>
+<tr><td width="1200" valign="top"><b>AI adaptive testing (CAT) engine</b> ⚪ <sub>delivered</sub><br/>Adapts test difficulty to each candidate in real time.<br/><sub>LLM picks question groups · ten difficulty levels · token analytics</sub><br/><code>PHP</code> <code>OpenAI</code></td></tr>
+<tr><td width="1200" valign="top"><b>ATS screening pipeline &amp; test kit</b> ⚪ <sub>delivered</sub><br/>Screens applicants and scores technical tests.<br/><sub>94 CVs ranked · scoring rubric · reference Laravel &amp; WordPress solutions</sub><br/><code>Python</code> <code>Laravel&nbsp;11</code></td></tr>
 </table>
 
 </details>
 
-<div align="right"><sub><a href="#projects">↑ back to categories</a></sub></div>
-
-<a id="cat-saas"></a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-saas-dark.svg"/>
-  <img width="100%" alt="Industry Platforms &amp; SaaS: 10 repositories, 1,889 commits, 5 live. Vertical products for legal, health, civic, social impact, accessibility and gaming" src="assets/cat-saas-light.svg"/>
-</picture>
-
 <details>
-<summary><b>See all 10 projects</b> <sub>· 10 repos · 5 live</sub></summary>
+<summary><b>🧩 Industry Platforms &amp; SaaS</b> <sub>· 13 repos · 6 live · 2,348 commits</sub></summary>
+<br/>
+
+Vertical products for legal, health, civic, social impact, accessibility and gaming.
 
 <table>
-<thead><tr>
-<th align="left" width="30%">Project</th>
-<th align="left" width="32%">Main function</th>
-<th align="left" width="38%">What makes it notable</th>
-</tr></thead>
-<tbody>
-<tr><td valign="top"><b>Lawyer-on-demand marketplace</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>Vue&nbsp;3&nbsp;PWA</code> <code>PHP</code> <code>LiveKit</code></td><td valign="top">Connects people and SMEs with verified lawyers</td><td valign="top">Chat &amp; video consults · case tenders · six gateways · Claude summaries</td></tr>
-<tr><td valign="top"><b>Civic organisation SuperApp</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>Hono</code> <code>Drizzle</code> <code>Next.js</code> <code>Expo</code></td><td valign="top">Runs nationwide membership, engagement and a command centre</td><td valign="top">10 modules · QR e-member card · regional maps · 344 tests</td></tr>
-<tr><td valign="top"><b>Donation &amp; social-foundation platform</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>Laravel&nbsp;12</code> <code>Sentry</code></td><td valign="top">Raises funds for campaigns, communities and events</td><td valign="top">Six in-house gateways · AI blog drafts · auto social sharing · 615 tests</td></tr>
-<tr><td valign="top"><b>Sign-language accessibility SaaS</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>PHP&nbsp;8</code> <code>Web&nbsp;Components</code> <code>HLS</code></td><td valign="top">Makes websites accessible to the Deaf community</td><td valign="top">Text &amp; speech → BISINDO video · widget, extension, plugin &amp; API</td></tr>
-<tr><td valign="top"><b>Telehealth &amp; wellness platform</b><br/>⚪ <sub>delivered</sub> <sub>· since 2026</sub><br/><code>PHP&nbsp;8.2</code> <code>Docker</code></td><td valign="top">Delivers doctor consults, counselling and wellness programmes</td><td valign="top">Own zero-dependency framework · e-prescriptions · payment ledger · 214 tests</td></tr>
-<tr><td valign="top"><b>Grant-partner form portal</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>Laravel&nbsp;11</code></td><td valign="top">Collects reports from community grant partners</td><td valign="top">Form builder · auto-save drafts · photo galleries · role-based exports</td></tr>
-<tr><td valign="top"><b>Game top-up &amp; voucher platform</b><br/>⚪ <sub>delivered</sub> <sub>· since 2026</sub><br/><code>Laravel&nbsp;12</code> <code>Vue&nbsp;3</code> <code>Filament</code></td><td valign="top">Sells game top-ups and digital vouchers</td><td valign="top">Gateway &amp; supplier failover · five-tier reseller H2H API · PWA</td></tr>
-<tr><td valign="top"><b>Binary MLM &amp; multi-store commerce</b><br/>⚪ <sub>delivered</sub> <sub>· since 2025</sub><br/><code>Laravel&nbsp;11</code></td><td valign="top">Runs a network-marketing business with an online shop</td><td valign="top">Binary BV tree · wallets · new multi-store extension</td></tr>
-<tr><td valign="top"><b>Mining digital-twin 3D dashboard</b><br/>⚪ <sub>delivered</sub> <sub>· since 2025</sub><br/><code>Next.js&nbsp;16</code> <code>Three.js</code></td><td valign="top">Visualises a mine site and its fleet in 3D</td><td valign="top">Simulated live fleet · KPI analytics · admin with audit log</td></tr>
-<tr><td valign="top"><b>Cybersecurity services site</b><br/>⚪ <sub>delivered</sub> <sub>· since 2026</sub><br/><code>React&nbsp;19</code> <code>Vite</code></td><td valign="top">Sells managed security services with live demos</td><td valign="top">DDoS, WAF &amp; VAPT dashboards · Gemini threat analyser</td></tr>
-</tbody>
+<tr><td width="1200" valign="top"><b>Lawyer-on-demand marketplace</b> 🟢 <sub>live</sub><br/>Connects people and SMEs with verified lawyers.<br/><sub>Chat &amp; video consults · case tenders · six gateways · Claude summaries</sub><br/><code>Vue&nbsp;3&nbsp;PWA</code> <code>PHP</code> <code>LiveKit</code></td></tr>
+<tr><td width="1200" valign="top"><b>Civic organisation SuperApp</b> 🟢 <sub>live</sub><br/>Runs nationwide membership, engagement and a command centre.<br/><sub>10 modules · 3D network globe · QR e-member card · regional maps · 344 tests</sub><br/><code>Hono</code> <code>Drizzle</code> <code>Next.js</code> <code>Expo</code></td></tr>
+<tr><td width="1200" valign="top"><b>Donation &amp; social-foundation platform</b> 🟢 <sub>live</sub><br/>Raises funds for campaigns, communities and events.<br/><sub>Six in-house gateways · AI blog drafts · auto social sharing · 615 tests</sub><br/><code>Laravel&nbsp;12</code> <code>Sentry</code></td></tr>
+<tr><td width="1200" valign="top"><b>Sign-language accessibility SaaS</b> 🟢 <sub>live</sub><br/>Makes websites accessible to the Deaf community.<br/><sub>Text &amp; speech → BISINDO video · widget, extension, plugin &amp; API</sub><br/><code>PHP&nbsp;8</code> <code>Web&nbsp;Components</code> <code>HLS</code></td></tr>
+<tr><td width="1200" valign="top"><b>Telehealth &amp; wellness platform</b> ⚪ <sub>delivered</sub><br/>Delivers doctor consults, counselling and wellness programmes.<br/><sub>Own zero-dependency framework · e-prescriptions · payment ledger · 214 tests</sub><br/><code>PHP&nbsp;8.2</code> <code>Docker</code></td></tr>
+<tr><td width="1200" valign="top"><b>Grant-partner form portal</b> 🟢 <sub>live</sub><br/>Collects reports from community grant partners.<br/><sub>Form builder · auto-save drafts · photo galleries · role-based exports</sub><br/><code>Laravel&nbsp;11</code></td></tr>
+<tr><td width="1200" valign="top"><b>Game top-up &amp; voucher platform</b> ⚪ <sub>delivered</sub><br/>Sells game top-ups and digital vouchers.<br/><sub>Gateway &amp; supplier failover · five-tier reseller H2H API · PWA</sub><br/><code>Laravel&nbsp;12</code> <code>Vue&nbsp;3</code> <code>Filament</code></td></tr>
+<tr><td width="1200" valign="top"><b>Binary MLM &amp; multi-store commerce</b> ⚪ <sub>delivered</sub><br/>Runs a network-marketing business with an online shop.<br/><sub>Binary BV tree · wallets · new multi-store extension</sub><br/><code>Laravel&nbsp;11</code></td></tr>
+<tr><td width="1200" valign="top"><b>Mining digital-twin 3D dashboard</b> ⚪ <sub>delivered</sub><br/>Visualises a mine site and its fleet in 3D.<br/><sub>Simulated live fleet · KPI analytics · admin with audit log</sub><br/><code>Next.js&nbsp;16</code> <code>Three.js</code></td></tr>
+<tr><td width="1200" valign="top"><b>Juno 3D GIS</b> 🟢 <sub>live</sub><br/>Turns any map area into a 3D model for Blender, Unity or QGIS.<br/><sub>279 releases · 7 front ends · 260 test suites · measured vs estimated heights</sub><br/><code>JavaScript</code> <code>glTF</code> <code>CesiumJS</code> <code>Unity</code></td></tr>
+<tr><td width="1200" valign="top"><b>Sustainability consulting platform</b> ⚪ <sub>delivered</sub><br/>Runs a consultancy's website, projects, training, HR and accounting in one app.<br/><sub>49 modules · client &amp; partner portals · LMS · WordPress + Rank Math migration · 172 test files</sub><br/><code>Node.js</code> <code>MySQL</code> <code>Leaflet</code></td></tr>
+<tr><td width="1200" valign="top"><b>Membership &amp; profit-sharing commerce</b> ⚪ <sub>delivered</sub><br/>Sells products through members and shares the commission fairly.<br/><sub>WhatsApp OTP login · capped commission pool · payouts · mobile app</sub><br/><code>Node.js</code> <code>Express</code> <code>MySQL</code> <code>Expo</code></td></tr>
+<tr><td width="1200" valign="top"><b>Cybersecurity services site</b> ⚪ <sub>delivered</sub><br/>Sells managed security services with live demos.<br/><sub>DDoS, WAF &amp; VAPT dashboards · Gemini threat analyser</sub><br/><code>React&nbsp;19</code> <code>Vite</code></td></tr>
 </table>
 
 </details>
 
-<div align="right"><sub><a href="#projects">↑ back to categories</a></sub></div>
-
-<a id="cat-logi"></a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-logi-dark.svg"/>
-  <img width="100%" alt="Logistics &amp; Shipping: 8 repositories, 1,405 commits, 5 live. Moving parcels: courier SaaS, live tracking and shipping-rate engines" src="assets/cat-logi-light.svg"/>
-</picture>
-
 <details>
-<summary><b>See all 6 projects</b> <sub>· 8 repos · 5 live</sub></summary>
+<summary><b>🚚 Logistics &amp; Shipping</b> <sub>· 8 repos · 5 live · 1,423 commits</sub></summary>
+<br/>
+
+Moving parcels: courier SaaS, live tracking and shipping-rate engines.
 
 <table>
-<thead><tr>
-<th align="left" width="30%">Project</th>
-<th align="left" width="32%">Main function</th>
-<th align="left" width="38%">What makes it notable</th>
-</tr></thead>
-<tbody>
-<tr><td valign="top"><b>Multi-tenant courier &amp; parcel SaaS</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>Laravel&nbsp;10</code> <code>Stancl&nbsp;Tenancy</code></td><td valign="top">Runs courier branches, merchants and parcel tracking</td><td valign="top">Subdomain tenancy · WhatsApp queues · 33-status bridge · 130 test files</td></tr>
-<tr><td valign="top"><b>Freight-forwarder websites</b> <sub>×3</sub><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>Laravel</code> <code>Blade</code></td><td valign="top">Lets importers track China → Indonesia shipments</td><td valign="top">Company sites · deep-link tracking via the SaaS widget · deploy bundles</td></tr>
-<tr><td valign="top"><b>White-label shipping-rates plugin</b><br/>⚪ <sub>delivered</sub> <sub>· since 2026</sub><br/><code>WooCommerce</code> <code>RajaOngkir</code></td><td valign="top">Rebrands an official shipping-rates plugin without changing behaviour</td><td valign="top">Equivalence test gates · update kill switch · four AI subagents</td></tr>
-<tr><td valign="top"><b>Courier-rate plugin + checkout bridge</b><br/>⚪ <sub>delivered</sub> <sub>· since 2026</sub><br/><code>WooCommerce</code> <code>RajaOngkir</code></td><td valign="top">Shows live courier rates at checkout</td><td valign="top">26 domestic &amp; 5 international couriers · plugin-conflict bridge</td></tr>
-<tr><td valign="top"><b>Multi-courier shipping stack</b><br/>⚪ <sub>delivered</sub> <sub>· since 2026</sub><br/><code>WooCommerce</code></td><td valign="top">Calculates rates, generates AWBs and tracks parcels</td><td valign="top">Multi-courier rates · AWB generation · reverse-engineered docs</td></tr>
-<tr><td valign="top"><b>Hacked-site incident response</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>WordPress</code> <code>PHP</code></td><td valign="top">Cleaned and hardened a compromised courier website</td><td valign="top">Root-cause forensics · backdoor removal · Safe Browsing flag cleared</td></tr>
-</tbody>
+<tr><td width="1200" valign="top"><b>Multi-tenant courier &amp; parcel SaaS</b> 🟢 <sub>live</sub><br/>Runs courier branches, merchants and parcel tracking.<br/><sub>Subdomain tenancy · WhatsApp queues · 33-status bridge · 130 test files</sub><br/><code>Laravel&nbsp;10</code> <code>Stancl&nbsp;Tenancy</code></td></tr>
+<tr><td width="1200" valign="top"><b>Freight-forwarder websites</b> <sub>×3</sub> 🟢 <sub>live</sub><br/>Lets importers track China → Indonesia shipments.<br/><sub>Company sites · deep-link tracking via the SaaS widget · deploy bundles</sub><br/><code>Laravel</code> <code>Blade</code></td></tr>
+<tr><td width="1200" valign="top"><b>White-label shipping-rates plugin</b> ⚪ <sub>delivered</sub><br/>Rebrands an official shipping-rates plugin without changing behaviour.<br/><sub>Equivalence test gates · update kill switch · four AI subagents</sub><br/><code>WooCommerce</code> <code>RajaOngkir</code></td></tr>
+<tr><td width="1200" valign="top"><b>Courier-rate plugin + checkout bridge</b> ⚪ <sub>delivered</sub><br/>Shows live courier rates at checkout.<br/><sub>26 domestic &amp; 5 international couriers · plugin-conflict bridge</sub><br/><code>WooCommerce</code> <code>RajaOngkir</code></td></tr>
+<tr><td width="1200" valign="top"><b>Multi-courier shipping stack</b> ⚪ <sub>delivered</sub><br/>Calculates rates, generates AWBs and tracks parcels.<br/><sub>Multi-courier rates · AWB generation · reverse-engineered docs</sub><br/><code>WooCommerce</code></td></tr>
+<tr><td width="1200" valign="top"><b>Hacked-site incident response</b> 🟢 <sub>live</sub><br/>Cleaned and hardened a compromised courier website.<br/><sub>Root-cause forensics · backdoor removal · Safe Browsing flag cleared</sub><br/><code>WordPress</code> <code>PHP</code></td></tr>
 </table>
 
 </details>
 
-<div align="right"><sub><a href="#projects">↑ back to categories</a></sub></div>
-
-<a id="cat-shop"></a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-shop-dark.svg"/>
-  <img width="100%" alt="E-Commerce &amp; WooCommerce: 17 repositories, 1,104 commits, 14 live. Selling more: loyalty, catalogues, checkout and storefront engineering" src="assets/cat-shop-light.svg"/>
-</picture>
-
 <details>
-<summary><b>See all 15 projects</b> <sub>· 17 repos · 14 live</sub></summary>
+<summary><b>🛒 E-Commerce &amp; WooCommerce</b> <sub>· 19 repos · 14 live · 1,211 commits</sub></summary>
+<br/>
+
+Selling more: loyalty, catalogues, checkout and storefront engineering.
 
 <table>
-<thead><tr>
-<th align="left" width="30%">Project</th>
-<th align="left" width="32%">Main function</th>
-<th align="left" width="38%">What makes it notable</th>
-</tr></thead>
-<tbody>
-<tr><td valign="top"><b>Loyalty &amp; brand-protection store</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>WooCommerce</code> <code>Elementor&nbsp;Pro</code></td><td valign="top">Rewards customers for buying genuine products</td><td valign="top">37-table loyalty engine · QR / NFC tag scans · fraud rules · webhooks</td></tr>
-<tr><td valign="top"><b>Product-authentication plugin suite</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>WordPress</code> <code>WooCommerce</code></td><td valign="top">Verifies product authenticity and awards loyalty points</td><td valign="top">Nine plugins · anti-counterfeit API · scratch-and-win · WCAG 2.1 AA</td></tr>
-<tr><td valign="top"><b>In-house Elementor widget suite</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>Elementor</code> <code>PHP</code></td><td valign="top">Replaces seven page-builder add-ons with one plugin</td><td valign="top">20 widgets · scheduled flash sales · AJAX product filter</td></tr>
-<tr><td valign="top"><b>Web-AR product catalogue</b><br/>⚪ <sub>delivered</sub> <sub>· since 2025</sub><br/><code>WooCommerce</code> <code>Model&nbsp;Viewer</code></td><td valign="top">Shows products in augmented reality on phones</td><td valign="top">GLB / USDZ models · hotspots · QR codes · engagement analytics</td></tr>
-<tr><td valign="top"><b>B2B export catalogue &amp; quotations</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>Laravel&nbsp;8</code></td><td valign="top">Lets overseas buyers request quotations online</td><td valign="top">Cart-to-quotation · PDF &amp; Excel quotes · order tracking</td></tr>
-<tr><td valign="top"><b>Excel → WooCommerce import pipeline</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>Python</code> <code>openpyxl</code></td><td valign="top">Loads a retailer's inventory master into the store</td><td valign="top">57-column mapping · reconciliation · verification reports</td></tr>
-<tr><td valign="top"><b>Product-recommendation quiz</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>PHP</code> <code>MySQL</code></td><td valign="top">Recommends the right product and captures leads</td><td valign="top">Weighted scoring · emailed results · analytics · PHPUnit</td></tr>
-<tr><td valign="top"><b>Storefront child themes</b> <sub>×3</sub><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>Woodmart</code> <code>Astra</code></td><td valign="top">Keep three client storefronts fast and stable</td><td valign="top">500 / 504 root-cause fixes · PayNow &amp; POS hooks · 69 template refreshes</td></tr>
-<tr><td valign="top"><b>SKU-restricted coupons</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>WooCommerce</code></td><td valign="top">Limits coupons to specific product SKUs</td><td valign="top">Per-product discount display · AJAX cart filtering</td></tr>
-<tr><td valign="top"><b>Guest-checkout defaults</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>WooCommerce</code></td><td valign="top">Makes payment rules work for guest buyers</td><td valign="top">Default guest info · forced-country mode · order-pay support</td></tr>
-<tr><td valign="top"><b>Smart Coupons customisation</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>WooCommerce</code></td><td valign="top">Brands gift cards and store-credit emails</td><td valign="top">QR codes on coupons · quarterly expiry reminders</td></tr>
-<tr><td valign="top"><b>Spending-limits extension</b><br/>⚪ <sub>delivered</sub> <sub>· since 2025</sub><br/><code>WooCommerce</code></td><td valign="top">Caps what B2B buyers can spend per period</td><td valign="top">Group budgets · custom periods · audit log &amp; reports</td></tr>
-<tr><td valign="top"><b>AI shopping chatbot (client build)</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>WooCommerce</code></td><td valign="top">Helps shoppers find products and orders in chat</td><td valign="top">OpenAI / Dialogflow bot · notification &amp; styling patches</td></tr>
-<tr><td valign="top"><b>Shopee ↔ WooCommerce connector</b><br/>⚪ <sub>delivered</sub> <sub>· since 2025</sub><br/><code>WooCommerce</code> <code>Shopee&nbsp;API</code></td><td valign="top">Lists store products on the Shopee marketplace</td><td valign="top">Inventory &amp; price sync · order import · PHP 8.2 patch</td></tr>
-<tr><td valign="top"><b>Payment confirmation emails</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>WooCommerce</code></td><td valign="top">Confirms payments to customers automatically</td><td valign="top">Auto-send on status change · iCal links · HitPay &amp; PayNow flows</td></tr>
-</tbody>
+<tr><td width="1200" valign="top"><b>Loyalty &amp; brand-protection store</b> 🟢 <sub>live</sub><br/>Rewards customers for buying genuine products.<br/><sub>37-table loyalty engine · QR / NFC tag scans · fraud rules · webhooks</sub><br/><code>WooCommerce</code> <code>Elementor&nbsp;Pro</code></td></tr>
+<tr><td width="1200" valign="top"><b>Product-authentication plugin suite</b> 🟢 <sub>live</sub><br/>Verifies product authenticity and awards loyalty points.<br/><sub>Nine plugins · anti-counterfeit API · scratch-and-win · WCAG 2.1 AA</sub><br/><code>WordPress</code> <code>WooCommerce</code></td></tr>
+<tr><td width="1200" valign="top"><b>In-house Elementor widget suite</b> 🟢 <sub>live</sub><br/>Replaces seven page-builder add-ons with one plugin.<br/><sub>20 widgets · scheduled flash sales · AJAX product filter</sub><br/><code>Elementor</code> <code>PHP</code></td></tr>
+<tr><td width="1200" valign="top"><b>Web-AR product catalogue</b> ⚪ <sub>delivered</sub><br/>Shows products in augmented reality on phones.<br/><sub>GLB / USDZ models · hotspots · QR codes · engagement analytics</sub><br/><code>WooCommerce</code> <code>Model&nbsp;Viewer</code></td></tr>
+<tr><td width="1200" valign="top"><b>B2B export catalogue &amp; quotations</b> 🟢 <sub>live</sub><br/>Lets overseas buyers request quotations online.<br/><sub>Cart-to-quotation · PDF &amp; Excel quotes · order tracking</sub><br/><code>Laravel&nbsp;8</code></td></tr>
+<tr><td width="1200" valign="top"><b>Excel → WooCommerce import pipeline</b> 🟢 <sub>live</sub><br/>Loads a retailer's inventory master into the store.<br/><sub>57-column mapping · reconciliation · verification reports</sub><br/><code>Python</code> <code>openpyxl</code></td></tr>
+<tr><td width="1200" valign="top"><b>Product-recommendation quiz</b> 🟢 <sub>live</sub><br/>Recommends the right product and captures leads.<br/><sub>Weighted scoring · emailed results · analytics · PHPUnit</sub><br/><code>PHP</code> <code>MySQL</code></td></tr>
+<tr><td width="1200" valign="top"><b>Digital-product store</b> ⚪ <sub>delivered</sub><br/>Sells templates, courses and memberships with instant downloads.<br/><sub>Bilingual · affiliate programme · 14 switchable modules · Mayar checkout</sub><br/><code>Node.js</code> <code>Express</code> <code>Tailwind</code></td></tr>
+<tr><td width="1200" valign="top"><b>Auto-parts catalogue app</b> ⚪ <sub>delivered</sub><br/>Helps mechanics find the part that fits a customer's car.<br/><sub>Vehicle &amp; OEM-number search · admin panel · WhatsApp lead tracking</sub><br/><code>Expo</code> <code>React-Admin</code> <code>Express</code></td></tr>
+<tr><td width="1200" valign="top"><b>Storefront child themes</b> <sub>×3</sub> 🟢 <sub>live</sub><br/>Keep three client storefronts fast and stable.<br/><sub>500 / 504 root-cause fixes · PayNow &amp; POS hooks · 69 template refreshes</sub><br/><code>Woodmart</code> <code>Astra</code></td></tr>
+<tr><td width="1200" valign="top"><b>SKU-restricted coupons</b> 🟢 <sub>live</sub><br/>Limits coupons to specific product SKUs.<br/><sub>Per-product discount display · AJAX cart filtering</sub><br/><code>WooCommerce</code></td></tr>
+<tr><td width="1200" valign="top"><b>Guest-checkout defaults</b> 🟢 <sub>live</sub><br/>Makes payment rules work for guest buyers.<br/><sub>Default guest info · forced-country mode · order-pay support</sub><br/><code>WooCommerce</code></td></tr>
+<tr><td width="1200" valign="top"><b>Smart Coupons customisation</b> 🟢 <sub>live</sub><br/>Brands gift cards and store-credit emails.<br/><sub>QR codes on coupons · quarterly expiry reminders</sub><br/><code>WooCommerce</code></td></tr>
+<tr><td width="1200" valign="top"><b>Spending-limits extension</b> ⚪ <sub>delivered</sub><br/>Caps what B2B buyers can spend per period.<br/><sub>Group budgets · custom periods · audit log &amp; reports</sub><br/><code>WooCommerce</code></td></tr>
+<tr><td width="1200" valign="top"><b>AI shopping chatbot (client build)</b> 🟢 <sub>live</sub><br/>Helps shoppers find products and orders in chat.<br/><sub>OpenAI / Dialogflow bot · notification &amp; styling patches</sub><br/><code>WooCommerce</code></td></tr>
+<tr><td width="1200" valign="top"><b>Shopee ↔ WooCommerce connector</b> ⚪ <sub>delivered</sub><br/>Lists store products on the Shopee marketplace.<br/><sub>Inventory &amp; price sync · order import · PHP 8.2 patch</sub><br/><code>WooCommerce</code> <code>Shopee&nbsp;API</code></td></tr>
+<tr><td width="1200" valign="top"><b>Payment confirmation emails</b> 🟢 <sub>live</sub><br/>Confirms payments to customers automatically.<br/><sub>Auto-send on status change · iCal links · HitPay &amp; PayNow flows</sub><br/><code>WooCommerce</code></td></tr>
 </table>
 
 </details>
 
-<div align="right"><sub><a href="#projects">↑ back to categories</a></sub></div>
-
-<a id="cat-pay"></a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-pay-dark.svg"/>
-  <img width="100%" alt="Payments, Accounting &amp; POS: 14 repositories, 329 commits, 11 live. Collecting money and keeping the books: gateways, accounting sync and point of sale" src="assets/cat-pay-light.svg"/>
-</picture>
-
 <details>
-<summary><b>See all 5 projects</b> <sub>· 14 repos · 11 live</sub></summary>
+<summary><b>💳 Payments, Accounting &amp; POS</b> <sub>· 16 repos · 11 live · 376 commits</sub></summary>
+<br/>
+
+Collecting money and keeping the books: gateways, accounting sync and point of sale.
 
 <table>
-<thead><tr>
-<th align="left" width="30%">Project</th>
-<th align="left" width="32%">Main function</th>
-<th align="left" width="38%">What makes it notable</th>
-</tr></thead>
-<tbody>
-<tr><td valign="top"><b>WooCommerce ↔ Xero sync</b> <sub>×2</sub><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>WooCommerce</code> <code>Xero&nbsp;API</code></td><td valign="top">Posts store orders and payments into Xero</td><td valign="top">Store credit as payments · self-healing invoices · duplicate guards</td></tr>
-<tr><td valign="top"><b>Singapore PayNow QR gateway</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>WooCommerce</code></td><td valign="top">Takes fee-free bank payments via dynamic QR codes</td><td valign="top">SGQR codes · order-pay &amp; POS support · PHP 8.2 hardening</td></tr>
-<tr><td valign="top"><b>Payment Fees Pro</b><br/>⚪ <sub>delivered</sub> <sub>· since 2025</sub><br/><code>WooCommerce</code></td><td valign="top">Passes card-processing fees on to shoppers</td><td valign="top">Per-gateway % + fixed fees · live AJAX recalculation</td></tr>
-<tr><td valign="top"><b>OpenPOS omnichannel add-ons</b> <sub>×4</sub><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>OpenPOS</code> <code>WooCommerce</code></td><td valign="top">Connects the shop counter with the online store</td><td valign="top">Order locking · public e-receipts · composite products · Pay-on-Website</td></tr>
-<tr><td valign="top"><b>Sports-arena POS ecosystem</b> <sub>×6</sub><br/>🟢 <sub>4/6 live</sub> <sub>· since 2025</sub><br/><code>Bun</code> <code>Hono</code> <code>Next.js</code> <code>Flutter</code></td><td valign="top">Runs POS, bookings, memberships and entry gates for sports venues</td><td valign="top">Audits &amp; hardening across six apps · Midtrans Core API migration · CI &amp; tests</td></tr>
-</tbody>
+<tr><td width="1200" valign="top"><b>WooCommerce ↔ Xero sync</b> <sub>×2</sub> 🟢 <sub>live</sub><br/>Posts store orders and payments into Xero.<br/><sub>Store credit as payments · self-healing invoices · duplicate guards</sub><br/><code>WooCommerce</code> <code>Xero&nbsp;API</code></td></tr>
+<tr><td width="1200" valign="top"><b>Singapore PayNow QR gateway</b> 🟢 <sub>live</sub><br/>Takes fee-free bank payments via dynamic QR codes.<br/><sub>SGQR codes · order-pay &amp; POS support · PHP 8.2 hardening</sub><br/><code>WooCommerce</code></td></tr>
+<tr><td width="1200" valign="top"><b>Payment Fees Pro</b> ⚪ <sub>delivered</sub><br/>Passes card-processing fees on to shoppers.<br/><sub>Per-gateway % + fixed fees · live AJAX recalculation</sub><br/><code>WooCommerce</code></td></tr>
+<tr><td width="1200" valign="top"><b>OpenPOS omnichannel add-ons</b> <sub>×4</sub> 🟢 <sub>live</sub><br/>Connects the shop counter with the online store.<br/><sub>Order locking · public e-receipts · composite products · Pay-on-Website</sub><br/><code>OpenPOS</code> <code>WooCommerce</code></td></tr>
+<tr><td width="1200" valign="top"><b>Sports-arena POS ecosystem</b> <sub>×7</sub> 🟢 <sub>4/7 live</sub><br/>Runs POS, bookings, memberships and entry gates for sports venues.<br/><sub>Audits &amp; hardening across six apps · Midtrans Core API migration · CI &amp; tests · 385-page handover docs</sub><br/><code>Bun</code> <code>Hono</code> <code>Next.js</code> <code>Flutter</code></td></tr>
+<tr><td width="1200" valign="top"><b>Restaurant POS, ERP &amp; mobile apps</b> ⚪ <sub>delivered</sub><br/>Runs a two-outlet burger shop: till, kitchen stock, staff and owner reports.<br/><sub>Offline till · recipe-level stock · one app for customer, staff and owner · feature switches</sub><br/><code>Expo</code> <code>Node.js</code> <code>MariaDB</code></td></tr>
 </table>
 
 </details>
 
-<div align="right"><sub><a href="#projects">↑ back to categories</a></sub></div>
-
-<a id="cat-mkt"></a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-mkt-dark.svg"/>
-  <img width="100%" alt="Membership, Events &amp; Email: 8 repositories, 489 commits, 6 live. Growing and retaining audiences: memberships, events and newsletters" src="assets/cat-mkt-light.svg"/>
-</picture>
-
 <details>
-<summary><b>See all 6 projects</b> <sub>· 8 repos · 6 live</sub></summary>
+<summary><b>📣 Membership, Events &amp; Email</b> <sub>· 8 repos · 6 live · 489 commits</sub></summary>
+<br/>
+
+Growing and retaining audiences: memberships, events and newsletters.
 
 <table>
-<thead><tr>
-<th align="left" width="30%">Project</th>
-<th align="left" width="32%">Main function</th>
-<th align="left" width="38%">What makes it notable</th>
-</tr></thead>
-<tbody>
-<tr><td valign="top"><b>Membership &amp; store-credit automation</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>PMPro</code> <code>FluentCRM</code></td><td valign="top">Turns purchases into memberships, credits and CRM journeys</td><td valign="top">Tiered store credit · 8 FluentCRM triggers · 105-scenario email tests</td></tr>
-<tr><td valign="top"><b>Branded membership email templates</b><br/>⚪ <sub>delivered</sub> <sub>· since 2025</sub><br/><code>PMPro</code></td><td valign="top">Gives every membership email one consistent brand</td><td valign="top">24+ email types · global wp_mail wrapper · test sender</td></tr>
-<tr><td valign="top"><b>Canva → FluentCRM importer</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>WordPress</code> <code>FluentCRM</code></td><td valign="top">Imports Canva-designed emails as CRM templates</td><td valign="top">ZIP / HTML import · image de-duplication · merge-tag wiring · v7.2</td></tr>
-<tr><td valign="top"><b>Newsletter campaigns</b> <sub>×2</sub><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>HTML&nbsp;email</code></td><td valign="top">Ships seasonal campaigns that render in every inbox</td><td valign="top">Canva → FluentCRM JSON · Gmail- and Outlook-safe HTML</td></tr>
-<tr><td valign="top"><b>Eventbrite integrations</b> <sub>×2</sub><br/>🟢 <sub>1/2 live</sub> <sub>· since 2025</sub><br/><code>WordPress</code> <code>Eventbrite&nbsp;API</code></td><td valign="top">Shows live Eventbrite events on websites</td><td valign="top">Five layouts · live search · timezone &amp; popup fixes</td></tr>
-<tr><td valign="top"><b>Recurring-events fix</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>WooEvents</code></td><td valign="top">Sells recurring workshop dates without duplicates</td><td valign="top">Root-caused duplicated date variations</td></tr>
-</tbody>
+<tr><td width="1200" valign="top"><b>Membership &amp; store-credit automation</b> 🟢 <sub>live</sub><br/>Turns purchases into memberships, credits and CRM journeys.<br/><sub>Tiered store credit · 8 FluentCRM triggers · 105-scenario email tests</sub><br/><code>PMPro</code> <code>FluentCRM</code></td></tr>
+<tr><td width="1200" valign="top"><b>Branded membership email templates</b> ⚪ <sub>delivered</sub><br/>Gives every membership email one consistent brand.<br/><sub>24+ email types · global wp_mail wrapper · test sender</sub><br/><code>PMPro</code></td></tr>
+<tr><td width="1200" valign="top"><b>Canva → FluentCRM importer</b> 🟢 <sub>live</sub><br/>Imports Canva-designed emails as CRM templates.<br/><sub>ZIP / HTML import · image de-duplication · merge-tag wiring · v7.2</sub><br/><code>WordPress</code> <code>FluentCRM</code></td></tr>
+<tr><td width="1200" valign="top"><b>Newsletter campaigns</b> <sub>×2</sub> 🟢 <sub>live</sub><br/>Ships seasonal campaigns that render in every inbox.<br/><sub>Canva → FluentCRM JSON · Gmail- and Outlook-safe HTML</sub><br/><code>HTML&nbsp;email</code></td></tr>
+<tr><td width="1200" valign="top"><b>Eventbrite integrations</b> <sub>×2</sub> 🟢 <sub>1/2 live</sub><br/>Shows live Eventbrite events on websites.<br/><sub>Five layouts · live search · timezone &amp; popup fixes</sub><br/><code>WordPress</code> <code>Eventbrite&nbsp;API</code></td></tr>
+<tr><td width="1200" valign="top"><b>Recurring-events fix</b> 🟢 <sub>live</sub><br/>Sells recurring workshop dates without duplicates.<br/><sub>Root-caused duplicated date variations</sub><br/><code>WooEvents</code></td></tr>
 </table>
 
 </details>
 
-<div align="right"><sub><a href="#projects">↑ back to categories</a></sub></div>
-
-<a id="cat-web"></a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cat-web-dark.svg"/>
-  <img width="100%" alt="Corporate Web, CMS &amp; WordPress Tooling: 7 repositories, 185 commits, 6 live. Publishing and protecting: corporate sites, custom CMS and WordPress tooling" src="assets/cat-web-light.svg"/>
-</picture>
-
 <details>
-<summary><b>See all 5 projects</b> <sub>· 7 repos · 6 live</sub></summary>
+<summary><b>🌐 Corporate Web, CMS &amp; WordPress Tooling</b> <sub>· 10 repos · 7 live · 194 commits</sub></summary>
+<br/>
+
+Publishing and protecting: corporate sites, custom CMS and WordPress tooling.
 
 <table>
-<thead><tr>
-<th align="left" width="30%">Project</th>
-<th align="left" width="32%">Main function</th>
-<th align="left" width="38%">What makes it notable</th>
-</tr></thead>
-<tbody>
-<tr><td valign="top"><b>Industrial-estate site &amp; native CMS</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>PHP&nbsp;8.1</code> <code>Flutter&nbsp;Web</code></td><td valign="top">Markets an industrial estate with its own CMS and news portal</td><td valign="top">From-scratch PHP CMS &amp; REST API · llms.txt · 224 tests</td></tr>
-<tr><td valign="top"><b>Corporate group website CMS</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>Laravel&nbsp;10</code> <code>AdminLTE</code></td><td valign="top">Publishes a business group's news, careers and reports</td><td valign="top">Whistleblowing section · chunked video uploads past the WAF</td></tr>
-<tr><td valign="top"><b>Page &amp; media visibility control</b><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>WordPress</code></td><td valign="top">Restricts pages and files to the right people</td><td valign="top">Role / user rules · protected media URLs · robots control</td></tr>
-<tr><td valign="top"><b>WordPress audit hub</b><br/>⚪ <sub>delivered</sub> <sub>· since 2025</sub><br/><code>PHP</code> <code>cURL</code></td><td valign="top">Audits any WordPress site from a single page</td><td valign="top">REST discovery · SEO, GDPR &amp; SSL audits · API tester</td></tr>
-<tr><td valign="top"><b>WordPress plugin toolkit</b> <sub>×3</sub><br/>🟢 <sub>live</sub> <sub>· since 2025</sub><br/><code>WordPress</code></td><td valign="top">Fixes common WordPress production pains</td><td valign="top">Early-translation fixer · asset-cleanup patch · Gravity Forms notification tester</td></tr>
-</tbody>
+<tr><td width="1200" valign="top"><b>Industrial-estate site &amp; native CMS</b> 🟢 <sub>live</sub><br/>Markets an industrial estate with its own CMS and news portal.<br/><sub>From-scratch PHP CMS &amp; REST API · llms.txt · 224 tests</sub><br/><code>PHP&nbsp;8.1</code> <code>Flutter&nbsp;Web</code></td></tr>
+<tr><td width="1200" valign="top"><b>Corporate group website CMS</b> 🟢 <sub>live</sub><br/>Publishes a business group's news, careers and reports.<br/><sub>Whistleblowing section · chunked video uploads past the WAF</sub><br/><code>Laravel&nbsp;10</code> <code>AdminLTE</code></td></tr>
+<tr><td width="1200" valign="top"><b>Page &amp; media visibility control</b> 🟢 <sub>live</sub><br/>Restricts pages and files to the right people.<br/><sub>Role / user rules · protected media URLs · robots control</sub><br/><code>WordPress</code></td></tr>
+<tr><td width="1200" valign="top"><b>WordPress audit hub</b> ⚪ <sub>delivered</sub><br/>Audits any WordPress site from a single page.<br/><sub>REST discovery · SEO, GDPR &amp; SSL audits · API tester</sub><br/><code>PHP</code> <code>cURL</code></td></tr>
+<tr><td width="1200" valign="top"><b>WordPress plugin toolkit</b> <sub>×3</sub> 🟢 <sub>live</sub><br/>Fixes common WordPress production pains.<br/><sub>Early-translation fixer · asset-cleanup patch · Gravity Forms notification tester</sub><br/><code>WordPress</code></td></tr>
+<tr><td width="1200" valign="top"><b>VR-training landing-page plugins</b> <sub>×3</sub> 🟢 <sub>1/3 live</sub><br/>Markets VR training with leads and analytics built in.<br/><sub>Click heatmaps · leads saved before WhatsApp opens · SEO / GEO / AEO · ID + EN</sub><br/><code>WordPress</code> <code>PHP</code></td></tr>
 </table>
 
 </details>
 
-<div align="right"><sub><a href="#projects">↑ back to categories</a></sub></div>
-
-<a id="cat-collab"></a>
-
-**🤝 Collaborations & open source** <sub>— 3 repos</sub>
+<details>
+<summary><b>🤝 Collaborations &amp; open source</b> <sub>· 3 repos</sub></summary>
+<br/>
 
 <table>
-<thead><tr>
-<th align="left" width="30%">Project</th>
-<th align="left" width="32%">Main function</th>
-<th align="left" width="38%">What makes it notable</th>
-</tr></thead>
-<tbody>
-<tr><td valign="top"><b>B2G e-procurement &amp; multi-vendor marketplace</b><br/>🟢 <sub>live</sub> <sub>· since 2026</sub><br/><code>Laravel&nbsp;12</code> <code>Flutter</code></td><td valign="top">Lets government buyers procure from SME vendors</td><td valign="top">Core collaborator, 176 commits · procurement state machine · VAT engine · bank VA</td></tr>
-<tr><td valign="top"><b>Multi-vendor marketplace mobile app</b><br/>⚪ <sub>delivered</sub> <sub>· since 2019</sub><br/><code>React&nbsp;Native</code> <code>Expo</code></td><td valign="top">Native shopping app for a medical-equipment marketplace</td><td valign="top">Web-build configuration</td></tr>
-<tr><td valign="top"><b><a href="https://github.com/lskk/Pathfinding_Adventures">Pathfinding Adventures</a></b> 🔓<br/>⚪ <sub>delivered</sub> <sub>· since 2016</sub><br/><code>Unity</code></td><td valign="top">Teaches grade-8 coordinate systems through play</td><td valign="top">2D platformer &amp; turn-based modes · Android &amp; Windows builds · ITB's LSKK lab</td></tr>
-</tbody>
+<tr><td width="1200" valign="top"><b>B2G e-procurement &amp; multi-vendor marketplace</b> 🟢 <sub>live</sub><br/>Lets government buyers procure from SME vendors.<br/><sub>Core collaborator, 600 commits · procurement state machine · VAT engine · bank VA</sub><br/><code>Laravel&nbsp;12</code> <code>Flutter</code></td></tr>
+<tr><td width="1200" valign="top"><b>Multi-vendor marketplace mobile app</b> ⚪ <sub>delivered</sub><br/>Native shopping app for a medical-equipment marketplace.<br/><sub>Web-build configuration</sub><br/><code>React&nbsp;Native</code> <code>Expo</code></td></tr>
+<tr><td width="1200" valign="top"><b><a href="https://github.com/lskk/Pathfinding_Adventures">Pathfinding Adventures</a></b> 🔓 ⚪ <sub>delivered</sub><br/>Teaches grade-8 coordinate systems through play.<br/><sub>2D platformer &amp; turn-based modes · Android &amp; Windows builds · ITB's LSKK lab</sub><br/><code>Unity</code></td></tr>
 </table>
+
+</details>
+
+<sub>Not listed: 18 version-pinned baselines, forks, archives and empty placeholders.</sub>
 <!-- PROJECTS:END -->
 
-<sub>Not listed: 8 version-pinned plugin / theme baselines and 7 archives or empty placeholders.</sub>
+## 🚀 Case Studies
 
-## 🚀 Flagship Deep-Dives
+The projects I'm proudest of, in a bit more depth. Tap one to open it. 🟢 is running in production.
 
-<sub>Fourteen projects I'm proud of, in a bit more depth. Every number comes from the repository itself, and client names are left out. 🟢 = running in production.</sub>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**🏛️ Government Testing-Lab ERP / CRM** 🟢<br/>
-<code>Perfex&nbsp;CRM</code> <code>CodeIgniter&nbsp;3</code> <code>PHP&nbsp;8.1</code> <code>MySQL</code> <code>Vue&nbsp;3</code> <code>Tailwind</code> <sub>· since 2025</sub>
+<!-- FLAGSHIPS:START -->
+<details>
+<summary><b>🏛️ Government Testing-Lab ERP / CRM</b> 🟢 <sub>· since 2025</sub></summary>
+<br/>
 
 Work orders, invoicing, payments and non-tax revenue reporting for a state testing &amp; certification laboratory.
-- 25 custom modules · ~200 tables · 3,000+ test assertions
-- Government service-reporting API client (81 endpoints) + treasury revenue reporting
+
+- 26 custom modules, 200+ tables and more than 200 test suites
+- Client for the ministry's 81-endpoint reporting API, plus treasury revenue reports
 - Bank SNAP virtual accounts with webhooks &amp; auto-recorded payments
 - Sister deployment for a textile-testing lab with a client tracking portal
 
-</td>
-<td width="50%" valign="top">
+<code>Perfex CRM</code> <code>CodeIgniter 3</code> <code>PHP 8.1</code> <code>MySQL</code> <code>Vue 3</code> <code>Tailwind</code>
 
-**🤖 AI Document Automation &amp; Ops Hub** 🟢<br/>
-<code>n8n</code> <code>Node.js</code> <code>Claude</code> <code>Gemini</code> <code>Whisper</code> <code>Docker</code> <sub>· 2026</sub>
+</details>
+
+<details>
+<summary><b>🤖 AI Document Automation &amp; Ops Hub</b> 🟢 <sub>· 2026</sub></summary>
+<br/>
 
 Turns meetings, forms, Discord commands and screen recordings into ToRs, minutes, proposals and user guides in Google Docs.
-- 215-node workflow · 11 triggers · 19 Discord slash commands
-- Video → user-guide pipeline (ffmpeg + Gemini transcription + Claude vision)
-- OpenStreetMap area → scaled 3D GLB export, QGIS in the browser
-- 7,700+ automated checks across 126 suites · 3,400+ commits
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+- 233-node workflow, 11 triggers and 19 Discord commands
+- Video to user guide: ffmpeg, Gemini transcription and Claude vision
+- Home of the HORUS war room, browser GIS and an API health centre
+- 9,600+ automated checks across 177 suites
 
-**🎓 University Digital Ecosystem** 🟢<br/>
-<code>Laravel&nbsp;8</code> <code>MariaDB&nbsp;Galera</code> <code>Passport&nbsp;OAuth2</code> <code>Redis</code> <code>Flask</code> <sub>· 2026</sub>
+<code>n8n</code> <code>Node.js</code> <code>Claude</code> <code>Gemini</code> <code>Whisper</code> <code>Docker</code>
+
+</details>
+
+<details>
+<summary><b>🗣️ AI Roleplay Trainer with 3D Avatars</b> <sub>· 2026</sub></summary>
+<br/>
+
+Practise clinical, safety, sales and leadership conversations with a virtual human that listens and talks back.
+
+- Voice in, spoken answer out, with lip-sync and facial emotion
+- A second model scores each session against the trainer's own criteria
+- Knowledge base with injection and PII checks, evaluation gate and cited answers
+- Company wallets, two payment gateways, signed certificates and two-step login
+
+<code>Python</code> <code>FastAPI</code> <code>Three.js</code> <code>LiteLLM</code> <code>Ollama</code> <code>Whisper</code> <code>SQLite</code>
+
+</details>
+
+<details>
+<summary><b>🎓 University Digital Ecosystem</b> 🟢 <sub>· 2026</sub></summary>
+<br/>
 
 Six interlocking systems for a digital university, linked by OAuth2 APIs and a shared database cluster.
+
 - Academic (SIAKAD), admissions, finance, CAT exams, LMS &amp; AI tutor
 - Two-way national higher-ed reporting sync (PDDikti Neo Feeder) · ~116 queue jobs
 - OAuth2 state APIs propagate changes between every campus system
 - RAG learning assistant (OpenAI + ChromaDB) embedded in the LMS
 
-</td>
-<td valign="top">
+<code>Laravel 8</code> <code>MariaDB Galera</code> <code>Passport OAuth2</code> <code>Redis</code> <code>Flask</code>
 
-**🚚 Multi-Tenant Courier &amp; Parcel SaaS** 🟢<br/>
-<code>Laravel&nbsp;10</code> <code>Stancl&nbsp;Tenancy</code> <code>MySQL</code> <code>Supervisor</code> <code>HestiaCP</code> <sub>· since 2025</sub>
+</details>
+
+<details>
+<summary><b>🚚 Multi-Tenant Courier &amp; Parcel SaaS</b> 🟢 <sub>· since 2025</sub></summary>
+<br/>
 
 Each courier branch runs on its own subdomain with merchant finance and live tracking.
+
 - Subdomain tenancy with super-admin impersonation
 - Queued WhatsApp notifications · 33-status bridge to the parcel system
 - Embeddable tracking widget powering three forwarder websites
-- 130 test files · 14 hardening review rounds · 1,277 commits
+- 130 test files, 14 hardening rounds and handover docs in two languages
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+<code>Laravel 10</code> <code>Stancl Tenancy</code> <code>MySQL</code> <code>Supervisor</code> <code>HestiaCP</code>
 
-**🗳️ Civic Organisation SuperApp** 🟢<br/>
-<code>TypeScript</code> <code>Hono</code> <code>Drizzle</code> <code>PostgreSQL</code> <code>Next.js&nbsp;16</code> <code>Expo</code> <sub>· 2026</sub>
+</details>
+
+<details>
+<summary><b>🗳️ Civic Organisation SuperApp</b> 🟢 <sub>· 2026</sub></summary>
+<br/>
 
 Nationwide membership, engagement and command-centre platform in one Turborepo.
+
 - API + dashboard + public portal + mobile app across 10 modules
 - Digital member card with QR verification · regional drill-down maps
 - Claude-powered assistant, speech drafting &amp; sentiment analysis
-- Data-subject rights flows for Indonesia's PDP law · 344 automated tests
+- Data-subject rights flows for Indonesia's PDP law, with an accessibility toolbar
 
-</td>
-<td valign="top">
+<code>TypeScript</code> <code>Hono</code> <code>Drizzle</code> <code>PostgreSQL</code> <code>Next.js 16</code> <code>Expo</code>
 
-**⚖️ Lawyer-on-Demand Marketplace** 🟢<br/>
-<code>Vue&nbsp;3&nbsp;PWA</code> <code>PHP&nbsp;8.1</code> <code>MySQL</code> <code>LiveKit</code> <code>Cloudflare&nbsp;R2</code> <sub>· 2026</sub>
+</details>
+
+<details>
+<summary><b>⚖️ Lawyer-on-Demand Marketplace</b> 🟢 <sub>· 2026</sub></summary>
+<br/>
 
 Connects people and SMEs with verified lawyers for paid chat and video consultations.
+
 - Case tenders: lawyers bid on posted client cases
 - Six payment gateways behind one factory with reconciliation &amp; alerts
 - Claude consultation summaries + Whisper transcription
-- ~186 API endpoints · 64 test files · one-command deploy with auto-rollback
+- ~186 API endpoints, 4,500+ test assertions, one-command deploy with auto-rollback
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+<code>Vue 3 PWA</code> <code>PHP 8.1</code> <code>MySQL</code> <code>LiveKit</code> <code>Cloudflare R2</code>
 
-**📈 Algorithmic Crypto Trading Engine** 🟢<br/>
-<code>Python</code> <code>FastAPI</code> <code>ccxt</code> <code>LightGBM</code> <code>Optuna</code> <code>Laravel&nbsp;13</code> <code>Expo</code> <sub>· 2026</sub>
+</details>
+
+<details>
+<summary><b>🌿 Sustainability Consulting Platform</b> <sub>· 2026</sub></summary>
+<br/>
+
+Replaces a consultancy's WordPress site and its spreadsheets with one bilingual app.
+
+- 49 modules: CRM, projects, field monitoring, LMS, HR, payroll, accounting and helpdesk
+- Portals for clients, partners, trainees and staff
+- Migration tools that carry over content, Rank Math SEO data and old URLs
+- 172 test files, and deploys to ordinary cPanel hosting
+
+<code>Node.js</code> <code>Express</code> <code>MySQL</code> <code>Leaflet</code>
+
+</details>
+
+<details>
+<summary><b>📈 Algorithmic Crypto Trading Engine</b> 🟢 <sub>· 2026</sub></summary>
+<br/>
 
 Self-hosted engine with web dashboard, admin panel, mobile app and browser extension.
+
 - Smart DCA, grid and indicator-formula strategies with regime detection
 - LightGBM signal filter · walk-forward backtests tuned by Optuna
 - Six-layer risk management incl. circuit breaker · 8+ exchanges
 - ~1,000 automated tests across trading core and dashboard
 
-</td>
-<td valign="top">
+<code>Python</code> <code>FastAPI</code> <code>ccxt</code> <code>LightGBM</code> <code>Optuna</code> <code>Laravel 13</code> <code>Expo</code>
 
-**🧠 Enterprise Talent Assessment Platform** 🟢<br/>
-<code>PHP&nbsp;8.1</code> <code>PostgreSQL</code> <code>Redis</code> <code>OpenAI</code> <code>LibreOffice&nbsp;headless</code> <sub>· since 2025</sub>
+</details>
+
+<details>
+<summary><b>🧠 Enterprise Talent Assessment Platform</b> 🟢 <sub>· since 2025</sub></summary>
+<br/>
 
 Multi-portal assessment suite for a corporate group's talent programme.
+
 - Multi-format tests with webcam proctoring and per-participant shuffling
 - Bilingual GPT-4o narrative reports + an AI companion chatbot
 - Microsoft Entra ID single sign-on · dashboards from 70–100 s to near-instant
 - Companion AI tools: adaptive-testing engine &amp; competency recommender
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+<code>PHP 8.1</code> <code>PostgreSQL</code> <code>Redis</code> <code>OpenAI</code> <code>LibreOffice headless</code>
 
-**🌾 Food Supply-Chain Governance SaaS** 🟢<br/>
-<code>Laravel&nbsp;11</code> <code>Inertia&nbsp;v2</code> <code>React&nbsp;19</code> <code>TypeScript</code> <code>MySQL&nbsp;8</code> <sub>· 2026</sub>
+</details>
+
+<details>
+<summary><b>🌾 Food Supply-Chain Governance SaaS</b> 🟢 <sub>· 2026</sub></summary>
+<br/>
 
 Governs procurement between village cooperatives, school-meal kitchens and suppliers.
+
 - Path-based multi-tenancy with six roles
 - Price-ceiling catalogue, quotations, QC goods receipt, daily invoicing
 - Three-stage audited payouts · AI trend insights (Claude / OpenAI)
 - ~200 test files · CI on MariaDB · 96 pull requests
 
-</td>
-<td valign="top">
+<code>Laravel 11</code> <code>Inertia v2</code> <code>React 19</code> <code>TypeScript</code> <code>MySQL 8</code>
 
-**🛍️ Loyalty &amp; Brand-Protection Commerce** 🟢<br/>
-<code>WordPress</code> <code>WooCommerce&nbsp;(HPOS)</code> <code>Elementor&nbsp;Pro</code> <code>MySQL</code> <sub>· since 2025</sub>
+</details>
+
+<details>
+<summary><b>🛍️ Loyalty &amp; Brand-Protection Commerce</b> 🟢 <sub>· since 2025</sub></summary>
+<br/>
 
 Retail store platform where genuine products earn rewards.
+
 - 37-table loyalty engine: tiers, referrals, scratch-and-win, fraud rules
 - QR / NFC anti-counterfeit tag scans verified against a partner API
 - 20 in-house Elementor widgets replacing seven third-party add-ons
 - Concurrency-safe points ledger · REST API with outbound webhooks
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+<code>WordPress</code> <code>WooCommerce (HPOS)</code> <code>Elementor Pro</code> <code>MySQL</code>
 
-**🤟 Sign-Language Accessibility Platform** 🟢<br/>
-<code>PHP&nbsp;8</code> <code>Web&nbsp;Components</code> <code>HLS</code> <code>Whisper&nbsp;/&nbsp;Vosk</code> <sub>· since 2025</sub>
+</details>
+
+<details>
+<summary><b>🍔 Restaurant POS, ERP &amp; Mobile Apps</b> <sub>· 2026</sub></summary>
+<br/>
+
+Runs a two-outlet burger shop, from the till to the owner's phone.
+
+- Tablet till that works offline and syncs later
+- Stock and cost of goods worked out from recipes
+- One mobile app with three roles: customer, staff and owner
+- Features switch on and off without an app release
+
+<code>Expo</code> <code>React Native</code> <code>TypeScript</code> <code>Node.js</code> <code>MariaDB</code>
+
+</details>
+
+<details>
+<summary><b>🤟 Sign-Language Accessibility Platform</b> 🟢 <sub>· since 2025</sub></summary>
+<br/>
 
 Translates text and speech into Indonesian Sign Language (BISINDO) video.
+
 - Ships as embed widget, browser extension, WordPress plugin and REST API v2
 - Pluggable speech-to-text: Whisper, Vosk, Google, Azure
 - WCAG 2.1 AA widget: read-aloud, captions, colour-blind filters
 - CSP, SRI and token-gated video segments · 49 test classes
 
-</td>
-<td valign="top">
+<code>PHP 8</code> <code>Web Components</code> <code>HLS</code> <code>Whisper / Vosk</code>
 
-**🩺 Telehealth Platform on a Custom Framework**<br/>
-<code>PHP&nbsp;8.2&nbsp;(zero-dependency&nbsp;framework)</code> <code>MariaDB</code> <code>PWA</code> <code>Docker</code> <sub>· 2026</sub>
+</details>
+
+<details>
+<summary><b>🩺 Telehealth Platform on a Custom Framework</b> <sub>· 2026</sub></summary>
+<br/>
 
 Doctor consultations, counselling, fitness and nutrition programmes.
+
 - Own framework: router, container, query builder, queue, scheduler, CLI
 - Consultation state machine with chat &amp; video · e-prescription PDFs
 - Append-only payment ledger with refund matrix and daily reconciliation
 - Claude-drafted consultation summaries (doctor-approved) · 214 tests
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+<code>PHP 8.2 (zero-dependency framework)</code> <code>MariaDB</code> <code>PWA</code> <code>Docker</code>
 
-**🗺️ Juno 3D GIS — Map Area to 3D Model** 🟢<br/>
-<code>GeoLibre</code> <code>OpenStreetMap</code> <code>glTF&nbsp;/&nbsp;GLB</code> <code>CesiumJS</code> <code>Unity</code> <code>QGIS</code> <sub>· 2026</sub>
+</details>
+
+<details>
+<summary><b>🗺️ Juno 3D GIS: Map Area to 3D Model</b> 🟢 <sub>· 2026</sub></summary>
+<br/>
 
 Pick any spot on a map and get a 3D model back that opens in Blender, Unity or QGIS.
+
 - Every building, road, park and body of water is its own object, with its own data
 - Real coastlines, reservoirs and bridges; terrain that stays flat where the city is flat
-- v5.21 after 173 releases · 150+ strict test suites
-- Seven ways in, from QGIS to Unity to WordPress · [more in the Spotlight ↑](#-spotlight-horus--juno-3d-gis)
+- v6.21 after 279 releases, with 260 test suites
+- Seven ways in, from QGIS to Unity to WordPress
 
-</td>
-<td valign="top">
+<code>GeoLibre</code> <code>OpenStreetMap</code> <code>glTF / GLB</code> <code>CesiumJS</code> <code>Unity</code> <code>QGIS</code>
 
-**🥽 VR Training Assistant &amp; Simulations**<br/>
-<code>Unity</code> <code>Meta&nbsp;Quest</code> <code>Claude&nbsp;API</code> <code>Three.js</code> <code>glTF</code> <sub>· since 2016</sub>
+</details>
+
+<details>
+<summary><b>🥽 VR Training Assistant &amp; Simulations</b> <sub>· since 2016</sub></summary>
+<br/>
 
 Immersive training where an AI voice assistant walks trainees through procedures.
+
 - Meta Quest assistant on the Claude API for military &amp; law-enforcement training
 - Anesthesia-machine VR training: guide book and product requirements
 - Commuter-train simulator · 3D apartment-booking walkthrough in Three.js
 - Roots: a Unity education game at a university research lab (2016)
 
-</td>
-</tr>
-</table>
+<code>Unity</code> <code>Meta Quest</code> <code>Claude API</code> <code>Three.js</code> <code>glTF</code>
 
-## 🧾 Beyond GitHub
+</details>
 
-<!-- BEYOND:START -->
-<sub>Not everything ships as a commit. Of <b>370 Claude Code sessions</b> since Nov 2025 across 79 repositories, <b>183</b> produced something that lives outside GitHub: decks, estimates, guides, compliance studies, server work, content and data operations. Design work comes from Canva. Client names withheld.</sub>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/beyond-dark.svg"/>
-  <img width="100%" alt="Beyond GitHub, sessions per deliverable type: Docs, guides &amp; training 62; Analysis, estimation &amp; QA 46; Infrastructure &amp; incidents 34; Data operations &amp; support 20; Marketing &amp; content ops 18; Strategy, proposals &amp; decks 16; Government &amp; regulatory 15" src="assets/beyond-light.svg"/>
-</picture>
-
-<table>
-<thead><tr>
-<th align="left" width="24%">Category</th>
-<th align="left" width="26%">What I delivered</th>
-<th align="left" width="40%">Examples</th>
-<th align="right" width="10%">Volume</th>
-</tr></thead>
-<tbody>
-<tr><td valign="top"><b>📘 Documentation, guides &amp; training</b><br/><sub>PDF guides · Markdown · decks</sub></td><td valign="top">Docs that let clients run what was built on their own</td><td valign="top"><sub>Work-order user guide (PDF) · client hand-over &amp; finalisation guides · system flows per user role · RBAC, ERD &amp; API references · module tutorials &amp; case studies · software-engineering course deck (28 slides)</sub></td><td valign="top" align="right"><code>62</code>&nbsp;<sub>sessions</sub></td></tr>
-<tr><td valign="top"><b>🧮 Analysis, estimation &amp; QA</b><br/><sub>Reports · spreadsheets</sub></td><td valign="top">Sizing, auditing and checking work before and after it is built</td><td valign="top"><sub>Man-day estimates for a 5-codebase POS ecosystem · QA / PM reports per module · repository audits &amp; development reports · billing, pro-rate &amp; commission flow analysis for an ISP ERP · Flutter app test checklist · developer skill review</sub></td><td valign="top" align="right"><code>46</code>&nbsp;<sub>sessions</sub></td></tr>
-<tr><td valign="top"><b>🖥️ Infrastructure, hosting &amp; incident response</b><br/><sub>Servers · hosting panels · DNS</sub></td><td valign="top">Keeping production up on whatever hosting the client runs</td><td valign="top"><sub>IPsec VPN gateway on a hosting panel · MariaDB / Galera dump errors · SMTP delivery on shared hosting · manual git deploys &amp; server-log forensics · SSO group mapping (Authentik) · local-AI / GPU tuning · white-label domain roll-outs</sub></td><td valign="top" align="right"><code>34</code>&nbsp;<sub>sessions</sub></td></tr>
-<tr><td valign="top"><b>🗃️ Data operations &amp; support</b><br/><sub>Spreadsheets · databases</sub></td><td valign="top">Moving, cleaning and reconciling the data that systems depend on</td><td valign="top"><sub>Bulk product imports (3,000+ rows) · lead CSV &amp; SQL client imports into an ERP · student-data reconciliation &amp; duplicate-ID fixes · applicant exports &amp; masterlist syncs · recruitment screening sheet</sub></td><td valign="top" align="right"><code>20</code>&nbsp;<sub>sessions</sub></td></tr>
-<tr><td valign="top"><b>📣 Marketing, content &amp; growth ops</b><br/><sub>Content calendars · CRM</sub></td><td valign="top">Helping brands reach people, not only shipping features</td><td valign="top"><sub>Social-media plans for three brands · writer roster for article production · newsletter &amp; CRM email templates · SEO + generative-engine (GEO) optimisation · event &amp; contact sheets for a members' club</sub></td><td valign="top" align="right"><code>18</code>&nbsp;<sub>sessions</sub></td></tr>
-<tr><td valign="top"><b>📊 Strategy, proposals &amp; pitch decks</b><br/><sub>Decks · PDFs · Canva</sub></td><td valign="top">Turning a goal into a plan people can approve: research, proposals, roadmaps and budgets</td><td valign="top"><sub>CEO pitch from a portfolio review · VR safety-training proposal &amp; internal deck · company-profile presentations · budget plan (RAB) + function audit for a civic super-app · PRD for an admissions email system · AI-companion &amp; agency pitch decks (46 slides each)</sub></td><td valign="top" align="right"><code>16</code>&nbsp;<sub>sessions</sub><br/><code>8</code>&nbsp;<sub>designs</sub></td></tr>
-<tr><td valign="top"><b>⚖️ Government &amp; regulatory know-how</b><br/><sub>State portals · specs</sub></td><td valign="top">Making systems fit Indonesian rules and state platforms</td><td valign="top"><sub>LKPP / INAPROC procurement flows · electronic-system operator (PSE) registration · SIPPT &amp; BIOS government APIs · PDDIKTI reporting reconciliation · tax formats in finance reports &amp; e-procurement · scholarship tuition (UKT) rules · retail price-ceiling (HET) rules</sub></td><td valign="top" align="right"><code>15</code>&nbsp;<sub>sessions</sub></td></tr>
-<tr><td valign="top"><b>🔎 SEO, GEO &amp; AEO</b><br/><sub>Search Console · Analytics · Ahrefs</sub></td><td valign="top">Getting client sites found in search engines and cited in AI-generated answers</td><td valign="top"><sub>Monthly SEO, GEO &amp; AEO reports since 2021 · keyword research, backlinks &amp; technical audits · Schema, AEO &amp; GEO landing pages · organic traffic up 30–60% for top clients · retail, F&amp;B, legal, logistics, manufacturing and health brands in Indonesia, Australia and Belgium</sub></td><td valign="top" align="right"><code>33</code>&nbsp;<sub>brands</sub></td></tr>
-<tr><td valign="top"><b>🎨 Brand, design &amp; event collateral</b><br/><sub>Canva</sub></td><td valign="top">Visuals for clients, hiring campaigns and live events</td><td valign="top"><sub>Hiring posters &amp; social posts for engineering roles · event-venue signage: welcome, zoning &amp; activity boards · company profiles &amp; business cards · product presentation for an online store</sub></td><td valign="top" align="right"><code>15</code>&nbsp;<sub>designs</sub></td></tr>
-</tbody>
-</table>
-<!-- BEYOND:END -->
+<!-- FLAGSHIPS:END -->
 
 ## 📈 Engineering Activity
 
 <!-- ACTIVITY:START -->
-<sub>Every chart counts all repositories I own or contribute to, private ones included: my own commits plus Claude Code sessions in my repositories. Upstream and other contributors are excluded. Window: <b>1 Dec 2025 → 3 Nov 2026</b>, times in WIB (UTC+7).</sub>
+My own commits plus Claude Code sessions in my repositories, private ones included, from 1 Dec 2025 to 23 Dec 2026. Other contributors are left out.
 
-<picture>
+<p><picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/activity-dark.svg"/>
+  <source media="(max-width: 640px)" srcset="assets/m/activity-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"/>
-  <img width="100%" alt="Weekly commits since December 2025, hand-written vs Claude Code: 13,845 commits, peak week of 741 starting 24 Aug 2026" src="assets/activity-light.svg"/>
-</picture>
+  <img width="100%" alt="Weekly commits since December 2025, hand-written vs Claude Code: 16,212 commits, peak week 741" src="assets/activity-light.svg"/>
+</picture></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/growth-dark.svg"/>
-  <img width="100%" alt="Cumulative commits since 1 December 2025, reaching 13,845; 73% paired with Claude Code" src="assets/growth-light.svg"/>
-</picture>
-
-<picture>
+<p><picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/heatmap-dark.svg"/>
+  <source media="(max-width: 640px)" srcset="assets/m/heatmap-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg"/>
-  <img width="100%" alt="Daily commit calendar since December 2025: 13,845 commits on 288 of 338 days, longest streak 34 days, busiest day 27 Aug 2026 with 237 commits" src="assets/heatmap-light.svg"/>
-</picture>
+  <img width="100%" alt="Daily commit calendar: 335 active days of 388, longest streak 34 days, busiest day 27 Aug 2026 with 237 commits" src="assets/heatmap-light.svg"/>
+</picture></p>
 
-<picture>
+<details>
+<summary><b>More charts</b> <sub>· momentum, working hours, busiest projects</sub></summary>
+<br/>
+
+<p><picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/growth-dark.svg"/>
+  <source media="(max-width: 640px)" srcset="assets/m/growth-light.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/growth-dark.svg"/>
+  <img width="100%" alt="Cumulative commits since 1 December 2025, reaching 16,212" src="assets/growth-light.svg"/>
+</picture></p>
+
+<p><picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/punchcard-dark.svg"/>
+  <source media="(max-width: 640px)" srcset="assets/m/punchcard-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="assets/punchcard-dark.svg"/>
-  <img width="100%" alt="Commits by weekday and hour in WIB since December 2025; busiest slot Tuesday 14:00" src="assets/punchcard-light.svg"/>
-</picture>
+  <img width="100%" alt="Commits by weekday and hour in WIB; busiest slot Monday 09:00" src="assets/punchcard-light.svg"/>
+</picture></p>
 
-<picture>
+<p><picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/top-projects-dark.svg"/>
+  <source media="(max-width: 640px)" srcset="assets/m/top-projects-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="assets/top-projects-dark.svg"/>
-  <img width="100%" alt="Most active projects since December 2025: AI document automation &amp; ops hub 3,644; Government testing-lab ERP / CRM 1,838; Multi-tenant courier &amp; parcel SaaS 1,247; Enterprise talent discovery platform 633; ISP modular ERP 628; Civic organisation SuperApp 557; Food supply-chain governance SaaS 463; Donation &amp; social-foundation platform 439; Lawyer-on-demand marketplace 424; University admissions + finance suite 414" src="assets/top-projects-light.svg"/>
-</picture>
+  <img width="100%" alt="Most active projects since December 2025: AI document automation &amp; ops hub 4,026; Government testing-lab ERP / CRM 1,890; Multi-tenant courier &amp; parcel SaaS 1,265; ISP modular ERP 803; Enterprise talent discovery platform 791; Civic organisation SuperApp 659; Food supply-chain governance SaaS 463; Donation &amp; social-foundation platform 447; Admissions + finance + academic monorepo 440; Lawyer-on-demand marketplace 428" src="assets/top-projects-light.svg"/>
+</picture></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/domains-dark.svg"/>
-  <img width="100%" alt="All-time commits per domain: AI, ML &amp; Automation 4,226; Government, ERP &amp; Enterprise Ops 3,029; Industry Platforms &amp; SaaS 1,889; Logistics &amp; Shipping 1,405; E-Commerce &amp; WooCommerce 1,104; Talent Assessment &amp; Recruitment 913; Higher-Education &amp; EdTech 886; Membership, Events &amp; Email 489; Payments, Accounting &amp; POS 329; Corporate Web, CMS &amp; WP Tooling 185" src="assets/domains-light.svg"/>
-</picture>
+
+</details>
 
 <!-- ACTIVITY:END -->
 
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/auliamuslim/auliamuslim/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/auliamuslim/auliamuslim/output/github-snake.svg"/>
-  <img width="92%" alt="Contribution snake" src="https://raw.githubusercontent.com/auliamuslim/auliamuslim/output/github-snake.svg"/>
-</picture><br/>
-<sub>🐍 Contribution snake, redrawn daily from GitHub's contribution calendar.</sub>
+  <img width="92%" alt="Contribution snake, redrawn daily" src="https://raw.githubusercontent.com/auliamuslim/auliamuslim/output/github-snake.svg"/>
+</picture>
 </div>
 
 ## 🧭 How I Build
 
-| | |
-|---|---|
-| 🤖 **AI-native workflow** | 70% of 14,696 commits paired with Claude Code across 78 repositories; 37 repos carry `CLAUDE.md` / `AGENTS.md` specs, custom subagents and skills |
-| 🧠 **AI inside the product** | 15+ products ship AI: RAG tutors, GPT-4o reports, Claude summaries &amp; agents, LLM-adaptive testing, ML trading signals, speech-to-sign |
-| 🧪 **Tests before trust** | 10k+ automated tests and checks across the portfolio; CI on GitHub Actions; multi-round code and security reviews before launch |
-| 🔐 **Security by habit** | Webhook signature checks, idempotency keys, rate limits, CSP / SRI, PII-redacting logs, and audits of inherited codebases |
-| 🔌 **Integration-heavy** | 70+ third-party APIs shipped, from national government services to payment gateways, accounting, marketplaces and messaging |
-| 🔎 **Found in search &amp; AI answers** | SEO, GEO and AEO for 33 brands since 2021: Schema markup, Core Web Vitals and answer-engine optimisation built into the sites I ship |
-| 🚢 **Ship &amp; operate** | AWS, Google Cloud and Cloudflare; Docker, Coolify, cPanel and HestiaCP deploys with backups, health checks and one-command rollback; recovery of attacked servers |
-
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/> <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"/> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/> <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/> <img src="https://img.shields.io/badge/RAG_%26_Agents-7C3AED?style=for-the-badge" alt="RAG and agents"/> <img src="https://img.shields.io/badge/LightGBM_%2B_Optuna-0EA5E9?style=for-the-badge" alt="LightGBM and Optuna"/>
+- 🤖 **With AI as a pair, not an autopilot.** Repositories carry their own specs, subagents and skills, with tests and reviews before anything ships.
+- 🧪 **Tests before trust.** More than 10,000 automated checks across the portfolio, and several review rounds before a launch.
+- 🔐 **Security by habit.** Signed webhooks, idempotency keys, rate limits, strict headers, and audits of the code I inherit.
+- 🔌 **Comfortable with integrations.** 70+ third-party APIs, from national government services to payment gateways and messaging.
+- 🚢 **I ship it and I run it.** Docker, cPanel and HestiaCP deployments with backups, health checks and rollback, plus recovery of attacked servers.
+- 🔎 **Found in search and in AI answers.** SEO, GEO and AEO for 33 brands since 2021.
 
 ## 🧰 Tech Stack &amp; Integrations
 
-<div align="center">
-<img src="https://skillicons.dev/icons?i=php,laravel,wordpress,py,flask,fastapi,ts,js,nodejs,bun,nestjs,nextjs,react,vue&perline=14&theme=light" alt="Languages and frameworks"/><br/>
-<img src="https://skillicons.dev/icons?i=tailwind,flutter,dart,threejs,mysql,postgres,redis,prisma,docker,nginx,linux,githubactions,firebase,cloudflare&perline=14&theme=light" alt="Data, infrastructure and tooling"/>
-</div>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-commits-dark.svg"/>
-  <img width="100%" alt="Commits per main stack: Laravel 3,779 across 21 repos; n8n + Node.js automation 3,644 across 1 repo; Perfex CRM / CodeIgniter 1,918 across 3 repos; WordPress / WooCommerce 1,904 across 39 repos; Native PHP + Vue / JS 1,859 across 10 repos; TypeScript: Next.js, Node, Hono 691 across 8 repos; Python: ML, data, Flask 569 across 6 repos; Flutter / Dart 47 across 2 repos; Other: SQL, Apps Script, email 44 across 4 repos" src="assets/stack-commits-light.svg"/>
-</picture>
-
 <!-- STACK:START -->
+<p><picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/stack-commits-dark.svg"/>
+  <source media="(max-width: 640px)" srcset="assets/m/stack-commits-light.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-commits-dark.svg"/>
+  <img width="100%" alt="Commits per main stack: Laravel 4,081 across 21 repos; n8n + Node.js automation 4,026 across 1 repo; Native PHP + Vue / JS 2,021 across 10 repos; Perfex CRM / CodeIgniter 1,970 across 3 repos; WordPress / WooCommerce 1,913 across 42 repos; JavaScript &amp; TypeScript (Node) 1,281 across 15 repos; Python: AI, ML, data 1,003 across 8 repos; Other: SQL, Apps Script, docs, email 88 across 6 repos; Flutter / Dart 48 across 2 repos" src="assets/stack-commits-light.svg"/>
+</picture></p>
+
+<details>
+<summary><b>🧩 Full skills list</b></summary>
+<br/>
+
 <table>
-<thead><tr>
-<th align="left" width="26%">Main stack</th>
-<th align="right" width="8%">Repos</th>
-<th align="right" width="11%">Commits</th>
-<th align="right" width="9%">Share</th>
-<th align="left" width="46%">Typical projects</th>
-</tr></thead>
-<tbody>
-<tr><td><b>Laravel</b></td><td align="right">21</td><td align="right"><code>3,779</code></td><td align="right">26.1%</td><td>Courier SaaS · ISP ERP · supply-chain SaaS · donation platform · campus suite</td></tr>
-<tr><td><b>n8n + Node.js automation</b></td><td align="right">1</td><td align="right"><code>3,644</code></td><td align="right">25.2%</td><td>AI document automation &amp; ops hub</td></tr>
-<tr><td><b>Perfex CRM / CodeIgniter</b></td><td align="right">3</td><td align="right"><code>1,918</code></td><td align="right">13.3%</td><td>Two government lab ERPs · CRM ↔ FluentCRM sync</td></tr>
-<tr><td><b>WordPress / WooCommerce</b></td><td align="right">39</td><td align="right"><code>1,904</code></td><td align="right">13.2%</td><td>Loyalty store · product-authentication suite · membership automation</td></tr>
-<tr><td><b>Native PHP + Vue / JS</b></td><td align="right">10</td><td align="right"><code>1,859</code></td><td align="right">12.9%</td><td>Talent assessment · lawyer marketplace · sign-language SaaS · estate CMS</td></tr>
-<tr><td><b>TypeScript: Next.js, Node, Hono</b></td><td align="right">8</td><td align="right"><code>691</code></td><td align="right">4.8%</td><td>Civic SuperApp · sports-arena POS backend &amp; admin · mining digital twin</td></tr>
-<tr><td><b>Python: ML, data, Flask</b></td><td align="right">6</td><td align="right"><code>569</code></td><td align="right">3.9%</td><td>AI CV screening · crypto trading engine · RAG tutor · catalogue import</td></tr>
-<tr><td><b>Flutter / Dart</b></td><td align="right">2</td><td align="right"><code>47</code></td><td align="right">0.3%</td><td>Ice-rink member app · venue POS app</td></tr>
-<tr><td><b>Other: SQL, Apps Script, email</b></td><td align="right">4</td><td align="right"><code>44</code></td><td align="right">0.3%</td><td>Contact automation · reporting feeder kit · newsletters</td></tr>
-<tr><td><b>Total</b></td><td align="right"><b>94</b></td><td align="right"><b><code>14,455</code></b></td><td align="right"><b>100%</b></td><td><sub>All 94 project repos</sub></td></tr>
-</tbody>
+<tr><td width="1200" valign="top"><b>🤖 AI &amp; automation</b><br/>Claude API · Claude Code · OpenAI (GPT-4o, Whisper) · Google Gemini · LangChain · RAG · n8n · Ollama</td></tr>
+<tr><td width="1200" valign="top"><b>🧑‍💻 Languages &amp; frameworks</b><br/>TypeScript · JavaScript · Node.js · React · Next.js · Vue.js · NestJS · Hono · Tailwind CSS · Python (FastAPI, Flask) · PHP · Laravel · WordPress / WooCommerce · SQL · REST · GraphQL</td></tr>
+<tr><td width="1200" valign="top"><b>📱 Mobile</b><br/>Flutter · React Native (Expo) · PWA</td></tr>
+<tr><td width="1200" valign="top"><b>☁️ Cloud, DevOps &amp; SRE</b><br/>AWS (EC2, S3, RDS, Route53, CloudFront, IAM, VPC, Lambda) · Google Cloud · Cloudflare · Docker · Kubernetes · Terraform · Ansible · GitHub Actions · Coolify · Linux · Nginx · Datadog · Sentry</td></tr>
+<tr><td width="1200" valign="top"><b>🗄️ Databases</b><br/>PostgreSQL · MySQL · MariaDB Galera · Redis · ChromaDB</td></tr>
+<tr><td width="1200" valign="top"><b>🔌 Integrations</b><br/>Midtrans · Xendit · Stripe · PayNow · QRIS · Xero · Shopify · WhatsApp API · LiveKit · Microsoft Entra ID · PDDikti</td></tr>
+<tr><td width="1200" valign="top"><b>🗺️ GIS, VR &amp; 3D</b><br/>GeoLibre · QGIS · OpenStreetMap · glTF / GLB · Three.js · Unity · Meta Quest</td></tr>
+<tr><td width="1200" valign="top"><b>🔎 SEO, GEO &amp; AEO</b><br/>Technical &amp; on-page SEO · Generative Engine Optimization · Answer Engine Optimization · Schema markup · Core Web Vitals · backlink strategy · Search Console · Analytics · Tag Manager · Ahrefs · Semrush · Screaming Frog</td></tr>
+<tr><td width="1200" valign="top"><b>🧭 Ways of working</b><br/>Agile / Scrum · product ownership · BPMN · automated testing · code review</td></tr>
 </table>
+
+</details>
+
+<details>
+<summary><b>📚 Technologies by number of projects</b></summary>
+<br/>
+
+<p><picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/languages-dark.svg"/>
+  <source media="(max-width: 640px)" srcset="assets/m/languages-light.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"/>
+  <img width="100%" alt="Project repos using each technology: WordPress &amp; WooCommerce 45; MySQL / MariaDB 39; Laravel 22; GitHub Actions CI 18; Tailwind CSS 14; Python 13; Docker 13; React, Next.js &amp; Expo 11; TypeScript 11; PostgreSQL 7; Vue 3 6; Flutter 4" src="assets/languages-light.svg"/>
+</picture></p>
+
+
+</details>
+
 <!-- STACK:END -->
 
-<sub>Each project repo is counted once, under its main stack, so the rows add up to the 14,455 commits in the 94 project repos. The remaining 241 of the 14,696 total come from collaborations and plugin baselines.</sub>
+<details>
+<summary><b>🔌 Integrations shipped</b> <sub>· payments, AI, messaging, government, cloud</sub></summary>
+<br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"/>
-  <img width="100%" alt="Project repos using each technology: WordPress and WooCommerce 42, MySQL or MariaDB 34, Laravel 22, Tailwind CSS 12, Python 11, Docker 10, GitHub Actions 10, Next.js or React 8, TypeScript 8, PostgreSQL 7, Vue 3 6, Flutter 5" src="assets/languages-light.svg"/>
-</picture>
+- 💳 **Payments:** Midtrans, Xendit, Duitku, Tripay, DOKU, Mayar, Stripe, HitPay, PayNow / SGQR, QRIS, bank SNAP virtual accounts
+- 📒 **Commerce &amp; accounting:** WooCommerce, Xero, Shopee Open Platform, OpenPOS, FluentCRM, Paid Memberships Pro, RajaOngkir, Digiflazz
+- 🧠 **AI &amp; speech:** Anthropic Claude, OpenAI, Google Gemini, DeepSeek, Groq, Ollama, LiteLLM, Whisper, Vosk, Azure Speech
+- 💬 **Messaging:** WhatsApp (Qontak, Fonnte), Telegram, Discord, Firebase Cloud Messaging, OneSignal, LiveKit video
+- 🏛️ **Government &amp; education:** PDDikti Neo Feeder, government service reporting, state-treasury revenue reporting, Microsoft Entra ID
+- 🗺️ **Maps &amp; 3D:** OpenStreetMap, CesiumJS, GeoLibre, QGIS, ArcGIS-compatible services, Unity
+- ☁️ **Cloud &amp; ops:** AWS S3, Google Cloud Storage, Cloudflare R2, Google Workspace, Sentry, IndexNow
+- 📈 **Markets:** Binance, Bybit, OKX, KuCoin, Gate.io, MEXC, Indodax, Tokocrypto (via ccxt)
 
-| Area | Integrations shipped |
-|---|---|
-| 💳 **Payments** | Midtrans · Xendit · Duitku · Tripay · DOKU · Mayar · Stripe · HitPay · PayNow / SGQR · QRIS · bank SNAP virtual accounts |
-| 📒 **Commerce &amp; accounting** | WooCommerce · Xero · Shopee Open Platform · OpenPOS · FluentCRM · Paid Memberships Pro · RajaOngkir · Digiflazz |
-| 🧠 **AI &amp; speech** | Anthropic Claude · OpenAI (GPT-4o, Responses API, Whisper) · Google Gemini · DeepSeek · Groq · AssemblyAI · Vosk · Azure Speech |
-| 💬 **Messaging** | WhatsApp (Qontak, Fonnte) · Telegram · Discord · Firebase Cloud Messaging · OneSignal · LiveKit video |
-| 🏛️ **Government &amp; education** | PDDikti Neo Feeder · government service-reporting API · state-treasury revenue reporting · Microsoft Entra ID SSO |
-| ☁️ **Cloud &amp; ops** | AWS S3 · Google Cloud Storage · Cloudflare R2 · Google Workspace APIs · Sentry · IndexNow · Google Indexing API |
-| 📈 **Markets** | Binance · Bybit · OKX · KuCoin · Gate.io · MEXC · Indodax · Tokocrypto (via ccxt) |
+</details>
 
-**🧩 Skills matrix**
+## 🧾 Beyond GitHub
 
-<!-- SKILLS:START -->
+<!-- BEYOND:START -->
+Not everything ships as a commit. By mid-October 2026, 183 of 370 Claude Code sessions had produced something outside GitHub: decks, estimates, guides, compliance studies, server work and content.
+
+<p><picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/beyond-dark.svg"/>
+  <source media="(max-width: 640px)" srcset="assets/m/beyond-light.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/beyond-dark.svg"/>
+  <img width="100%" alt="Sessions per deliverable type: Docs, guides &amp; training 62; Analysis, estimation &amp; QA 46; Infrastructure &amp; incidents 34; Data operations &amp; support 20; Marketing &amp; content ops 18; Strategy, proposals &amp; decks 16; Government &amp; regulatory 15" src="assets/beyond-light.svg"/>
+</picture></p>
+
+<details>
+<summary><b>What that work looked like</b></summary>
+<br/>
+
 <table>
-<thead><tr>
-<th align="left" width="24%">Skill area</th>
-<th align="left" width="76%">Tools &amp; techniques</th>
-</tr></thead>
-<tbody>
-<tr><td valign="top"><b>🤖 AI &amp; automation</b></td><td>Claude API · Claude Code · OpenAI (GPT-4o, Whisper) · Google Gemini · LangChain · RAG · n8n · Ollama</td></tr>
-<tr><td valign="top"><b>🧑‍💻 Languages &amp; frameworks</b></td><td>TypeScript · JavaScript · Node.js · React · Next.js · Vue.js · NestJS · Hono · Tailwind CSS · Python (FastAPI, Flask) · PHP · Laravel · WordPress / WooCommerce · SQL · REST · GraphQL</td></tr>
-<tr><td valign="top"><b>📱 Mobile</b></td><td>Flutter · React Native (Expo) · PWA</td></tr>
-<tr><td valign="top"><b>☁️ Cloud, DevOps &amp; SRE</b></td><td>AWS (EC2, S3, RDS, Route53, CloudFront, IAM, VPC, Lambda) · Google Cloud · Cloudflare · Docker · Kubernetes · Terraform · Ansible · GitHub Actions · Coolify · Linux · Nginx · Datadog · Sentry</td></tr>
-<tr><td valign="top"><b>🗄️ Databases</b></td><td>PostgreSQL · MySQL · MariaDB Galera · Redis · ChromaDB</td></tr>
-<tr><td valign="top"><b>🔌 Integrations</b></td><td>Midtrans · Xendit · Stripe · PayNow · QRIS · Xero · Shopify · WhatsApp API · LiveKit · Microsoft Entra ID · PDDikti</td></tr>
-<tr><td valign="top"><b>🗺️ GIS, VR &amp; 3D</b></td><td>GeoLibre · QGIS · OpenStreetMap · glTF / GLB · Three.js · Unity · Meta Quest</td></tr>
-<tr><td valign="top"><b>🔎 SEO, GEO &amp; AEO</b></td><td>Technical &amp; on-page SEO · Generative Engine Optimization · Answer Engine Optimization · Schema markup · Core Web Vitals · backlink strategy · Search Console · Analytics · Tag Manager · Ahrefs · Semrush · Screaming Frog</td></tr>
-<tr><td valign="top"><b>🧭 Ways of working</b></td><td>Agile / Scrum · product ownership · BPMN · automated testing · code review</td></tr>
-</tbody>
+<tr><td width="1200" valign="top"><b>📘 Documentation, guides &amp; training</b> <sub>· 62 sessions</sub><br/>Docs that let clients run what was built on their own.<br/><sub>Work-order user guide (PDF) · client hand-over &amp; finalisation guides · system flows per user role · RBAC, ERD &amp; API references · module tutorials &amp; case studies · software-engineering course deck (28 slides)</sub></td></tr>
+<tr><td width="1200" valign="top"><b>🧮 Analysis, estimation &amp; QA</b> <sub>· 46 sessions</sub><br/>Sizing, auditing and checking work before and after it is built.<br/><sub>Man-day estimates for a 5-codebase POS ecosystem · QA / PM reports per module · repository audits &amp; development reports · billing, pro-rate &amp; commission flow analysis for an ISP ERP · Flutter app test checklist · developer skill review</sub></td></tr>
+<tr><td width="1200" valign="top"><b>🖥️ Infrastructure, hosting &amp; incident response</b> <sub>· 34 sessions</sub><br/>Keeping production up on whatever hosting the client runs.<br/><sub>IPsec VPN gateway on a hosting panel · MariaDB / Galera dump errors · SMTP delivery on shared hosting · manual git deploys &amp; server-log forensics · SSO group mapping (Authentik) · local-AI / GPU tuning · white-label domain roll-outs</sub></td></tr>
+<tr><td width="1200" valign="top"><b>🗃️ Data operations &amp; support</b> <sub>· 20 sessions</sub><br/>Moving, cleaning and reconciling the data that systems depend on.<br/><sub>Bulk product imports (3,000+ rows) · lead CSV &amp; SQL client imports into an ERP · student-data reconciliation &amp; duplicate-ID fixes · applicant exports &amp; masterlist syncs · recruitment screening sheet</sub></td></tr>
+<tr><td width="1200" valign="top"><b>📣 Marketing, content &amp; growth ops</b> <sub>· 18 sessions</sub><br/>Helping brands reach people, not only shipping features.<br/><sub>Social-media plans for three brands · writer roster for article production · newsletter &amp; CRM email templates · SEO + generative-engine (GEO) optimisation · event &amp; contact sheets for a members' club</sub></td></tr>
+<tr><td width="1200" valign="top"><b>📊 Strategy, proposals &amp; pitch decks</b> <sub>· 16 sessions · 8 designs</sub><br/>Turning a goal into a plan people can approve: research, proposals, roadmaps and budgets.<br/><sub>CEO pitch from a portfolio review · VR safety-training proposal &amp; internal deck · company-profile presentations · budget plan (RAB) + function audit for a civic super-app · PRD for an admissions email system · AI-companion &amp; agency pitch decks (46 slides each)</sub></td></tr>
+<tr><td width="1200" valign="top"><b>⚖️ Government &amp; regulatory know-how</b> <sub>· 15 sessions</sub><br/>Making systems fit Indonesian rules and state platforms.<br/><sub>LKPP / INAPROC procurement flows · electronic-system operator (PSE) registration · SIPPT &amp; BIOS government APIs · PDDIKTI reporting reconciliation · tax formats in finance reports &amp; e-procurement · scholarship tuition (UKT) rules · retail price-ceiling (HET) rules</sub></td></tr>
+<tr><td width="1200" valign="top"><b>🔎 SEO, GEO &amp; AEO</b> <sub>· 33 brands</sub><br/>Getting client sites found in search engines and cited in AI-generated answers.<br/><sub>Monthly SEO, GEO &amp; AEO reports since 2021 · keyword research, backlinks &amp; technical audits · Schema, AEO &amp; GEO landing pages · organic traffic up 30–60% for top clients · retail, F&amp;B, legal, logistics, manufacturing and health brands in Indonesia, Australia and Belgium</sub></td></tr>
+<tr><td width="1200" valign="top"><b>🎨 Brand, design &amp; event collateral</b> <sub>· 15 designs</sub><br/>Visuals for clients, hiring campaigns and live events.<br/><sub>Hiring posters &amp; social posts for engineering roles · event-venue signage: welcome, zoning &amp; activity boards · company profiles &amp; business cards · product presentation for an online store</sub></td></tr>
 </table>
-<!-- SKILLS:END -->
+
+</details>
+
+<!-- BEYOND:END -->
 
 ## 🎓 Education, Certifications &amp; Leadership
 
 <!-- EDUCATION:START -->
-<table>
-<thead><tr>
-<th align="left" width="34%">Degree</th>
-<th align="left" width="30%">Field</th>
-<th align="left" width="24%">School</th>
-<th align="right" width="12%">Years</th>
-</tr></thead>
-<tbody>
-<tr><td><b>Master of Engineering (M.T.)</b></td><td>Digital Media Technology &amp; Game</td><td>Institut Teknologi Bandung</td><td align="right"><sub>2015–2018</sub></td></tr>
-<tr><td><b>Diploma IV, S.S.T. (Bachelor's equivalent)</b></td><td>Computer Network Engineering</td><td>Institut Teknologi Bandung</td><td align="right"><sub>2013–2015</sub></td></tr>
-<tr><td><b>Diploma III</b></td><td>Informatics Management</td><td>Telkom University</td><td align="right"><sub>2010–2013</sub></td></tr>
-</tbody>
-</table>
+- **Master of Engineering (M.T.)**, Digital Media Technology &amp; Game, Institut Teknologi Bandung <sub>(2015–2018)</sub>
+- **Diploma IV, S.S.T. (Bachelor's equivalent)**, Computer Network Engineering, Institut Teknologi Bandung <sub>(2013–2015)</sub>
+- **Diploma III**, Informatics Management, Telkom University <sub>(2010–2013)</sub>
+- 🏅 **IT Compartment Head**, ARDIN Indonesia, West Java chapter: IT systems, infrastructure and member data <sub>(current)</sub>
+- 🏅 **Speaker**, SEO Masterclass, Mezink Academy: Search engine optimisation masterclass <sub>(2022)</sub>
+- 🗣️ **Languages:** Indonesian (Native), English (Professional · TOEFL ITP 587)
+
+<details>
+<summary><b>📜 10 certifications</b></summary>
+<br/>
 
 <table>
-<thead><tr>
-<th align="left" width="22%">Certifications</th>
-<th align="left" width="78%">Credential · year</th>
-</tr></thead>
-<tbody>
-<tr><td valign="top"><b>Cloud &amp; security</b></td><td><code>CompTIA&nbsp;Cloud&nbsp;Essentials&nbsp;·&nbsp;2016</code> <code>ISO&nbsp;27001:2013&nbsp;Internal&nbsp;Auditing&nbsp;·&nbsp;2016</code> <code>IT&nbsp;Service&nbsp;Management&nbsp;(Quint)&nbsp;·&nbsp;2016</code> <code>Web&nbsp;Penetration&nbsp;Testing&nbsp;&amp;&nbsp;Bug&nbsp;Bounty&nbsp;·&nbsp;2018</code> <code>DevOps&nbsp;Foundations:&nbsp;DevSecOps&nbsp;·&nbsp;2022</code></td></tr>
-<tr><td valign="top"><b>Agile &amp; product</b></td><td><code>Agile&nbsp;Scrum&nbsp;Fundamentals&nbsp;·&nbsp;2019</code> <code>BPMN&nbsp;Foundations&nbsp;·&nbsp;2019</code> <code>Jira&nbsp;Foundations&nbsp;·&nbsp;2020</code> <code>Product&nbsp;Management&nbsp;Bootcamp&nbsp;(MySkill)&nbsp;·&nbsp;2024</code></td></tr>
-<tr><td valign="top"><b>AI</b></td><td><code>AI&nbsp;tools&nbsp;training:&nbsp;Claude&nbsp;Code,&nbsp;Gemini,&nbsp;NotebookLM&nbsp;(Credify&nbsp;Academy)</code></td></tr>
-</tbody>
+<tr><td width="1200" valign="top"><b>Cloud &amp; security</b><br/>CompTIA Cloud Essentials <sub>2016</sub> · ISO 27001:2013 Internal Auditing <sub>2016</sub> · IT Service Management (Quint) <sub>2016</sub> · Web Penetration Testing &amp; Bug Bounty <sub>2018</sub> · DevOps Foundations: DevSecOps <sub>2022</sub></td></tr>
+<tr><td width="1200" valign="top"><b>Agile &amp; product</b><br/>Agile Scrum Fundamentals <sub>2019</sub> · BPMN Foundations <sub>2019</sub> · Jira Foundations <sub>2020</sub> · Product Management Bootcamp (MySkill) <sub>2024</sub></td></tr>
+<tr><td width="1200" valign="top"><b>AI</b><br/>AI tools training: Claude Code, Gemini, NotebookLM (Credify Academy)</td></tr>
 </table>
 
-| | |
-|---|---|
-| 🏅 **IT Compartment Head** · ARDIN Indonesia, West Java chapter | IT systems, infrastructure and member data · current |
-| 🏅 **Speaker** · SEO Masterclass, Mezink Academy | Search engine optimisation masterclass · 2022 |
-| 🗣️ **Languages** | Indonesian (Native) · English (Professional · TOEFL ITP 587) |
+</details>
+
 <!-- EDUCATION:END -->
-
-> 💬 *“Talk is cheap. Show me the code.”* — **Linus Torvalds**
 
 ## 📫 Contact
 
-<a href="https://www.linkedin.com/in/auliamuslim/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="mailto:auliamuslim@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a> <a href="https://newtype.co.id"><img src="https://img.shields.io/badge/newtype.co.id-E70011?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a> <img src="https://img.shields.io/badge/Indonesia-FFFFFF?style=for-the-badge&labelColor=E70011&label=%F0%9F%87%AE%F0%9F%87%A9" alt="Indonesia"/>
+Tell me what you're building, or what keeps breaking.
 
+**[auliamuslim@gmail.com](mailto:auliamuslim@gmail.com)** · [LinkedIn](https://www.linkedin.com/in/auliamuslim/) · [newtype.co.id](https://newtype.co.id)
 
 <!-- AI-PROFILE:START -->
 <details>
@@ -939,18 +856,18 @@ linkedin: https://www.linkedin.com/in/auliamuslim/
 email: auliamuslim@gmail.com
 on_github_since: 2013
 open_to: Senior full stack, SRE or AI automation roles · remote or hybrid
-updated: 2026-11-03
+updated: 2026-12-23
 stats:
-  repositories: 110
-  project_repos: 94
-  live_systems: 65
-  commits_total: 14696
-  commits_ai_paired_pct: 70
-  repos_with_ai_pairing: 78
-  active_days: 424
+  repositories: 127
+  project_repos: 108
+  live_systems: 68
+  commits_total: 17063
+  commits_ai_paired_pct: 67
+  repos_with_ai_pairing: 88
+  active_days: 471
   window_since: 2025-12-01
-  window_commits: 13845
-  window_active_days: 288
+  window_commits: 16212
+  window_active_days: 335
   window_longest_streak_days: 34
 focus:
   - "Government & enterprise ERP / CRM"
@@ -964,44 +881,44 @@ focus:
   - "GIS, VR & 3D"
 domains:
   - name: "Government, ERP & Enterprise Ops"
-    repos: 9
-    live: 5
-    commits: 3029
+    repos: 10
+    live: 6
+    commits: 3275
     purpose: "Back-office systems that run operations: work orders, billing, HR, fleet and procurement"
   - name: "Higher-Education & EdTech"
-    repos: 9
+    repos: 10
     live: 6
-    commits: 886
+    commits: 1002
     purpose: "The student lifecycle, digitised: admission, academics, finance, exams and learning"
   - name: "AI, ML & Automation"
-    repos: 8
+    repos: 10
     live: 5
-    commits: 4226
+    commits: 5042
     purpose: "LLMs, agents and machine learning put to work on real operations"
   - name: "Talent Assessment & Recruitment"
     repos: 4
     live: 2
-    commits: 913
+    commits: 1071
     purpose: "Measuring, ranking and developing people with AI-assisted assessment"
   - name: "Industry Platforms & SaaS"
-    repos: 10
-    live: 5
-    commits: 1889
+    repos: 13
+    live: 6
+    commits: 2348
     purpose: "Vertical products for legal, health, civic, social impact, accessibility and gaming"
   - name: "Logistics & Shipping"
     repos: 8
     live: 5
-    commits: 1405
+    commits: 1423
     purpose: "Moving parcels: courier SaaS, live tracking and shipping-rate engines"
   - name: "E-Commerce & WooCommerce"
-    repos: 17
+    repos: 19
     live: 14
-    commits: 1104
+    commits: 1211
     purpose: "Selling more: loyalty, catalogues, checkout and storefront engineering"
   - name: "Payments, Accounting & POS"
-    repos: 14
+    repos: 16
     live: 11
-    commits: 329
+    commits: 376
     purpose: "Collecting money and keeping the books: gateways, accounting sync and point of sale"
   - name: "Membership, Events & Email"
     repos: 8
@@ -1009,20 +926,20 @@ domains:
     commits: 489
     purpose: "Growing and retaining audiences: memberships, events and newsletters"
   - name: "Corporate Web, CMS & WordPress Tooling"
-    repos: 7
-    live: 6
-    commits: 185
+    repos: 10
+    live: 7
+    commits: 194
     purpose: "Publishing and protecting: corporate sites, custom CMS and WordPress tooling"
 main_stacks:
-  - {stack: "Laravel", repos: 21, commits: 3779}
-  - {stack: "n8n + Node.js automation", repos: 1, commits: 3644}
-  - {stack: "Perfex CRM / CodeIgniter", repos: 3, commits: 1918}
-  - {stack: "WordPress / WooCommerce", repos: 39, commits: 1904}
-  - {stack: "Native PHP + Vue / JS", repos: 10, commits: 1859}
-  - {stack: "TypeScript: Next.js, Node, Hono", repos: 8, commits: 691}
-  - {stack: "Python: ML, data, Flask", repos: 6, commits: 569}
-  - {stack: "Flutter / Dart", repos: 2, commits: 47}
-  - {stack: "Other: SQL, Apps Script, email", repos: 4, commits: 44}
+  - {stack: "Laravel", repos: 21, commits: 4081}
+  - {stack: "n8n + Node.js automation", repos: 1, commits: 4026}
+  - {stack: "Native PHP + Vue / JS", repos: 10, commits: 2021}
+  - {stack: "Perfex CRM / CodeIgniter", repos: 3, commits: 1970}
+  - {stack: "WordPress / WooCommerce", repos: 42, commits: 1913}
+  - {stack: "JavaScript & TypeScript (Node)", repos: 15, commits: 1281}
+  - {stack: "Python: AI, ML, data", repos: 8, commits: 1003}
+  - {stack: "Other: SQL, Apps Script, docs, email", repos: 6, commits: 88}
+  - {stack: "Flutter / Dart", repos: 2, commits: 48}
 career:
   headline: "Senior Full Stack & AI Automation Engineer"
   location: "Bandung, Indonesia"
@@ -1088,19 +1005,24 @@ beyond_github:
     - {name: "SEO, GEO & AEO", brands: 33, lives_in: "Search Console · Analytics · Ahrefs"}
     - {name: "Brand, design & event collateral", designs: 15, lives_in: "Canva"}
 spotlight:
-  - {name: "HORUS", what: "Self-hosted, hardened and white-labelled 3D OSINT war-room globe (built on MIT-licensed OSIRIS) inside an AI operations hub", commits: 38, period: "2026-07..2026-10"}
-  - {name: "Juno 3D GIS", what: "Map area to glTF 3D model; GeoLibre, QGIS, Unity, npm/CLI, CesiumJS and WordPress front ends", version: "5.21", releases: 173, commits: 335, test_suites: "150+"}
+  - {name: "HORUS", what: "Self-hosted, hardened and white-labelled 3D OSINT war-room globe (built on MIT-licensed OSIRIS) inside an AI operations hub", period: "2026-07..2026-12"}
+  - {name: "Juno 3D GIS", what: "Map area to glTF 3D model; GeoLibre, QGIS, Unity, npm/CLI, CesiumJS and WordPress front ends", version: "6.21", releases: 279, test_suites: 260}
+  - {name: "AI roleplay trainer", what: "Voice conversation practice with lip-synced 3D avatars, coaching reports and a tested knowledge base", version: "1.143", automated_tests: 967}
 featured_work:
-  - "HORUS · 3D war room"
+  - "AI roleplay trainer"
   - "Juno 3D GIS · real map data"
   - "Juno 3D GIS · street detail"
-  - "Juno 3D GIS · on a CesiumJS globe"
-  - "Juno 3D GIS · clay look"
-  - "Juno 3D GIS · straight from WordPress"
-  - "Civic organisation SuperApp"
+  - "AI operations hub · knowledge graph"
+  - "Consulting platform · project room"
+  - "Restaurant POS"
+  - "Digital-product store"
+  - "Built for the phone first"
+  - "Roleplay trainer · avatars"
+  - "Roleplay trainer · progress"
   - "Courier & parcel SaaS"
-  - "Courier SaaS · tracking widget"
-  - "University academic system"
+  - "Civic SuperApp · overview"
+  - "Juno 3D GIS · on a globe"
+  - "Juno 3D GIS · clay look"
 ai_in_products:
   - "RAG learning assistant"
   - "GPT-4o assessment reports"
@@ -1110,17 +1032,18 @@ ai_in_products:
   - "Speech-to-sign-language"
   - "VR training assistant (Meta Quest + Claude)"
   - "Map area → 3D GLB (Juno 3D GIS)"
+  - "Voice roleplay with 3D avatars and coaching reports"
 top_projects_since_dec_2025:
-  - {name: "AI document automation & ops hub", domain: "AI & automation", commits: 3644}
-  - {name: "Government testing-lab ERP / CRM", domain: "Gov & ERP", commits: 1838}
-  - {name: "Multi-tenant courier & parcel SaaS", domain: "Logistics", commits: 1247}
-  - {name: "Enterprise talent discovery platform", domain: "Talent", commits: 633}
-  - {name: "ISP modular ERP", domain: "Gov & ERP", commits: 628}
-  - {name: "Civic organisation SuperApp", domain: "SaaS platforms", commits: 557}
+  - {name: "AI document automation & ops hub", domain: "AI & automation", commits: 4026}
+  - {name: "Government testing-lab ERP / CRM", domain: "Gov & ERP", commits: 1890}
+  - {name: "Multi-tenant courier & parcel SaaS", domain: "Logistics", commits: 1265}
+  - {name: "ISP modular ERP", domain: "Gov & ERP", commits: 803}
+  - {name: "Enterprise talent discovery platform", domain: "Talent", commits: 791}
+  - {name: "Civic organisation SuperApp", domain: "SaaS platforms", commits: 659}
   - {name: "Food supply-chain governance SaaS", domain: "Gov & ERP", commits: 463}
-  - {name: "Donation & social-foundation platform", domain: "SaaS platforms", commits: 439}
-  - {name: "Lawyer-on-demand marketplace", domain: "SaaS platforms", commits: 424}
-  - {name: "University admissions + finance suite", domain: "Higher-ed", commits: 414}
+  - {name: "Donation & social-foundation platform", domain: "SaaS platforms", commits: 447}
+  - {name: "Admissions + finance + academic monorepo", domain: "Higher-ed", commits: 440}
+  - {name: "Lawyer-on-demand marketplace", domain: "SaaS platforms", commits: 428}
 note: "Client names are withheld; most work is private client work under NDA."
 ```
 
