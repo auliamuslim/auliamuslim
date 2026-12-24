@@ -963,8 +963,8 @@ def readme_ai_profile(catalog):
         out.append(f"    - {{name: {q(b['title'])}, {vol}, lives_in: {q(b['lives_in'])}}}")
     out.append("spotlight:")
     out += ['  - {name: "HORUS", what: "Self-hosted, hardened and white-labelled 3D OSINT war-room globe (built on MIT-licensed OSIRIS) inside an AI operations hub", period: "2026-07..2026-12"}',
-            '  - {name: "Juno 3D GIS", what: "Map area to glTF 3D model; GeoLibre, QGIS, Unity, npm/CLI, CesiumJS and WordPress front ends", version: "6.21", releases: 279, test_suites: 260}',
-            '  - {name: "AI roleplay trainer", what: "Voice conversation practice with lip-synced 3D avatars, coaching reports and a tested knowledge base", version: "1.143", automated_tests: 967}']
+            '  - {name: "Juno 3D GIS", what: "Map area to glTF 3D model; GeoLibre, QGIS, Unity, npm/CLI, CesiumJS and WordPress front ends", version: "6.29", releases: 289, test_suites: 272}',
+            '  - {name: "AI roleplay trainer", what: "Voice conversation practice with lip-synced 3D avatars, coaching reports and a tested knowledge base", version: "1.145", automated_tests: 1442}']
     out.append("featured_work:")
     out += [f"  - {q(tile['title'])}" for tile in GALLERY["tiles"]]
     out.append("ai_in_products:")

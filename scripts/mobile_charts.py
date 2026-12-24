@@ -221,7 +221,7 @@ def build(base):
         return svg(y0 + 7 * rh, "\n".join(out), t, "When I ship")
 
     def horus(t, mode):
-        out, y = head(t, "HORUS: how it fits together", "Architecture sketch. The live system sits behind an admin login.")
+        out, y = head(t, "HORUS: how it fits together", "Architecture sketch. The real screens are confidential.")
         steps = [("1 · Browser", "An analyst opens the war room inside the hub", t["muted"]),
                  ("2 · Hub gateway", "Login and role check, allow-listed API routes only", t["s1"]),
                  ("3 · HORUS app", "3D globe on open-source OSIRIS (MIT), white-labelled", t["s1"]),
