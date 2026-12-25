@@ -58,7 +58,7 @@
 <circle cx="136.1" cy="214" r="3.5" fill="#F2545B"/>
 <circle cx="164.9" cy="214" r="7.4" fill="#F2545B"/>
 <circle cx="193.8" cy="214" r="11.2" fill="#F2545B"/>
-<circle cx="222.6" cy="214" r="10.8" fill="#F2545B"/>
+<circle cx="222.6" cy="214" r="10.9" fill="#F2545B"/>
 <circle cx="251.4" cy="214" r="11.4" fill="#F2545B"/>
 <circle cx="280.2" cy="214" r="11.1" fill="#F2545B"/>
 <circle cx="309.1" cy="214" r="8.1" fill="#F2545B"/>
@@ -68,11 +68,11 @@
 <text x="52" y="249" font-size="13" class="m" text-anchor="end">Fri</text>
 <line x1="64" x2="410" y1="244" y2="244" stroke="#21262d"/>
 <circle cx="78.4" cy="244" r="3.8" fill="#F2545B"/>
-<circle cx="107.2" cy="244" r="2.7" fill="#F2545B"/>
-<circle cx="136.1" cy="244" r="3.0" fill="#F2545B"/>
+<circle cx="107.2" cy="244" r="3.3" fill="#F2545B"/>
+<circle cx="136.1" cy="244" r="3.7" fill="#F2545B"/>
 <circle cx="164.9" cy="244" r="6.9" fill="#F2545B"/>
-<circle cx="193.8" cy="244" r="9.3" fill="#F2545B"/>
-<circle cx="222.6" cy="244" r="9.7" fill="#F2545B"/>
+<circle cx="193.8" cy="244" r="9.5" fill="#F2545B"/>
+<circle cx="222.6" cy="244" r="10.4" fill="#F2545B"/>
 <circle cx="251.4" cy="244" r="8.9" fill="#F2545B"/>
 <circle cx="280.2" cy="244" r="10.9" fill="#F2545B"/>
 <circle cx="309.1" cy="244" r="8.2" fill="#F2545B"/>

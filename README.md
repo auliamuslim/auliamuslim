@@ -1,7 +1,7 @@
 <!-- HERO:START -->
 <picture>
   <source media="(max-width: 640px)" srcset="assets/m/hero.svg"/>
-  <img width="100%" alt="Aulia Muslim Hidayatullah, Senior Full Stack &amp; AI Automation Engineer, Bandung, Indonesia. 15+ years, 127 repositories, 108 projects, 68 live, 17,086 commits" src="assets/hero.svg"/>
+  <img width="100%" alt="Aulia Muslim Hidayatullah, Senior Full Stack &amp; AI Automation Engineer, Bandung, Indonesia. 15+ years, 127 repositories, 108 projects, 68 live, 17,197 commits" src="assets/hero.svg"/>
 </picture>
 <!-- HERO:END -->
 
@@ -20,7 +20,7 @@ and 3D tools that turn a map into a model.
 - **Background:** 15+ years of shipping, M.T. from Institut Teknologi Bandung
 - **Clients in:** Indonesia, Singapore, Australia and Belgium
 - **Daily tools:** Laravel, TypeScript and Node, React and Vue, Python, n8n, WordPress, Docker
-- **How I work:** 67% of my 17,086 commits were written together with Claude Code, with tests and reviews before anything ships
+- **How I work:** 67% of my 17,197 commits were written together with Claude Code, with tests and reviews before anything ships
 - **Open to:** senior full stack, SRE or AI automation roles, remote or hybrid
 
 <sub>🔒 Most of this is private client work under NDA, so client names are left out. <a href="mailto:auliamuslim@gmail.com">Ask me</a> and I'll walk you through any of it.</sub>
@@ -62,13 +62,13 @@ Hard conversations are easier the second time. This web app lets a nurse, a supe
 - **Answers you can check.** Its knowledge base passes a guardrail and an evaluation gate before anything is published, and replies carry their sources.
 - **Built to run a business.** Company accounts, credits, payments, verifiable certificates, two-step login and privacy consent.
 
-<sub>v1.145 · Python, FastAPI, Three.js, LiteLLM, Whisper · 1,400+ automated tests</sub>
+<sub>v1.147 · Python, FastAPI, Three.js, LiteLLM, Whisper · 1,400+ automated tests</sub>
 
 ### 🗺️ Juno 3D GIS
 
 Pick a place on the map, and get a 3D model you can open in Blender, Unity or QGIS. Every building, road, tree and body of water is its own object with its own data.
 
-- **289 releases since August**, now at v6.29 in its own repository.
+- **297 releases since August**, now at v6.37 in its own repository.
 - **One engine, seven ways in:** GeoLibre, QGIS, Unity, an npm library and CLI, CesiumJS, WordPress, and a sync server.
 - **Honest about the data.** OpenStreetMap rarely records building heights in Indonesia, so Juno tells you which heights were measured and which were estimated.
 - **Tested like a product**, with 270+ test suites and visual-regression checks.
@@ -102,21 +102,21 @@ A live 3D globe for situational awareness: flights, cables, public cameras, and 
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/stats-dark.svg"/>
   <source media="(max-width: 640px)" srcset="assets/m/stats-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"/>
-  <img width="100%" alt="127 repositories, 17,086 commits, 472 active days, 68 systems in production, 67% of commits paired with Claude Code" src="assets/stats-light.svg"/>
+  <img width="100%" alt="127 repositories, 17,197 commits, 473 active days, 68 systems in production, 67% of commits paired with Claude Code" src="assets/stats-light.svg"/>
 </picture></p>
 
 <p><picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/now-shipping-dark.svg"/>
   <source media="(max-width: 640px)" srcset="assets/m/now-shipping-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="assets/now-shipping-dark.svg"/>
-  <img width="100%" alt="Now shipping, last 30 days: 1,354 commits. Busiest: AI document automation &amp; ops hub 283; AI roleplay trainer with 3D avatars 273; Sustainability consulting platform 221; Enterprise talent discovery platform 129" src="assets/now-shipping-light.svg"/>
+  <img width="100%" alt="Now shipping, last 30 days: 1,380 commits. Busiest: AI roleplay trainer with 3D avatars 275; AI document automation &amp; ops hub 247; Sustainability consulting platform 223; Auto-parts catalogue app 114" src="assets/now-shipping-light.svg"/>
 </picture></p>
 
 <p><picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/impact-dark.svg"/>
   <source media="(max-width: 640px)" srcset="assets/m/impact-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="assets/impact-dark.svg"/>
-  <img width="100%" alt="Impact highlights: 233 workflow nodes (in one AI automation hub); 81 gov API endpoints (wired into a state-lab ERP); 6 campus systems (linked by OAuth2 &amp; one DB cluster); 10k+ automated checks (tests across the portfolio); 70+ third-party APIs (payments, gov, AI, messaging); 15+ AI-powered products (RAG, agents, LLM reports, ML); 289 Juno 3D releases (since August 2026); 1,000+ CVs screened (with an AI recruitment pipeline)" src="assets/impact-light.svg"/>
+  <img width="100%" alt="Impact highlights: 233 workflow nodes (in one AI automation hub); 81 gov API endpoints (wired into a state-lab ERP); 6 campus systems (linked by OAuth2 &amp; one DB cluster); 10k+ automated checks (tests across the portfolio); 70+ third-party APIs (payments, gov, AI, messaging); 15+ AI-powered products (RAG, agents, LLM reports, ML); 297 Juno 3D releases (since August 2026); 1,000+ CVs screened (with an AI recruitment pipeline)" src="assets/impact-light.svg"/>
 </picture></p>
 
 <!-- GLANCE:END -->
@@ -179,11 +179,11 @@ A live 3D globe for situational awareness: flights, cables, public cameras, and 
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/universe-dark.svg"/>
   <source media="(max-width: 640px)" srcset="assets/m/universe-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="assets/universe-dark.svg"/>
-  <img width="100%" alt="Projects by domain, sized by commits: AI, ML &amp; Automation 5,050; Government, ERP &amp; Enterprise Ops 3,278; Industry Platforms &amp; SaaS 2,356; Logistics &amp; Shipping 1,423; E-Commerce &amp; WooCommerce 1,211; Talent Assessment &amp; Recruitment 1,075; Higher-Education &amp; EdTech 1,002; Membership, Events &amp; Email 489; Payments, Accounting &amp; POS 376; Corporate Web, CMS &amp; WordPress Tooling 194" src="assets/universe-light.svg"/>
+  <img width="100%" alt="Projects by domain, sized by commits: AI, ML &amp; Automation 5,072; Government, ERP &amp; Enterprise Ops 3,285; Industry Platforms &amp; SaaS 2,407; Logistics &amp; Shipping 1,423; E-Commerce &amp; WooCommerce 1,239; Talent Assessment &amp; Recruitment 1,075; Higher-Education &amp; EdTech 1,005; Membership, Events &amp; Email 489; Payments, Accounting &amp; POS 376; Corporate Web, CMS &amp; WordPress Tooling 194" src="assets/universe-light.svg"/>
 </picture></p>
 
 <details>
-<summary><b>🏛️ Government, ERP &amp; Enterprise Ops</b> <sub>· 10 repos · 6 live · 3,278 commits</sub></summary>
+<summary><b>🏛️ Government, ERP &amp; Enterprise Ops</b> <sub>· 10 repos · 6 live · 3,285 commits</sub></summary>
 <br/>
 
 Back-office systems that run operations: work orders, billing, HR, fleet and procurement.
@@ -204,7 +204,7 @@ Back-office systems that run operations: work orders, billing, HR, fleet and pro
 </details>
 
 <details>
-<summary><b>🎓 Higher-Education &amp; EdTech</b> <sub>· 10 repos · 6 live · 1,002 commits</sub></summary>
+<summary><b>🎓 Higher-Education &amp; EdTech</b> <sub>· 10 repos · 6 live · 1,005 commits</sub></summary>
 <br/>
 
 The student lifecycle, digitised: admission, academics, finance, exams and learning.
@@ -225,7 +225,7 @@ The student lifecycle, digitised: admission, academics, finance, exams and learn
 </details>
 
 <details>
-<summary><b>🤖 AI, ML &amp; Automation</b> <sub>· 10 repos · 5 live · 5,050 commits</sub></summary>
+<summary><b>🤖 AI, ML &amp; Automation</b> <sub>· 10 repos · 5 live · 5,072 commits</sub></summary>
 <br/>
 
 LLMs, agents and machine learning put to work on real operations.
@@ -233,7 +233,7 @@ LLMs, agents and machine learning put to work on real operations.
 <table>
 <tr><td width="1200" valign="top"><b>AI document automation &amp; ops hub</b> 🟢 <sub>live</sub><br/>Turns meetings, recordings and chat commands into finished documents.<br/><sub>233-node n8n flow · 19 Discord commands · HORUS war room · 9,600+ checks</sub><br/><code>n8n</code> <code>Node.js</code> <code>Claude</code> <code>Gemini</code></td></tr>
 <tr><td width="1200" valign="top"><b>AI roleplay trainer with 3D avatars</b> ⚪ <sub>delivered</sub><br/>Lets staff rehearse hard conversations with a talking virtual human.<br/><sub>Voice in, lip-synced avatar out · coaching reports · knowledge base with evals · 1,400+ tests</sub><br/><code>Python</code> <code>FastAPI</code> <code>Three.js</code> <code>LiteLLM</code></td></tr>
-<tr><td width="1200" valign="top"><b>Algorithmic crypto trading engine</b> 🟢 <sub>live</sub><br/>Trades crypto automatically under strict risk limits.<br/><sub>DCA, grid &amp; formula strategies · LightGBM filter · 8+ exchanges · ~1,000 tests</sub><br/><code>Python</code> <code>ccxt</code> <code>LightGBM</code> <code>Optuna</code></td></tr>
+<tr><td width="1200" valign="top"><b>Algorithmic crypto trading engine</b> 🟢 <sub>live</sub><br/>Trades crypto automatically under strict risk limits.<br/><sub>DCA, grid &amp; formula strategies · LightGBM filter · 8+ exchanges · 1,000+ tests</sub><br/><code>Python</code> <code>ccxt</code> <code>LightGBM</code> <code>Optuna</code></td></tr>
 <tr><td width="1200" valign="top"><b>AI incident-response platform</b> ⚪ <sub>delivered</sub><br/>Triages production incidents for a microservice fleet.<br/><sub>Claude incident-commander agent · log triage with redaction · n8n war rooms</sub><br/><code>NestJS</code> <code>Next.js</code> <code>Prisma</code> <code>n8n</code></td></tr>
 <tr><td width="1200" valign="top"><b>RAG learning assistant</b> 🟢 <sub>live</sub><br/>Answers students' questions from the campus knowledge base.<br/><sub>OpenAI + ChromaDB retrieval · per-user memory · one-tag embed widget</sub><br/><code>Flask</code> <code>LangChain</code> <code>ChromaDB</code></td></tr>
 <tr><td width="1200" valign="top"><b>AI competency recommender</b> 🟢 <sub>live</sub><br/>Generates personal development plans per competency and level.<br/><sub>GPT plans streamed over SSE · response caching · rate limiting</sub><br/><code>PHP&nbsp;8.1</code> <code>OpenAI</code></td></tr>
@@ -261,7 +261,7 @@ Measuring, ranking and developing people with AI-assisted assessment.
 </details>
 
 <details>
-<summary><b>🧩 Industry Platforms &amp; SaaS</b> <sub>· 13 repos · 6 live · 2,356 commits</sub></summary>
+<summary><b>🧩 Industry Platforms &amp; SaaS</b> <sub>· 13 repos · 6 live · 2,407 commits</sub></summary>
 <br/>
 
 Vertical products for legal, health, civic, social impact, accessibility and gaming.
@@ -276,7 +276,7 @@ Vertical products for legal, health, civic, social impact, accessibility and gam
 <tr><td width="1200" valign="top"><b>Game top-up &amp; voucher platform</b> ⚪ <sub>delivered</sub><br/>Sells game top-ups and digital vouchers.<br/><sub>Gateway &amp; supplier failover · five-tier reseller H2H API · PWA</sub><br/><code>Laravel&nbsp;12</code> <code>Vue&nbsp;3</code> <code>Filament</code></td></tr>
 <tr><td width="1200" valign="top"><b>Binary MLM &amp; multi-store commerce</b> ⚪ <sub>delivered</sub><br/>Runs a network-marketing business with an online shop.<br/><sub>Binary BV tree · wallets · new multi-store extension</sub><br/><code>Laravel&nbsp;11</code></td></tr>
 <tr><td width="1200" valign="top"><b>Mining digital-twin 3D dashboard</b> ⚪ <sub>delivered</sub><br/>Visualises a mine site and its fleet in 3D.<br/><sub>Simulated live fleet · KPI analytics · admin with audit log</sub><br/><code>Next.js&nbsp;16</code> <code>Three.js</code></td></tr>
-<tr><td width="1200" valign="top"><b>Juno 3D GIS</b> 🟢 <sub>live</sub><br/>Turns any map area into a 3D model for Blender, Unity or QGIS.<br/><sub>289 releases · 7 front ends · 270+ test suites · measured vs estimated heights</sub><br/><code>JavaScript</code> <code>glTF</code> <code>CesiumJS</code> <code>Unity</code></td></tr>
+<tr><td width="1200" valign="top"><b>Juno 3D GIS</b> 🟢 <sub>live</sub><br/>Turns any map area into a 3D model for Blender, Unity or QGIS.<br/><sub>297 releases · 7 front ends · 270+ test suites · measured vs estimated heights</sub><br/><code>JavaScript</code> <code>glTF</code> <code>CesiumJS</code> <code>Unity</code></td></tr>
 <tr><td width="1200" valign="top"><b>Sustainability consulting platform</b> ⚪ <sub>delivered</sub><br/>Runs a consultancy's website, projects, training, HR and accounting in one app.<br/><sub>49 modules · client &amp; partner portals · LMS · WordPress + Rank Math migration · 172 test files</sub><br/><code>Node.js</code> <code>MySQL</code> <code>Leaflet</code></td></tr>
 <tr><td width="1200" valign="top"><b>Membership &amp; profit-sharing commerce</b> ⚪ <sub>delivered</sub><br/>Sells products through members and shares the commission fairly.<br/><sub>WhatsApp OTP login · capped commission pool · payouts · mobile app</sub><br/><code>Node.js</code> <code>Express</code> <code>MySQL</code> <code>Expo</code></td></tr>
 <tr><td width="1200" valign="top"><b>Cybersecurity services site</b> ⚪ <sub>delivered</sub><br/>Sells managed security services with live demos.<br/><sub>DDoS, WAF &amp; VAPT dashboards · Gemini threat analyser</sub><br/><code>React&nbsp;19</code> <code>Vite</code></td></tr>
@@ -302,7 +302,7 @@ Moving parcels: courier SaaS, live tracking and shipping-rate engines.
 </details>
 
 <details>
-<summary><b>🛒 E-Commerce &amp; WooCommerce</b> <sub>· 19 repos · 14 live · 1,211 commits</sub></summary>
+<summary><b>🛒 E-Commerce &amp; WooCommerce</b> <sub>· 19 repos · 14 live · 1,239 commits</sub></summary>
 <br/>
 
 Selling more: loyalty, catalogues, checkout and storefront engineering.
@@ -529,7 +529,7 @@ Self-hosted engine with web dashboard, admin panel, mobile app and browser exten
 - Smart DCA, grid and indicator-formula strategies with regime detection
 - LightGBM signal filter · walk-forward backtests tuned by Optuna
 - Six-layer risk management incl. circuit breaker · 8+ exchanges
-- ~1,000 automated tests across trading core and dashboard
+- 1,000+ automated tests across trading core and dashboard
 
 <code>Python</code> <code>FastAPI</code> <code>ccxt</code> <code>LightGBM</code> <code>Optuna</code> <code>Laravel 13</code> <code>Expo</code>
 
@@ -633,7 +633,7 @@ Pick any spot on a map and get a 3D model back that opens in Blender, Unity or Q
 
 - Every building, road, park and body of water is its own object, with its own data
 - Real coastlines, reservoirs and bridges; terrain that stays flat where the city is flat
-- v6.29 after 289 releases, with 270+ test suites
+- v6.37 after 297 releases, with 270+ test suites
 - Seven ways in, from QGIS to Unity to WordPress
 
 <code>GeoLibre</code> <code>OpenStreetMap</code> <code>glTF / GLB</code> <code>CesiumJS</code> <code>Unity</code> <code>QGIS</code>
@@ -660,20 +660,20 @@ Immersive training where an AI voice assistant walks trainees through procedures
 ## 📈 Engineering Activity
 
 <!-- ACTIVITY:START -->
-My own commits plus Claude Code sessions in my repositories, private ones included, from 1 Dec 2025 to 24 Dec 2026. Other contributors are left out.
+My own commits plus Claude Code sessions in my repositories, private ones included, from 1 Dec 2025 to 25 Dec 2026. Other contributors are left out.
 
 <p><picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/activity-dark.svg"/>
   <source media="(max-width: 640px)" srcset="assets/m/activity-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"/>
-  <img width="100%" alt="Weekly commits since December 2025, hand-written vs Claude Code: 16,235 commits, peak week 741" src="assets/activity-light.svg"/>
+  <img width="100%" alt="Weekly commits since December 2025, hand-written vs Claude Code: 16,346 commits, peak week 741" src="assets/activity-light.svg"/>
 </picture></p>
 
 <p><picture>
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/heatmap-dark.svg"/>
   <source media="(max-width: 640px)" srcset="assets/m/heatmap-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="assets/heatmap-dark.svg"/>
-  <img width="100%" alt="Daily commit calendar: 336 active days of 389, longest streak 34 days, busiest day 27 Aug 2026 with 237 commits" src="assets/heatmap-light.svg"/>
+  <img width="100%" alt="Daily commit calendar: 337 active days of 390, longest streak 34 days, busiest day 27 Aug 2026 with 237 commits" src="assets/heatmap-light.svg"/>
 </picture></p>
 
 <details>
@@ -684,7 +684,7 @@ My own commits plus Claude Code sessions in my repositories, private ones includ
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/growth-dark.svg"/>
   <source media="(max-width: 640px)" srcset="assets/m/growth-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="assets/growth-dark.svg"/>
-  <img width="100%" alt="Cumulative commits since 1 December 2025, reaching 16,235" src="assets/growth-light.svg"/>
+  <img width="100%" alt="Cumulative commits since 1 December 2025, reaching 16,346" src="assets/growth-light.svg"/>
 </picture></p>
 
 <p><picture>
@@ -698,7 +698,7 @@ My own commits plus Claude Code sessions in my repositories, private ones includ
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/top-projects-dark.svg"/>
   <source media="(max-width: 640px)" srcset="assets/m/top-projects-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="assets/top-projects-dark.svg"/>
-  <img width="100%" alt="Most active projects since December 2025: AI document automation &amp; ops hub 4,029; Government testing-lab ERP / CRM 1,893; Multi-tenant courier &amp; parcel SaaS 1,265; ISP modular ERP 803; Enterprise talent discovery platform 791; Civic organisation SuperApp 659; Food supply-chain governance SaaS 463; Donation &amp; social-foundation platform 448; Admissions + finance + academic monorepo 440; Lawyer-on-demand marketplace 431" src="assets/top-projects-light.svg"/>
+  <img width="100%" alt="Most active projects since December 2025: AI document automation &amp; ops hub 4,035; Government testing-lab ERP / CRM 1,898; Multi-tenant courier &amp; parcel SaaS 1,265; ISP modular ERP 803; Enterprise talent discovery platform 791; Civic organisation SuperApp 680; Food supply-chain governance SaaS 463; Donation &amp; social-foundation platform 451; Admissions + finance + academic monorepo 441; Lawyer-on-demand marketplace 439" src="assets/top-projects-light.svg"/>
 </picture></p>
 
 
@@ -729,7 +729,7 @@ My own commits plus Claude Code sessions in my repositories, private ones includ
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/m/stack-commits-dark.svg"/>
   <source media="(max-width: 640px)" srcset="assets/m/stack-commits-light.svg"/>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-commits-dark.svg"/>
-  <img width="100%" alt="Commits per main stack: Laravel 4,082 across 21 repos; n8n + Node.js automation 4,029 across 1 repo; Native PHP + Vue / JS 2,028 across 10 repos; Perfex CRM / CodeIgniter 1,973 across 3 repos; WordPress / WooCommerce 1,913 across 42 repos; JavaScript &amp; TypeScript (Node) 1,285 across 15 repos; Python: AI, ML, data 1,008 across 8 repos; Other: SQL, Apps Script, docs, email 88 across 6 repos; Flutter / Dart 48 across 2 repos" src="assets/stack-commits-light.svg"/>
+  <img width="100%" alt="Commits per main stack: Laravel 4,090 across 21 repos; n8n + Node.js automation 4,035 across 1 repo; Native PHP + Vue / JS 2,036 across 10 repos; Perfex CRM / CodeIgniter 1,978 across 3 repos; WordPress / WooCommerce 1,913 across 42 repos; JavaScript &amp; TypeScript (Node) 1,356 across 15 repos; Python: AI, ML, data 1,021 across 8 repos; Other: SQL, Apps Script, docs, email 88 across 6 repos; Flutter / Dart 48 across 2 repos" src="assets/stack-commits-light.svg"/>
 </picture></p>
 
 <details>
@@ -858,18 +858,18 @@ linkedin: https://www.linkedin.com/in/auliamuslim/
 email: auliamuslim@gmail.com
 on_github_since: 2013
 open_to: Senior full stack, SRE or AI automation roles · remote or hybrid
-updated: 2026-12-24
+updated: 2026-12-25
 stats:
   repositories: 127
   project_repos: 108
   live_systems: 68
-  commits_total: 17086
+  commits_total: 17197
   commits_ai_paired_pct: 67
   repos_with_ai_pairing: 88
-  active_days: 472
+  active_days: 473
   window_since: 2025-12-01
-  window_commits: 16235
-  window_active_days: 336
+  window_commits: 16346
+  window_active_days: 337
   window_longest_streak_days: 34
 focus:
   - "Government & enterprise ERP / CRM"
@@ -885,17 +885,17 @@ domains:
   - name: "Government, ERP & Enterprise Ops"
     repos: 10
     live: 6
-    commits: 3278
+    commits: 3285
     purpose: "Back-office systems that run operations: work orders, billing, HR, fleet and procurement"
   - name: "Higher-Education & EdTech"
     repos: 10
     live: 6
-    commits: 1002
+    commits: 1005
     purpose: "The student lifecycle, digitised: admission, academics, finance, exams and learning"
   - name: "AI, ML & Automation"
     repos: 10
     live: 5
-    commits: 5050
+    commits: 5072
     purpose: "LLMs, agents and machine learning put to work on real operations"
   - name: "Talent Assessment & Recruitment"
     repos: 4
@@ -905,7 +905,7 @@ domains:
   - name: "Industry Platforms & SaaS"
     repos: 13
     live: 6
-    commits: 2356
+    commits: 2407
     purpose: "Vertical products for legal, health, civic, social impact, accessibility and gaming"
   - name: "Logistics & Shipping"
     repos: 8
@@ -915,7 +915,7 @@ domains:
   - name: "E-Commerce & WooCommerce"
     repos: 19
     live: 14
-    commits: 1211
+    commits: 1239
     purpose: "Selling more: loyalty, catalogues, checkout and storefront engineering"
   - name: "Payments, Accounting & POS"
     repos: 16
@@ -933,13 +933,13 @@ domains:
     commits: 194
     purpose: "Publishing and protecting: corporate sites, custom CMS and WordPress tooling"
 main_stacks:
-  - {stack: "Laravel", repos: 21, commits: 4082}
-  - {stack: "n8n + Node.js automation", repos: 1, commits: 4029}
-  - {stack: "Native PHP + Vue / JS", repos: 10, commits: 2028}
-  - {stack: "Perfex CRM / CodeIgniter", repos: 3, commits: 1973}
+  - {stack: "Laravel", repos: 21, commits: 4090}
+  - {stack: "n8n + Node.js automation", repos: 1, commits: 4035}
+  - {stack: "Native PHP + Vue / JS", repos: 10, commits: 2036}
+  - {stack: "Perfex CRM / CodeIgniter", repos: 3, commits: 1978}
   - {stack: "WordPress / WooCommerce", repos: 42, commits: 1913}
-  - {stack: "JavaScript & TypeScript (Node)", repos: 15, commits: 1285}
-  - {stack: "Python: AI, ML, data", repos: 8, commits: 1008}
+  - {stack: "JavaScript & TypeScript (Node)", repos: 15, commits: 1356}
+  - {stack: "Python: AI, ML, data", repos: 8, commits: 1021}
   - {stack: "Other: SQL, Apps Script, docs, email", repos: 6, commits: 88}
   - {stack: "Flutter / Dart", repos: 2, commits: 48}
 career:
@@ -1008,8 +1008,8 @@ beyond_github:
     - {name: "Brand, design & event collateral", designs: 15, lives_in: "Canva"}
 spotlight:
   - {name: "HORUS", what: "Self-hosted, hardened and white-labelled 3D OSINT war-room globe (built on MIT-licensed OSIRIS) inside an AI operations hub", period: "2026-07..2026-12"}
-  - {name: "Juno 3D GIS", what: "Map area to glTF 3D model; GeoLibre, QGIS, Unity, npm/CLI, CesiumJS and WordPress front ends", version: "6.29", releases: 289, test_suites: 272}
-  - {name: "AI roleplay trainer", what: "Voice conversation practice with lip-synced 3D avatars, coaching reports and a tested knowledge base", version: "1.145", automated_tests: 1442}
+  - {name: "Juno 3D GIS", what: "Map area to glTF 3D model; GeoLibre, QGIS, Unity, npm/CLI, CesiumJS and WordPress front ends", version: "6.37", releases: 297, test_suites: 279}
+  - {name: "AI roleplay trainer", what: "Voice conversation practice with lip-synced 3D avatars, coaching reports and a tested knowledge base", version: "1.147", automated_tests: 1442}
 featured_work:
   - "AI roleplay trainer"
   - "Juno 3D GIS · real map data"
@@ -1036,16 +1036,16 @@ ai_in_products:
   - "Map area → 3D GLB (Juno 3D GIS)"
   - "Voice roleplay with 3D avatars and coaching reports"
 top_projects_since_dec_2025:
-  - {name: "AI document automation & ops hub", domain: "AI & automation", commits: 4029}
-  - {name: "Government testing-lab ERP / CRM", domain: "Gov & ERP", commits: 1893}
+  - {name: "AI document automation & ops hub", domain: "AI & automation", commits: 4035}
+  - {name: "Government testing-lab ERP / CRM", domain: "Gov & ERP", commits: 1898}
   - {name: "Multi-tenant courier & parcel SaaS", domain: "Logistics", commits: 1265}
   - {name: "ISP modular ERP", domain: "Gov & ERP", commits: 803}
   - {name: "Enterprise talent discovery platform", domain: "Talent", commits: 791}
-  - {name: "Civic organisation SuperApp", domain: "SaaS platforms", commits: 659}
+  - {name: "Civic organisation SuperApp", domain: "SaaS platforms", commits: 680}
   - {name: "Food supply-chain governance SaaS", domain: "Gov & ERP", commits: 463}
-  - {name: "Donation & social-foundation platform", domain: "SaaS platforms", commits: 448}
-  - {name: "Admissions + finance + academic monorepo", domain: "Higher-ed", commits: 440}
-  - {name: "Lawyer-on-demand marketplace", domain: "SaaS platforms", commits: 431}
+  - {name: "Donation & social-foundation platform", domain: "SaaS platforms", commits: 451}
+  - {name: "Admissions + finance + academic monorepo", domain: "Higher-ed", commits: 441}
+  - {name: "Lawyer-on-demand marketplace", domain: "SaaS platforms", commits: 439}
 note: "Client names are withheld; most work is private client work under NDA."
 ```
 

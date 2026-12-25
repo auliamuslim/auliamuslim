@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "note": "Aggregated from all repositories owned by or contributed to by @auliamuslim (private repos included). Counts only commits authored by Aulia or by Claude Code sessions in Aulia's own repositories; upstream and other collaborators are excluded. Client names are intentionally omitted.",
   "tiles": [
     {
@@ -9,12 +9,12 @@
     },
     {
       "label": "Commits",
-      "value": "17,086",
+      "value": "17,197",
       "note": "private repos included"
     },
     {
       "label": "Active days",
-      "value": "472",
+      "value": "473",
       "note": "days with ≥ 1 commit"
     },
     {
@@ -31,7 +31,7 @@
   ],
   "activity": {
     "title": "Weekly commits — Dec 2025 to now, every repository",
-    "subtitle": "16,235 commits in 56 weeks · 69% paired with Claude Code · current week is week-to-date"
+    "subtitle": "16,346 commits in 56 weeks · 69% paired with Claude Code · current week is week-to-date"
   },
   "domains": {
     "title": "Where the work goes",
@@ -39,18 +39,18 @@
     "rows": [
       {
         "label": "AI, ML & Automation",
-        "value": 5050,
-        "display": "5,050 commits · 10 repos"
+        "value": 5072,
+        "display": "5,072 commits · 10 repos"
       },
       {
         "label": "Government, ERP & Enterprise Ops",
-        "value": 3278,
-        "display": "3,278 commits · 10 repos"
+        "value": 3285,
+        "display": "3,285 commits · 10 repos"
       },
       {
         "label": "Industry Platforms & SaaS",
-        "value": 2356,
-        "display": "2,356 commits · 13 repos"
+        "value": 2407,
+        "display": "2,407 commits · 13 repos"
       },
       {
         "label": "Logistics & Shipping",
@@ -59,8 +59,8 @@
       },
       {
         "label": "E-Commerce & WooCommerce",
-        "value": 1211,
-        "display": "1,211 commits · 19 repos"
+        "value": 1239,
+        "display": "1,239 commits · 19 repos"
       },
       {
         "label": "Talent Assessment & Recruitment",
@@ -69,8 +69,8 @@
       },
       {
         "label": "Higher-Education & EdTech",
-        "value": 1002,
-        "display": "1,002 commits · 10 repos"
+        "value": 1005,
+        "display": "1,005 commits · 10 repos"
       },
       {
         "label": "Membership, Events & Email",
@@ -190,25 +190,25 @@
   ],
   "category_activity": {
     "gov": {
-      "commits": 3278
+      "commits": 3285
     },
     "edu": {
-      "commits": 1002
+      "commits": 1005
     },
     "ai": {
-      "commits": 5050
+      "commits": 5072
     },
     "talent": {
       "commits": 1075
     },
     "saas": {
-      "commits": 2356
+      "commits": 2407
     },
     "logi": {
       "commits": 1423
     },
     "shop": {
-      "commits": 1211
+      "commits": 1239
     },
     "pay": {
       "commits": 376
@@ -222,7 +222,7 @@
   },
   "hero": {
     "title": "aulia@newtype: ~",
-    "alt": "Aulia Muslim Hidayatullah, Senior Full Stack & AI Automation Engineer, Bandung, Indonesia. 127 repositories, 108 projects, 17,086 commits, 68 live systems.",
+    "alt": "Aulia Muslim Hidayatullah, Senior Full Stack & AI Automation Engineer, Bandung, Indonesia. 127 repositories, 108 projects, 17,197 commits, 68 live systems.",
     "lines": [
       [
         "whoami",
@@ -230,7 +230,7 @@
       ],
       [
         "portfolio --summary",
-        "**127** repos · **108** projects · **17,086** commits · **68** live systems"
+        "**127** repos · **108** projects · **17,197** commits · **68** live systems"
       ],
       [
         "portfolio --domains",
@@ -248,35 +248,35 @@
   },
   "stack_commits": {
     "title": "Core stack — commits per project type",
-    "subtitle": "Each of the 108 project repos counted once, under its main stack · 16,454 commits",
+    "subtitle": "Each of the 108 project repos counted once, under its main stack · 16,565 commits",
     "rows": [
       {
         "label": "Laravel",
-        "value": 4082,
+        "value": 4090,
         "repos": 21,
         "examples": "Courier SaaS · ISP ERP · supply-chain SaaS · donation platform · campus suite",
-        "display": "4,082 commits · 21 repos"
+        "display": "4,090 commits · 21 repos"
       },
       {
         "label": "n8n + Node.js automation",
-        "value": 4029,
+        "value": 4035,
         "repos": 1,
         "examples": "AI document automation & ops hub",
-        "display": "4,029 commits · 1 repo"
+        "display": "4,035 commits · 1 repo"
       },
       {
         "label": "Native PHP + Vue / JS",
-        "value": 2028,
+        "value": 2036,
         "repos": 10,
         "examples": "Talent assessment · lawyer marketplace · sign-language SaaS · estate CMS",
-        "display": "2,028 commits · 10 repos"
+        "display": "2,036 commits · 10 repos"
       },
       {
         "label": "Perfex CRM / CodeIgniter",
-        "value": 1973,
+        "value": 1978,
         "repos": 3,
         "examples": "Two government lab ERPs · CRM ↔ FluentCRM sync",
-        "display": "1,973 commits · 3 repos"
+        "display": "1,978 commits · 3 repos"
       },
       {
         "label": "WordPress / WooCommerce",
@@ -287,17 +287,17 @@
       },
       {
         "label": "JavaScript & TypeScript (Node)",
-        "value": 1285,
+        "value": 1356,
         "repos": 15,
         "examples": "Civic SuperApp · consulting platform · Juno 3D GIS · POS & mobile apps",
-        "display": "1,285 commits · 15 repos"
+        "display": "1,356 commits · 15 repos"
       },
       {
         "label": "Python: AI, ML, data",
-        "value": 1008,
+        "value": 1021,
         "repos": 8,
         "examples": "AI roleplay trainer · crypto trading engine · RAG tutor · CV screening",
-        "display": "1,008 commits · 8 repos"
+        "display": "1,021 commits · 8 repos"
       },
       {
         "label": "Other: SQL, Apps Script, docs, email",
@@ -316,23 +316,23 @@
     ]
   },
   "totals": {
-    "commits": 17086,
-    "human": 5683,
-    "ai": 11403,
-    "active_days": 472,
+    "commits": 17197,
+    "human": 5744,
+    "ai": 11453,
+    "active_days": 473,
     "ai_repos": 88,
     "ai_share": 67
   },
   "window": {
     "start": "2025-12-01",
-    "end": "2026-12-24",
-    "commits": 16235,
-    "ai": 11149,
-    "human": 5086,
-    "active_days": 336,
-    "days": 389,
+    "end": "2026-12-25",
+    "commits": 16346,
+    "ai": 11199,
+    "human": 5147,
+    "active_days": 337,
+    "days": 390,
     "longest_streak": 34,
-    "current_streak": 4,
+    "current_streak": 5,
     "busiest_day": "2026-08-27",
     "busiest_count": 237
   },
@@ -627,8 +627,8 @@
     },
     {
       "week": "2026-12-21",
-      "human": 109,
-      "ai": 39
+      "human": 170,
+      "ai": 89
     }
   ],
   "daily": [
@@ -1020,7 +1020,8 @@
     44,
     43,
     54,
-    7
+    17,
+    101
   ],
   "punchcard": [
     [
@@ -1113,12 +1114,12 @@
       242,
       262,
       239,
-      232,
-      246,
+      236,
+      247,
       279,
       262,
-      232,
-      183,
+      236,
+      184,
       82,
       56,
       30,
@@ -1130,16 +1131,16 @@
     [
       36,
       21,
-      23,
-      6,
-      13,
-      24,
+      25,
+      20,
+      27,
+      28,
       72,
       120,
       172,
-      176,
-      159,
-      221,
+      190,
+      189,
+      244,
       154,
       164,
       251,
@@ -1213,14 +1214,14 @@
       {
         "label": "AI document automation & ops hub",
         "tag": "AI & automation",
-        "value": 4029,
-        "display": "4,029 commits"
+        "value": 4035,
+        "display": "4,035 commits"
       },
       {
         "label": "Government testing-lab ERP / CRM",
         "tag": "Gov & ERP",
-        "value": 1893,
-        "display": "1,893 commits"
+        "value": 1898,
+        "display": "1,898 commits"
       },
       {
         "label": "Multi-tenant courier & parcel SaaS",
@@ -1243,8 +1244,8 @@
       {
         "label": "Civic organisation SuperApp",
         "tag": "SaaS platforms",
-        "value": 659,
-        "display": "659 commits"
+        "value": 680,
+        "display": "680 commits"
       },
       {
         "label": "Food supply-chain governance SaaS",
@@ -1255,20 +1256,20 @@
       {
         "label": "Donation & social-foundation platform",
         "tag": "SaaS platforms",
-        "value": 448,
-        "display": "448 commits"
+        "value": 451,
+        "display": "451 commits"
       },
       {
         "label": "Admissions + finance + academic monorepo",
         "tag": "Higher-ed",
-        "value": 440,
-        "display": "440 commits"
+        "value": 441,
+        "display": "441 commits"
       },
       {
         "label": "Lawyer-on-demand marketplace",
         "tag": "SaaS platforms",
-        "value": 431,
-        "display": "431 commits"
+        "value": 439,
+        "display": "439 commits"
       }
     ]
   },
@@ -1387,7 +1388,7 @@
       5,
       33,
       46,
-      17
+      24
     ],
     "edu": [
       4,
@@ -1445,7 +1446,7 @@
       19,
       3,
       8,
-      0
+      3
     ],
     "ai": [
       0,
@@ -1503,7 +1504,7 @@
       75,
       201,
       69,
-      80
+      102
     ],
     "talent": [
       22,
@@ -1619,7 +1620,7 @@
       152,
       111,
       32,
-      16
+      67
     ],
     "logi": [
       10,
@@ -1735,7 +1736,7 @@
       0,
       96,
       11,
-      0
+      28
     ],
     "pay": [
       0,
@@ -1954,7 +1955,7 @@
     {
       "cat": "gov",
       "name": "Government testing-lab ERP / CRM",
-      "commits": 1923,
+      "commits": 1928,
       "live": true
     },
     {
@@ -1966,7 +1967,7 @@
     {
       "cat": "gov",
       "name": "Government e-office",
-      "commits": 17,
+      "commits": 19,
       "live": true
     },
     {
@@ -2014,13 +2015,13 @@
     {
       "cat": "edu",
       "name": "University academic system (SIAKAD)",
-      "commits": 220,
+      "commits": 222,
       "live": true
     },
     {
       "cat": "edu",
       "name": "Admissions + finance + academic monorepo",
-      "commits": 440,
+      "commits": 441,
       "live": true
     },
     {
@@ -2074,19 +2075,19 @@
     {
       "cat": "ai",
       "name": "AI document automation & ops hub",
-      "commits": 4029,
+      "commits": 4035,
       "live": true
     },
     {
       "cat": "ai",
       "name": "AI roleplay trainer with 3D avatars",
-      "commits": 420,
+      "commits": 426,
       "live": false
     },
     {
       "cat": "ai",
       "name": "Algorithmic crypto trading engine",
-      "commits": 185,
+      "commits": 192,
       "live": true
     },
     {
@@ -2122,7 +2123,7 @@
     {
       "cat": "ai",
       "name": "Mobile QA, social & device-fleet workbench",
-      "commits": 2,
+      "commits": 5,
       "live": false
     },
     {
@@ -2158,19 +2159,19 @@
     {
       "cat": "saas",
       "name": "Lawyer-on-demand marketplace",
-      "commits": 431,
+      "commits": 439,
       "live": true
     },
     {
       "cat": "saas",
       "name": "Civic organisation SuperApp",
-      "commits": 659,
+      "commits": 680,
       "live": true
     },
     {
       "cat": "saas",
       "name": "Donation & social-foundation platform",
-      "commits": 448,
+      "commits": 451,
       "live": true
     },
     {
@@ -2212,19 +2213,19 @@
     {
       "cat": "saas",
       "name": "Juno 3D GIS",
-      "commits": 17,
+      "commits": 19,
       "live": true
     },
     {
       "cat": "saas",
       "name": "Sustainability consulting platform",
-      "commits": 288,
+      "commits": 291,
       "live": false
     },
     {
       "cat": "saas",
       "name": "Membership & profit-sharing commerce",
-      "commits": 44,
+      "commits": 58,
       "live": false
     },
     {
@@ -2314,13 +2315,13 @@
     {
       "cat": "shop",
       "name": "Digital-product store",
-      "commits": 5,
+      "commits": 21,
       "live": false
     },
     {
       "cat": "shop",
       "name": "Auto-parts catalogue app",
-      "commits": 102,
+      "commits": 114,
       "live": false
     },
     {
@@ -2481,53 +2482,15 @@
     }
   ],
   "now_shipping": {
-    "start": "2026-11-25",
-    "end": "2026-12-24",
-    "total": 1354,
+    "start": "2026-11-26",
+    "end": "2026-12-25",
+    "total": 1380,
     "rows": [
-      {
-        "name": "AI document automation & ops hub",
-        "tag": "AI & automation",
-        "commits": 283,
-        "daily": [
-          42,
-          38,
-          37,
-          0,
-          0,
-          7,
-          3,
-          0,
-          0,
-          1,
-          2,
-          0,
-          0,
-          25,
-          46,
-          20,
-          4,
-          5,
-          4,
-          10,
-          15,
-          10,
-          6,
-          0,
-          0,
-          0,
-          3,
-          1,
-          1,
-          3
-        ]
-      },
       {
         "name": "AI roleplay trainer with 3D avatars",
         "tag": "AI & automation",
-        "commits": 273,
+        "commits": 275,
         "daily": [
-          4,
           10,
           10,
           0,
@@ -2556,15 +2519,52 @@
           25,
           29,
           15,
-          3
+          3,
+          6
+        ]
+      },
+      {
+        "name": "AI document automation & ops hub",
+        "tag": "AI & automation",
+        "commits": 247,
+        "daily": [
+          38,
+          37,
+          0,
+          0,
+          7,
+          3,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          25,
+          46,
+          20,
+          4,
+          5,
+          4,
+          10,
+          15,
+          10,
+          6,
+          0,
+          0,
+          0,
+          3,
+          1,
+          1,
+          3,
+          6
         ]
       },
       {
         "name": "Sustainability consulting platform",
         "tag": "SaaS platforms",
-        "commits": 221,
+        "commits": 223,
         "daily": [
-          1,
           10,
           12,
           16,
@@ -2593,35 +2593,34 @@
           4,
           0,
           0,
-          0
+          0,
+          3
         ]
       },
       {
-        "name": "Enterprise talent discovery platform",
-        "tag": "Talent",
-        "commits": 129,
+        "name": "Auto-parts catalogue app",
+        "tag": "E-commerce",
+        "commits": 114,
         "daily": [
-          35,
-          0,
-          13,
           0,
           0,
-          11,
-          4,
-          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          5,
+          0,
+          0,
+          37,
+          28,
+          26,
+          0,
           6,
-          2,
-          0,
-          0,
-          14,
-          2,
-          0,
-          0,
-          2,
-          0,
-          0,
-          10,
-          8,
           0,
           0,
           0,
@@ -2629,8 +2628,10 @@
           0,
           0,
           0,
-          21,
-          0
+          0,
+          0,
+          0,
+          12
         ]
       }
     ]
@@ -2667,7 +2668,7 @@
       "note": "RAG, agents, LLM reports, ML"
     },
     {
-      "value": "289",
+      "value": "297",
       "label": "Juno 3D releases",
       "note": "since August 2026"
     },
