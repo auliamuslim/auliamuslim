@@ -410,7 +410,8 @@
 <rect class="fd" style="animation-delay:1.10s" x="818.4" y="104.0" width="11.08" height="11.08" rx="2.5" fill="#d4303d"><title>2026-12-21: 44 commits</title></rect>
 <rect class="fd" style="animation-delay:1.10s" x="818.4" y="117.68" width="11.08" height="11.08" rx="2.5" fill="#d4303d"><title>2026-12-22: 43 commits</title></rect>
 <rect class="fd" style="animation-delay:1.10s" x="818.4" y="131.36" width="11.08" height="11.08" rx="2.5" fill="#d4303d"><title>2026-12-23: 54 commits</title></rect>
-<rect class="fd" style="animation-delay:1.10s" x="818.4" y="145.04" width="11.08" height="11.08" rx="2.5" fill="#4c1219"><title>2026-12-24: 7 commits</title></rect>
+<rect class="fd" style="animation-delay:1.10s" x="818.4" y="145.04" width="11.08" height="11.08" rx="2.5" fill="#4c1219"><title>2026-12-24: 17 commits</title></rect>
+<rect class="fd" style="animation-delay:1.10s" x="818.4" y="158.72" width="11.08" height="11.08" rx="2.5" fill="#ff6b76"><title>2026-12-25: 101 commits</title></rect>
 <text x="691.6" y="225.76" font-size="10.5" class="m" text-anchor="end">Less</text>
 <rect x="699.6" y="215.76" width="11.08" height="11.08" rx="2.5" fill="#161b22"/>
 <rect x="713.28" y="215.76" width="11.08" height="11.08" rx="2.5" fill="#4c1219"/>
@@ -418,13 +419,13 @@
 <rect x="740.64" y="215.76" width="11.08" height="11.08" rx="2.5" fill="#d4303d"/>
 <rect x="754.32" y="215.76" width="11.08" height="11.08" rx="2.5" fill="#ff6b76"/>
 <text x="772.0" y="225.76" font-size="10.5" class="m">More</text>
-<text x="28.0" y="255.76" font-size="21" font-weight="700">16,235</text>
+<text x="28.0" y="255.76" font-size="21" font-weight="700">16,346</text>
 <text x="28.0" y="273.76" font-size="11" class="m">commits in window</text>
-<text x="188.8" y="255.76" font-size="21" font-weight="700">336/389</text>
+<text x="188.8" y="255.76" font-size="21" font-weight="700">337/390</text>
 <text x="188.8" y="273.76" font-size="11" class="m">active days</text>
 <text x="349.6" y="255.76" font-size="21" font-weight="700">34 days</text>
 <text x="349.6" y="273.76" font-size="11" class="m">longest streak</text>
 <text x="510.40000000000003" y="255.76" font-size="21" font-weight="700">237</text>
 <text x="510.40000000000003" y="273.76" font-size="11" class="m">busiest day · 27 Aug 2026</text>
-<text x="671.2" y="255.76" font-size="21" font-weight="700">48</text>
+<text x="671.2" y="255.76" font-size="21" font-weight="700">49</text>
 <text x="671.2" y="273.76" font-size="11" class="m">avg per active day</text></svg>

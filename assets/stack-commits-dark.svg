@@ -3,30 +3,30 @@
 <style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;fill:#e6edf3}.m{fill:#9198a1}.n{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace}</style>
 <rect x="0.5" y="0.5" width="859" height="393" rx="12" fill="#0d1117" stroke="#3d444d"/>
 <text x="28" y="40" font-size="17" font-weight="700">Core stack — commits per project type</text>
-<text x="28" y="62" font-size="12.5" class="m">Each of the 108 project repos counted once, under its main stack · 16,454 commits</text>
+<text x="28" y="62" font-size="12.5" class="m">Each of the 108 project repos counted once, under its main stack · 16,565 commits</text>
 
 <line x1="278" x2="278" y1="88" y2="374" stroke="#3d444d"/>
 <text x="28" y="107" font-size="13">Laravel</text>
 <path class="bar" style="animation-delay:0.00s" d="M278.0 98.0H609.2A4.0 4.0 0 0 1 613.2 102.0V104.0A4.0 4.0 0 0 1 609.2 108.0H278.0Z" fill="#F2545B"/>
-<text class="fd" x="623.2" y="107" font-size="12"><tspan font-weight="700">4,082 commits · 21 repos</tspan><tspan class="m" dx="6">24.8%</tspan></text>
+<text class="fd" x="623.2" y="107" font-size="12"><tspan font-weight="700">4,090 commits · 21 repos</tspan><tspan class="m" dx="6">24.7%</tspan></text>
 <text x="28" y="139" font-size="13">n8n + Node.js automation</text>
-<path class="bar" style="animation-delay:0.05s" d="M278.0 130.0H604.8A4.0 4.0 0 0 1 608.8 134.0V136.0A4.0 4.0 0 0 1 604.8 140.0H278.0Z" fill="#F2545B"/>
-<text class="fd" x="618.8" y="139" font-size="12"><tspan font-weight="700">4,029 commits · 1 repo</tspan><tspan class="m" dx="6">24.5%</tspan></text>
+<path class="bar" style="animation-delay:0.05s" d="M278.0 130.0H604.7A4.0 4.0 0 0 1 608.7 134.0V136.0A4.0 4.0 0 0 1 604.7 140.0H278.0Z" fill="#F2545B"/>
+<text class="fd" x="618.7" y="139" font-size="12"><tspan font-weight="700">4,035 commits · 1 repo</tspan><tspan class="m" dx="6">24.4%</tspan></text>
 <text x="28" y="171" font-size="13">Native PHP + Vue / JS</text>
-<path class="bar" style="animation-delay:0.10s" d="M278.0 162.0H440.5A4.0 4.0 0 0 1 444.5 166.0V168.0A4.0 4.0 0 0 1 440.5 172.0H278.0Z" fill="#F2545B"/>
-<text class="fd" x="454.5" y="171" font-size="12"><tspan font-weight="700">2,028 commits · 10 repos</tspan><tspan class="m" dx="6">12.3%</tspan></text>
+<path class="bar" style="animation-delay:0.10s" d="M278.0 162.0H440.9A4.0 4.0 0 0 1 444.9 166.0V168.0A4.0 4.0 0 0 1 440.9 172.0H278.0Z" fill="#F2545B"/>
+<text class="fd" x="454.9" y="171" font-size="12"><tspan font-weight="700">2,036 commits · 10 repos</tspan><tspan class="m" dx="6">12.3%</tspan></text>
 <text x="28" y="203" font-size="13">Perfex CRM / CodeIgniter</text>
-<path class="bar" style="animation-delay:0.15s" d="M278.0 194.0H436.0A4.0 4.0 0 0 1 440.0 198.0V200.0A4.0 4.0 0 0 1 436.0 204.0H278.0Z" fill="#F2545B"/>
-<text class="fd" x="450.0" y="203" font-size="12"><tspan font-weight="700">1,973 commits · 3 repos</tspan><tspan class="m" dx="6">12.0%</tspan></text>
+<path class="bar" style="animation-delay:0.15s" d="M278.0 194.0H436.1A4.0 4.0 0 0 1 440.1 198.0V200.0A4.0 4.0 0 0 1 436.1 204.0H278.0Z" fill="#F2545B"/>
+<text class="fd" x="450.1" y="203" font-size="12"><tspan font-weight="700">1,978 commits · 3 repos</tspan><tspan class="m" dx="6">11.9%</tspan></text>
 <text x="28" y="235" font-size="13">WordPress / WooCommerce</text>
-<path class="bar" style="animation-delay:0.20s" d="M278.0 226.0H431.1A4.0 4.0 0 0 1 435.1 230.0V232.0A4.0 4.0 0 0 1 431.1 236.0H278.0Z" fill="#F2545B"/>
-<text class="fd" x="445.1" y="235" font-size="12"><tspan font-weight="700">1,913 commits · 42 repos</tspan><tspan class="m" dx="6">11.6%</tspan></text>
+<path class="bar" style="animation-delay:0.20s" d="M278.0 226.0H430.8A4.0 4.0 0 0 1 434.8 230.0V232.0A4.0 4.0 0 0 1 430.8 236.0H278.0Z" fill="#F2545B"/>
+<text class="fd" x="444.8" y="235" font-size="12"><tspan font-weight="700">1,913 commits · 42 repos</tspan><tspan class="m" dx="6">11.5%</tspan></text>
 <text x="28" y="267" font-size="13">JavaScript &amp; TypeScript (Node)</text>
-<path class="bar" style="animation-delay:0.25s" d="M278.0 258.0H379.5A4.0 4.0 0 0 1 383.5 262.0V264.0A4.0 4.0 0 0 1 379.5 268.0H278.0Z" fill="#F2545B"/>
-<text class="fd" x="393.5" y="267" font-size="12"><tspan font-weight="700">1,285 commits · 15 repos</tspan><tspan class="m" dx="6">7.8%</tspan></text>
+<path class="bar" style="animation-delay:0.25s" d="M278.0 258.0H385.1A4.0 4.0 0 0 1 389.1 262.0V264.0A4.0 4.0 0 0 1 385.1 268.0H278.0Z" fill="#F2545B"/>
+<text class="fd" x="399.1" y="267" font-size="12"><tspan font-weight="700">1,356 commits · 15 repos</tspan><tspan class="m" dx="6">8.2%</tspan></text>
 <text x="28" y="299" font-size="13">Python: AI, ML, data</text>
-<path class="bar" style="animation-delay:0.30s" d="M278.0 290.0H356.8A4.0 4.0 0 0 1 360.8 294.0V296.0A4.0 4.0 0 0 1 356.8 300.0H278.0Z" fill="#F2545B"/>
-<text class="fd" x="370.8" y="299" font-size="12"><tspan font-weight="700">1,008 commits · 8 repos</tspan><tspan class="m" dx="6">6.1%</tspan></text>
+<path class="bar" style="animation-delay:0.30s" d="M278.0 290.0H357.7A4.0 4.0 0 0 1 361.7 294.0V296.0A4.0 4.0 0 0 1 357.7 300.0H278.0Z" fill="#F2545B"/>
+<text class="fd" x="371.7" y="299" font-size="12"><tspan font-weight="700">1,021 commits · 8 repos</tspan><tspan class="m" dx="6">6.2%</tspan></text>
 <text x="28" y="331" font-size="13">Other: SQL, Apps Script, docs, email</text>
 <path class="bar" style="animation-delay:0.35s" d="M278.0 322.0H281.6A3.6 3.6 0 0 1 285.2 325.6V328.4A3.6 3.6 0 0 1 281.6 332.0H278.0Z" fill="#F2545B"/>
 <text class="fd" x="295.2" y="331" font-size="12"><tspan font-weight="700">88 commits · 6 repos</tspan><tspan class="m" dx="6">0.5%</tspan></text>

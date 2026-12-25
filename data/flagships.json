@@ -182,7 +182,7 @@
       "Smart DCA, grid and indicator-formula strategies with regime detection",
       "LightGBM signal filter · walk-forward backtests tuned by Optuna",
       "Six-layer risk management incl. circuit breaker · 8+ exchanges",
-      "~1,000 automated tests across trading core and dashboard"
+      "1,000+ automated tests across trading core and dashboard"
     ]
   },
   {
@@ -319,7 +319,7 @@
     "points": [
       "Every building, road, park and body of water is its own object, with its own data",
       "Real coastlines, reservoirs and bridges; terrain that stays flat where the city is flat",
-      "v6.29 after 289 releases, with 270+ test suites",
+      "v6.37 after 297 releases, with 270+ test suites",
       "Seven ways in, from QGIS to Unity to WordPress"
     ]
   },
